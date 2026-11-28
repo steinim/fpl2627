@@ -1,13 +1,14 @@
 # Forventede poeng — generert
 
-*Generert 28.11.2026 kl. 10:22 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–11 (data_checked). Horisont: GW13–17. Fraværsfil: context/fravaer.csv.*
+*Generert 28.11.2026 kl. 21:43 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–11 (data_checked). Horisont: GW13–17. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–11 summerer til sesongtotalene for 608 spillere, 19 felt; 66 spillere på lag som har spilt i GW12 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 28.11.2026 09:26 UTC, 0.9 t gammelt ved kjøring
+- ✅ Rundedata GW1–11 summerer til sesongtotalene for 404 spillere, 19 felt; 270 spillere på lag som har spilt i GW12 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 28.11.2026 21:19 UTC, 0.4 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
+- ⚠️ 22 spillere på lag som har spilt i GW12 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Van den Berg bps: sesong 116, runder 115; Van den Berg defensive_contribution: sesong 49, runder 47; Van den Berg total_points: sesong 29, runder 27
 
 ## Modell og estimerte parametre
 
@@ -71,10 +72,10 @@ Bytter gjort etter GW12-deadline vises ikke.
 | Van Hecke ★ | TOT | DEF | 5.2 | 4.13 | 3.40 | 3.78 | 2.95 | 3.40 | **17.66** | 16.19 | 0.23 | 0.14 | 1.00 | 4/11 |  | — |
 | Thomas ★ | COV | DEF | 4.0 | 3.97 | 2.96 | 3.62 | 2.79 | 3.38 | **16.73** | 16.36 | 0.16 | 0.13 | 1.00 | 6/9 |  | — |
 | Justin ★ | LEE | DEF | 4.6 | 2.78 | 3.94 | 2.82 | 3.69 | 3.11 | **16.33** | 15.71 | 0.16 | 0.12 | 1.00 | 4/11 |  | — |
+| B.Fernandes ★ | MUN | MID | 11.6 | 4.73 | 5.45 | 4.83 | 3.56 | 4.87 | **23.44** | 20.15 | 0.67 | 0.46 | 0.90 | 0/10 | 1 | første straffeskytter (penalties_order 1) |
 | Tavernier ★ | BOU | MID | 6.8 | 4.86 | 5.21 | 3.61 | 5.03 | 4.07 | **22.79** | 21.12 | 0.64 | 0.56 | 1.00 | 1/11 | 3 | — |
 | Gibbs-White ★ | NFO | MID | 7.8 | 4.64 | 4.70 | 4.27 | 4.84 | 4.30 | **22.75** | 21.81 | 0.54 | 0.48 | 1.00 | 0/10 | 1 | første straffeskytter (penalties_order 1) |
 | E.Le Fée ★ | SUN | MID | 5.7 | 4.13 | 4.42 | 4.65 | 5.04 | 4.23 | **22.47** | 20.50 | 0.55 | 0.46 | 1.00 | 1/11 | 1 | første straffeskytter (penalties_order 1) |
-| B.Fernandes ★ | MUN | MID | 11.6 | 3.55 | 5.45 | 4.83 | 3.56 | 4.87 | **22.26** | 19.14 | 0.67 | 0.46 | 0.90 | 0/10 | 1 | første straffeskytter (penalties_order 1) | GW13: FPL-sjanse 75 % |
 | Groß ★ | BHA | MID | 6.4 | 3.94 | 3.90 | 4.51 | 4.73 | 3.83 | **20.91** | 18.95 | 0.53 | 0.43 | 1.00 | 1/11 | 1 | første straffeskytter (penalties_order 1) |
 | Haaland ★ | MCI | FWD | 15.7 | 5.85 | 5.20 | 6.00 | 6.11 | 5.21 | **28.38** | 27.11 | 0.83 | 0.76 | 1.00 | 0/11 | 1 | første straffeskytter (penalties_order 1) |
 | Barry ★ | EVE | FWD | 5.7 | 4.76 | 5.12 | 4.37 | 4.34 | 4.97 | **23.56** | 21.91 | 0.77 | 0.68 | 1.00 | 0/11 | 1 | første straffeskytter (penalties_order 1) |
@@ -121,10 +122,10 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 
 | Spiller | Lag | Pos | Pris | GW13 | GW14 | GW15 | GW16 | GW17 | Sum | Robust | xGI/90 | Uten beste | Start | DC | Str | Flagg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B.Fernandes ★ | MUN | MID | 11.6 | 4.73 | 5.45 | 4.83 | 3.56 | 4.87 | **23.44** | 20.15 | 0.67 | 0.46 | 0.90 | 0/10 | 1 | første straffeskytter (penalties_order 1) |
 | Tavernier ★ | BOU | MID | 6.8 | 4.86 | 5.21 | 3.61 | 5.03 | 4.07 | **22.79** | 21.12 | 0.64 | 0.56 | 1.00 | 1/11 | 3 | — |
 | Gibbs-White ★ | NFO | MID | 7.8 | 4.64 | 4.70 | 4.27 | 4.84 | 4.30 | **22.75** | 21.81 | 0.54 | 0.48 | 1.00 | 0/10 | 1 | første straffeskytter (penalties_order 1) |
 | E.Le Fée ★ | SUN | MID | 5.7 | 4.13 | 4.42 | 4.65 | 5.04 | 4.23 | **22.47** | 20.50 | 0.55 | 0.46 | 1.00 | 1/11 | 1 | første straffeskytter (penalties_order 1) |
-| B.Fernandes ★ | MUN | MID | 11.6 | 3.55 | 5.45 | 4.83 | 3.56 | 4.87 | **22.26** | 19.14 | 0.67 | 0.46 | 0.90 | 0/10 | 1 | første straffeskytter (penalties_order 1) | GW13: FPL-sjanse 75 % |
 | Mbeumo | MUN | MID | 7.8 | 4.30 | 4.89 | 4.34 | 3.30 | 4.36 | **21.20** | 18.60 | 0.58 | 0.43 | 1.00 | 0/11 | 2 | — |
 | Groß ★ | BHA | MID | 6.4 | 3.94 | 3.90 | 4.51 | 4.73 | 3.83 | **20.91** | 18.95 | 0.53 | 0.43 | 1.00 | 1/11 | 1 | første straffeskytter (penalties_order 1) |
 | Ødegaard | ARS | MID | 6.7 | 4.01 | 3.89 | 4.25 | 4.47 | 4.08 | **20.70** | 18.66 | 0.52 | 0.40 | 1.00 | 0/11 | 3 | — |
