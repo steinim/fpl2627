@@ -1,14 +1,13 @@
 # Forventede poeng — generert
 
-*Generert 28.11.2026 kl. 21:43 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–11 (data_checked). Horisont: GW13–17. Fraværsfil: context/fravaer.csv.*
+*Generert 29.11.2026 kl. 10:20 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–11 (data_checked). Horisont: GW13–17. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–11 summerer til sesongtotalene for 404 spillere, 19 felt; 270 spillere på lag som har spilt i GW12 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 28.11.2026 21:19 UTC, 0.4 t gammelt ved kjøring
+- ✅ Speilet hentet 29.11.2026 09:25 UTC, 0.9 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
-- ⚠️ 22 spillere på lag som har spilt i GW12 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Van den Berg bps: sesong 116, runder 115; Van den Berg defensive_contribution: sesong 49, runder 47; Van den Berg total_points: sesong 29, runder 27
 
 ## Modell og estimerte parametre
 
@@ -91,7 +90,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Tzolakis ★ | HUL | GKP | 4.7 | 3.33 | 3.21 | 3.32 | 3.13 | 3.11 | **16.10** | 16.11 | 0.00 | 0.00 | 1.00 |  |  | — |
 | Trafford ★ | LEE | GKP | 5.1 | 3.10 | 3.39 | 3.01 | 3.27 | 3.03 | **15.81** | 15.80 | 0.00 | 0.00 | 1.00 |  |  | — |
-| Lammens | MUN | GKP | 4.8 | 2.94 | 3.17 | 2.81 | 2.74 | 2.85 | **14.50** | 14.46 | 0.00 | 0.00 | 1.00 |  |  | — |
+| Lammens | MUN | GKP | 4.7 | 2.94 | 3.17 | 2.81 | 2.74 | 2.85 | **14.50** | 14.46 | 0.00 | 0.00 | 1.00 |  |  | — |
 | A.Becker | LIV | GKP | 5.5 | 3.05 | 2.65 | 2.87 | 3.02 | 2.86 | **14.44** | 14.43 | 0.00 | 0.00 | 1.00 |  |  | — |
 | Horníček | NEW | GKP | 5.0 | 2.92 | 3.01 | 2.86 | 2.72 | 2.73 | **14.24** | 14.24 | 0.00 | 0.00 | 1.00 |  |  | — |
 | Suzuki | AVL | GKP | 5.1 | 3.11 | 2.88 | 2.84 | 2.64 | 2.74 | **14.22** | 14.20 | 0.00 | 0.00 | 0.99 |  |  | UAVKLART FRAVÆR GW1 — telt som ikke-start; før årsaken i context/fravaer.csv |
