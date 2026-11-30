@@ -57,6 +57,8 @@
 
 **Sparte bytter overlever chipen.** Spiller du Wildcard eller Free Hit med to bankede bytter, har du fortsatt to bankede bytter runden etter.
 
+**Ingen +1 i chiprunden.** Runden Wildcard eller Free Hit spilles, gir ikke nytt frikjøp. Verifisert i appen 30.11.2026: 1 frikjøp inn i GW12 (Wildcard) → 1 frikjøp inn i GW13.
+
 ## 4. Deadliner — hele sesongen
 
 ⚠️ **Tabellen er i norsk tid.** Regelsiden viser deadliner i innlogget brukers lokale tid. Kryssjekket mot API-ets UTC-stempler på fem ankere (GW1, GW6, GW13, GW19, GW38) — alle stemmer. Britisk tid er én time tidligere.

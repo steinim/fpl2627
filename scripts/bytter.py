@@ -169,9 +169,8 @@ def frikjop(historikk: dict, kjente_bytter: dict[int, int], til_runde: int,
             neste = 1
             forklaring.append(f"GW{e}: første runde → 1")
         elif chip in ("wildcard", "freehit"):
-            neste = min(maks, ft + 1)
-            forklaring.append(f"GW{e}: {chip}, sparte overlever (05); +1 etter chipen ikke verifisert → {neste}")
-            feil.append(f"frikjøp etter {chip} i GW{e} er ikke verifisert mot 05 — kontroller i appen og bruk --frikjop")
+            neste = ft
+            forklaring.append(f"GW{e}: {chip}, sparte overlever, ingen +1 i chiprunden (05) → {neste}")
         else:
             hits = max(0, brukt - ft)
             if kostnad is not None and kostnad != HIT * hits:
