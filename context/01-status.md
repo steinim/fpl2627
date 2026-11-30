@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 27. november 2026, før GW12. Wildcardbeslutningen fra 26.11. ble tatt i en økt som ikke skrev til repoet; ført inn her 27.11. fra den samtalen.*
+*Sist oppdatert: 30. november 2026, før GW13.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -52,7 +52,19 @@ Claude spiller laget: foreslår og begrunner bytter, kaptein og chips. Brukeren 
 
 Oppstilling 3-4-3: Trafford; De Cuyper, Silva, Justin; Fernandes (C), Gibbs-White (V), Tavernier, Groß; Haaland, Barry, Evanilson. Benk: Tzolakis, Le Fée, Van Hecke, Thomas. Evanilson starter foran Le Fée (overstyrer modellen med 0,50, begrunnet med markedets lagmål). **Endret 27.11.: kaptein Gibbs-White, vise Barry. Fernandes på benken, Le Fée starter.** Fernandes har virus (FPL «d» 75 % kl. 14:29 UTC), avgjøres lørdag morgen — etter deadline. Selv frisk ga modellen ham bare 0,39 mer enn Le Fée (5,29 mot 4,90); et innhopp på slutten (1–2 poeng, ingen automatisk innbytter) koster rundt 3,4. Benk: Tzolakis, Fernandes, Van Hecke, Thomas — Fernandes dekker Groß (belastningsspørsmål før Newcastle).
 
-Bank £0,2m. Frikjøp inn i GW13: 2. Alle 15 med status «a» i speilet 27.11. 10:07 UTC.
+Bank £0,2m. Frikjøp inn i GW13: 1 (rettet 30.11.; chiprunden gir ikke +1, `05`). Alle 15 med status «a» i speilet 27.11. 10:07 UTC.
+
+## GW13 — besluttet 30.11., deadline tirsdag 1.12. kl. 19:30
+
+**Ingen bytter.** Frikjøpet rulles (1 → 2 inn i GW14; bekreftet i appen 30.11.). `bytter.py` 30.11.: spar 296,31 over GW13–17; beste plan (GW14: Van Hecke → Hill, Evanilson → Calvert-Lewin) +0,69 — støy.
+
+Oppstilling 3-4-3: Tzolakis; Silva, Van Hecke, Thomas; Fernandes, Tavernier, Gibbs-White, Groß; Haaland (C), Barry, Evanilson. Vise: Tavernier. Benk: Trafford, De Cuyper, Justin, Le Fée (kne, «d» 25 %, 29.11.).
+
+Bank £0,2m. Klubber: BOU 3 · BHA 2 · LEE 2 · øvrige 1. Keeper/forsvar £34,4m.
+
+**Fernandes vurdert 30.11., beholdes:** 6 mål+assist på 7,13 xGI (ikke underprestasjon); 33 av 51 poeng i GW2 og GW10. Robust 20,15 mot Gibbs-White 21,81 til £3,8m mindre — er salgskandidaten når £3–4m trengs. Beste salgsplan −1,36.
+
+**Mbeumo:** innbytter i GW12 (45 min) under Pochettino, ingen mål siden GW7. Modellens startandel 1,0 (grunnlag GW1–11) er for høy til GW12 er i grunnlaget.
 
 ## Åpne saker
 

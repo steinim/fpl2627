@@ -518,6 +518,14 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 
 ## Feillogg
 
+### 30.11.2026: frikjøp etter wildcard antatt, skriptets stopp overstyrt
+
+**Hva skjedde:** `bytter.py` stoppet fordi frikjøp etter wildcard i GW12 ikke var verifisert mot `05`. Claude overstyrte med `--frikjop 2` med `01-status.md` som kilde. Appen viste 1. Konklusjonen (ingen bytter) holdt med 1, men antakelsen sto i svaret.
+
+**Rotårsak:** statusfila gjentok en antakelse fra 26.11.; en kontekstfil ble brukt som verifisering av en regel den ikke er kilde for.
+
+**Avledet regel:** stopper et skript på en uverifisert regel, spør brukeren (appen) før overstyring. En annen kontekstfil er ikke verifisering. Regelen (ingen +1 i chiprunden) står nå i `05`, og `bytter.py` regner den uten stopp.
+
 ### 26.11.2026: Wildcard utsatt på dato og uten terskel
 
 **Hva skjedde:** «Wildcard GW16» ble satt før sesongen på fikstursvanskelighet og ikke regnet før 19.11. Mens OR falt fra 669 925 til 3 469 937 (GW2–9) ble wildcard ikke vurdert. Fra 19.11. sto regelen «tas når gevinsten er tydelig større enn feilmarginen» uten tall.

@@ -80,9 +80,11 @@ class TestRegler(unittest.TestCase):
         _, _, feil = by.frikjop(self.historikk([0, 3], [0, 4]), {}, 3)
         self.assertTrue(feil)
 
-    def test_frikjop_etter_wildcard_er_feil(self):
-        _, _, feil = by.frikjop(self.historikk([0, 0, 5], chips=[(3, "wildcard")]), {}, 4)
-        self.assertTrue(any("wildcard" in x for x in feil))
+    def test_frikjop_etter_wildcard_uten_pluss_en(self):
+        # 05: sparte overlever chipen, chiprunden gir ikke +1 (verifisert i appen 30.11.2026: 1 inn i GW12 → 1 inn i GW13)
+        ft, _, feil = by.frikjop(self.historikk([0, 0, 5], chips=[(3, "wildcard")]), {}, 4)
+        self.assertEqual(ft, 2)  # GW1 → 1, GW2 → 2, GW3 wildcard → 2
+        self.assertFalse(feil)
 
     def test_frikjop_ukjent_runde(self):
         ft, _, feil = by.frikjop(self.historikk([0, 0]), {}, 4)
