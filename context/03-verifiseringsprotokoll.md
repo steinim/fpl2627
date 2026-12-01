@@ -518,6 +518,14 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 
 ## Feillogg
 
+### 01.12.2026: appens tilstand antatt etter fristen
+
+**Hva skjedde:** brukeren skrev «glemte fristen». Claude antok at GW12-laget sto, regnet et tap på 3,2 forventede poeng og skrev det til `01` (PR #14). Skjermbildet viste at GW13-oppstillingen allerede var satt riktig.
+
+**Rotårsak:** en uttalelse om å ha glemt noe ble lest som fakta om lagets tilstand. `entry/picks/gw13` fantes ikke i speilet, så tilstanden var ukjent.
+
+**Avledet regel:** lagets tilstand i appen etter en frist er ukjent til `picks` er speilet eller brukeren har vist den. Spør eller be om skjermbilde før tap regnes eller skrives til fil.
+
 ### 30.11.2026: frikjøp etter wildcard antatt, skriptets stopp overstyrt
 
 **Hva skjedde:** `bytter.py` stoppet fordi frikjøp etter wildcard i GW12 ikke var verifisert mot `05`. Claude overstyrte med `--frikjop 2` med `01-status.md` som kilde. Appen viste 1. Konklusjonen (ingen bytter) holdt med 1, men antakelsen sto i svaret.

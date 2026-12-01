@@ -62,7 +62,7 @@ Oppstilling 3-4-3: Tzolakis; Silva, Van Hecke, Thomas; Fernandes, Tavernier, Gib
 
 Bank £0,2m. Klubber: BOU 3 · BHA 2 · LEE 2 · øvrige 1. Keeper/forsvar £34,4m.
 
-**Fristen gikk ut uten endring (brukeren 1.12. 20:11).** Laget fra GW12 står: Trafford; Silva, De Cuyper, Justin; Groß, Gibbs-White (C), Le Fée, Tavernier; Evanilson, Barry (V), Haaland. Benk: Tzolakis, Fernandes, Van Hecke, Thomas. Le Fée er «i» (kne, «expected back 13 Dec», FPL 1.12.) → Fernandes kommer inn automatisk. Ny kjøring 1.12. 19:12 UTC (`--fra-runde 13 --frikjop 1`, data 04:12 UTC) ga samme beslutning: ingen bytter, Haaland (C). Tapt forventning mot planen i GW13: ca. 3,2 (elleveren 47,65 mot 49,86, kaptein Gibbs-White 4,93 mot Haaland 5,95), før innbytterledd. Frikjøp inn i GW14: 2 (ubrukt overføres, `05`) — uendret mot planen.
+**Satt i appen før fristen (skjermbilde 1.12. 20:17):** oppstillingen over, Haaland (C), Tavernier (V). Le Fée er «i» (kne, «expected back 13 Dec», FPL 1.12.), sist på benken. Frikjøp inn i GW14: 2.
 
 **Fernandes vurdert 30.11., beholdes:** 6 mål+assist på 7,13 xGI (ikke underprestasjon); 33 av 51 poeng i GW2 og GW10. Robust 20,15 mot Gibbs-White 21,81 til £3,8m mindre — er salgskandidaten når £3–4m trengs. Beste salgsplan −1,36.
 
