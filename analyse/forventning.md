@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 01.12.2026 kl. 19:12 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–12 (data_checked). Horisont: GW14–18. Fraværsfil: context/fravaer.csv.*
+*Generert 02.12.2026 kl. 05:53 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–12 (data_checked). Horisont: GW14–18. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–12 summerer til sesongtotalene for alle 675 spillere, 19 felt
-- ✅ Speilet hentet 01.12.2026 04:12 UTC, 15.0 t gammelt ved kjøring
+- ✅ Rundedata GW1–12 summerer til sesongtotalene for 602 spillere, 19 felt; 73 spillere på lag som har spilt i GW13 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 02.12.2026 04:58 UTC, 0.9 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -58,9 +58,9 @@ Formelen står i toppen av `scripts/forventning.py`.
 | COV | 0.81 | 1.09 |
 | HUL | 0.78 | 1.06 |
 
-## Troppen (picks GW12)
+## Troppen (picks GW13)
 
-Bytter gjort etter GW12-deadline vises ikke.
+Bytter gjort etter GW13-deadline vises ikke.
 
 | Spiller | Lag | Pos | Pris | GW14 | GW15 | GW16 | GW17 | GW18 | Sum | Robust | xGI/90 | Uten beste | Start | DC | Str | Flagg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -72,10 +72,10 @@ Bytter gjort etter GW12-deadline vises ikke.
 | Van Hecke ★ | TOT | DEF | 5.3 | 3.40 | 3.84 | 2.98 | 3.39 | 3.34 | **16.95** | 15.61 | 0.22 | 0.14 | 1.00 | 4/12 |  | — |
 | Thomas ★ | COV | DEF | 4.0 | 2.88 | 3.51 | 2.70 | 3.27 | 3.13 | **15.49** | 15.13 | 0.15 | 0.12 | 1.00 | 6/10 |  | — |
 | B.Fernandes ★ | MUN | MID | 11.6 | 5.71 | 5.06 | 3.72 | 4.96 | 5.07 | **24.53** | 21.31 | 0.65 | 0.46 | 0.93 | 1/11 | 1 | første straffeskytter (penalties_order 1) |
-| Gibbs-White ★ | NFO | MID | 7.8 | 4.95 | 4.52 | 5.07 | 4.54 | 4.40 | **23.47** | 22.68 | 0.59 | 0.54 | 1.00 | 0/11 | 1 | første straffeskytter (penalties_order 1) |
+| Gibbs-White ★ | NFO | MID | 7.9 | 4.95 | 4.52 | 5.07 | 4.54 | 4.40 | **23.47** | 22.68 | 0.59 | 0.54 | 1.00 | 0/11 | 1 | første straffeskytter (penalties_order 1) |
 | Tavernier ★ | BOU | MID | 6.9 | 5.33 | 3.73 | 5.20 | 4.16 | 4.63 | **23.05** | 21.51 | 0.64 | 0.56 | 1.00 | 1/12 | 3 | — |
 | Groß ★ | BHA | MID | 6.4 | 4.04 | 4.63 | 4.88 | 3.93 | 3.74 | **21.23** | 19.46 | 0.54 | 0.45 | 1.00 | 1/12 | 1 | første straffeskytter (penalties_order 1) |
-| E.Le Fée ★ | SUN | MID | 5.7 | 0.00 | 4.50 | 4.89 | 4.10 | 4.11 | **17.60** | 16.05 | 0.52 | 0.44 | 1.00 | 1/12 | 1 | første straffeskytter (penalties_order 1) | FPL-sjansen gjelder GW13; brukt for GW14 | GW14: ute til 13.12. ifølge FPL-nyhet | GW15: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) | GW16: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) | GW17: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) | GW18: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) |
+| E.Le Fée ★ | SUN | MID | 5.7 | 0.00 | 4.50 | 4.89 | 4.10 | 4.11 | **17.60** | 16.05 | 0.52 | 0.44 | 1.00 | 1/12 | 1 | første straffeskytter (penalties_order 1) | GW14: ute til 13.12. ifølge FPL-nyhet | GW15: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) | GW16: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) | GW17: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) | GW18: tilgjengelig f.o.m. 13.12. (tolket fra FPL-nyhet) |
 | Haaland ★ | MCI | FWD | 15.7 | 5.34 | 6.01 | 6.08 | 5.22 | 5.15 | **27.80** | 26.59 | 0.79 | 0.72 | 1.00 | 0/12 | 1 | første straffeskytter (penalties_order 1) |
 | Barry ★ | EVE | FWD | 5.7 | 5.02 | 4.30 | 4.25 | 4.82 | 4.42 | **22.81** | 21.20 | 0.72 | 0.64 | 1.00 | 0/12 | 1 | første straffeskytter (penalties_order 1) |
 | Evanilson ★ | BOU | FWD | 6.7 | 4.92 | 3.47 | 4.82 | 3.83 | 4.36 | **21.40** | 19.81 | 0.61 | 0.52 | 1.00 | 0/12 |  | — |
@@ -109,7 +109,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Murillo | NFO | DEF | 5.5 | 3.58 | 3.54 | 4.06 | 3.07 | 3.36 | **17.62** | 17.20 | 0.16 | 0.14 | 1.00 | 8/12 |  | — |
 | Justin ★ | LEE | DEF | 4.6 | 4.08 | 2.88 | 3.71 | 3.14 | 3.52 | **17.32** | 16.74 | 0.18 | 0.14 | 1.00 | 4/12 |  | — |
 | Virgil | LIV | DEF | 6.4 | 3.19 | 3.56 | 3.81 | 3.60 | 3.16 | **17.32** | 17.04 | 0.09 | 0.08 | 1.00 | 7/12 |  | — |
-| Bogle | LEE | DEF | 4.9 | 4.18 | 2.79 | 3.73 | 3.09 | 3.48 | **17.28** | 15.98 | 0.31 | 0.25 | 1.00 | 0/12 |  | FPL-sjansen gjelder GW13; brukt for GW14 | GW14: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW15: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW16: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW17: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW18: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) |
+| Bogle | LEE | DEF | 4.9 | 4.18 | 2.79 | 3.73 | 3.09 | 3.48 | **17.28** | 15.98 | 0.31 | 0.25 | 1.00 | 0/12 |  | GW14: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW15: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW16: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW17: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) | GW18: tilgjengelig f.o.m. 05.12. (tolket fra FPL-nyhet) |
 | Jacquet | LIV | DEF | 5.2 | 3.14 | 3.51 | 3.75 | 3.55 | 3.11 | **17.07** | 16.75 | 0.08 | 0.06 | 1.00 | 6/12 |  | — |
 | Van Hecke ★ | TOT | DEF | 5.3 | 3.40 | 3.84 | 2.98 | 3.39 | 3.34 | **16.95** | 15.61 | 0.22 | 0.14 | 1.00 | 4/12 |  | — |
 | Konsa | ARS | DEF | 4.9 | 3.67 | 3.38 | 3.33 | 3.14 | 3.21 | **16.74** | 16.17 | 0.07 | 0.04 | 0.99 | 4/10 |  | UAVKLART FRAVÆR GW1 — telt som ikke-start; før årsaken i context/fravaer.csv |
@@ -122,7 +122,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Spiller | Lag | Pos | Pris | GW14 | GW15 | GW16 | GW17 | GW18 | Sum | Robust | xGI/90 | Uten beste | Start | DC | Str | Flagg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | B.Fernandes ★ | MUN | MID | 11.6 | 5.71 | 5.06 | 3.72 | 4.96 | 5.07 | **24.53** | 21.31 | 0.65 | 0.46 | 0.93 | 1/11 | 1 | første straffeskytter (penalties_order 1) |
-| Gibbs-White ★ | NFO | MID | 7.8 | 4.95 | 4.52 | 5.07 | 4.54 | 4.40 | **23.47** | 22.68 | 0.59 | 0.54 | 1.00 | 0/11 | 1 | første straffeskytter (penalties_order 1) |
+| Gibbs-White ★ | NFO | MID | 7.9 | 4.95 | 4.52 | 5.07 | 4.54 | 4.40 | **23.47** | 22.68 | 0.59 | 0.54 | 1.00 | 0/11 | 1 | første straffeskytter (penalties_order 1) |
 | Tavernier ★ | BOU | MID | 6.9 | 5.33 | 3.73 | 5.20 | 4.16 | 4.63 | **23.05** | 21.51 | 0.64 | 0.56 | 1.00 | 1/12 | 3 | — |
 | Groß ★ | BHA | MID | 6.4 | 4.04 | 4.63 | 4.88 | 3.93 | 3.74 | **21.23** | 19.46 | 0.54 | 0.45 | 1.00 | 1/12 | 1 | første straffeskytter (penalties_order 1) |
 | Mbeumo | MUN | MID | 7.7 | 4.49 | 4.09 | 3.10 | 4.13 | 4.25 | **20.05** | 17.79 | 0.62 | 0.48 | 0.70 | 0/11 | 2 | — |
