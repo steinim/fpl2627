@@ -83,7 +83,13 @@ Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostn
 
 ## GW14 — deadline lørdag 5.12. kl. 12:00
 
-Kaptein **Haaland**, vise Fernandes (så lenge han er i troppen). Modellen ga Fernandes 5,71 mot 5,34; forskjellen er støy, og Haaland har 8+ poeng i 7 av 13 runder mot Fernandes' 2 av 12. Ingen chip: ingen blank- eller dobbeltrunde, og Le Fée (0,00) står på benken.
+**Foreløpig oppstilling 3-4-3:** Trafford; Silva, Justin, De Cuyper; Fernandes (C), Tavernier, Gibbs-White, Groß; Haaland (V), Barry, Evanilson. Benk: Tzolakis, Van Hecke, Thomas, Le Fée. Ingen bytter (frikjøp 2 → 3 inn i GW15). Ingen chip: ingen blank- eller dobbeltrunde, og Le Fée (0,00) står på benken.
+
+**Kaptein Fernandes, vise Haaland** (endret 4.12. kveld fra Haaland). Vår modell 5,71 mot 5,34, FFH 6,5 mot 6,1 — to uavhengige modeller samme vei. Fernandes er første straffeskytter, hjemme mot Coventry; topp 10k eier Haaland 95 % (FFH), så kapteinen er rankflyttende. Byttet til Haaland tidligere samme dag bygde på haul-frekvens i GW1–13 — trend, ikke mekanisme (`03`). Kapteinsvalget er for én runde og endrer ikke salget i GW15.
+
+**Rettet 4.12.:** Pochettino har ledet Man Utd i tre ligakamper, ikke to: 0–4 Liverpool (22.11.), 0–4 Brentford, 1–2 Newcastle.
+
+**Kilder 4.12.:** FFH-nyhetsbrev (brukes). LazyFPL forkastet etter regel 6 — anbefaler å starte Mbeumo «mot Crystal Palace», som er Man Utds GW15-kamp.
 
 ## Åpne saker
 
