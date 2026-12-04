@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 30. november 2026, før GW13.*
+*Sist oppdatert: 4. desember 2026, før GW14 — Man Utd-forbud og Fernandes ut.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -66,7 +66,24 @@ Bank £0,2m. Klubber: BOU 3 · BHA 2 · LEE 2 · øvrige 1. Keeper/forsvar £34,
 
 **Fernandes vurdert 30.11., beholdes:** 6 mål+assist på 7,13 xGI (ikke underprestasjon); 33 av 51 poeng i GW2 og GW10. Robust 20,15 mot Gibbs-White 21,81 til £3,8m mindre — er salgskandidaten når £3–4m trengs. Beste salgsplan −1,36.
 
-**Mbeumo:** innbytter i GW12 (45 min) under Pochettino, ingen mål siden GW7. Modellens startandel 1,0 (grunnlag GW1–11) er for høy til GW12 er i grunnlaget.
+## Beslutning 4.12.: ingen Man Utd-spillere resten av sesongen
+
+Besluttet av brukeren. Man Utd er nr. 19 etter GW13 (8 poeng, 15–29, 1 seier på 13). 9 av 15 mål kom i GW2 (5–2 Ipswich) og GW10 (4–4 Villa); de andre elleve kampene ga 0,55 per kamp. Fernandes' poeng følger de samme to kampene (23 og 10; 2 poeng eller mindre i 10 av 12 starter). **Regelen overstyrer `bytter.py`**, som holder Man Utds angrep oppe (A 1,16; prior 1,21) og derfor foreslår Mbeumo og Fernandes. Vurderes på nytt før GW19, eller tidligere hvis Man Utd scorer i minst fire av seks kamper under Pochettino.
+
+**Fernandes selges.** Tidspunkt (GW14 eller GW15) avgjøres før GW14-fristen. `bytter.py` 4.12. mot spar 295,00 (robust 275,07), GW14–18:
+
+| Pakke | Endring | Robust |
+|---|---|---|
+| GW14: Fernandes → Rogers, Evanilson → Isak | −5,45 | −1,63 |
+| GW14: Fernandes → Ødegaard, Evanilson → Isak | −5,50 | −2,46 |
+| GW14: Fernandes → Rogers (alene) | −7,29 | −4,01 |
+| GW15: Fernandes → Ødegaard, Evanilson → Isak | −2,37 | −0,55 |
+
+Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostnaden er overvurdert med et ukjent beløp. Minimumskravene i `03` er ikke gjennomført for Rogers, Ødegaard eller Isak.
+
+## GW14 — deadline lørdag 5.12. kl. 12:00
+
+Kaptein **Haaland**, vise Fernandes (så lenge han er i troppen). Modellen ga Fernandes 5,71 mot 5,34; forskjellen er støy, og Haaland har 8+ poeng i 7 av 13 runder mot Fernandes' 2 av 12. Ingen chip: ingen blank- eller dobbeltrunde, og Le Fée (0,00) står på benken.
 
 ## Åpne saker
 
