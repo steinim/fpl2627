@@ -228,29 +228,12 @@ Ingen spillere i troppen berøres.
 
 ## Kampprogram — generert fra speilet
 
-*Generert 02.12.2026 kl. 14:38 UTC av `scripts/gen_kampprogram.py` fra `fpl-data`. **Rør ikke denne blokka for hånd** — endringer blir overskrevet ved neste kjøring. Endringsloggen og verifiseringsnotatene ligger under markøren.*
+*Generert 05.12.2026 kl. 23:28 UTC av `scripts/gen_kampprogram.py` fra `fpl-data`. **Rør ikke denne blokka for hånd** — endringer blir overskrevet ved neste kjøring. Endringsloggen og verifiseringsnotatene ligger under markøren.*
 
 **Strukturkontroll: ingen avvik.** 380 kamper, 38 runder, 20 lag, alle runder med nøyaktig 10 kamper og 20 unike lag. Ingen blankrunde, ingen dobbelrunde, 0 kamper med foreløpig klokkeslett. csv og json i speilet er identiske.
 
-**Spillerkolonnen bygger på `entry/picks/gw13.csv`** (15 spillere) — nyeste tilgjengelige øyeblikksbilde. Bytter gjort etter GW13-deadline vises ikke.
+**Spillerkolonnen bygger på `entry/picks/gw14.csv`** (15 spillere) — nyeste tilgjengelige øyeblikksbilde. Bytter gjort etter GW14-deadline vises ikke.
 
-
-### GW14
-
-| Dato | UK-tid | Kamp | Troppen |
-|---|---|---|---|
-| lør 5.12. | 12:30 | Chelsea – Liverpool | — |
-| lør 5.12. | 15:00 | Aston Villa – Crystal Palace | — |
-| lør 5.12. | 15:00 | Bournemouth – Hull City | Evanilson, Silva, Tavernier, Tzolakis |
-| lør 5.12. | 15:00 | Leeds – Ipswich Town | Justin, Trafford |
-| lør 5.12. | 15:00 | Man Utd – Coventry City | B.Fernandes, Thomas |
-| lør 5.12. | 17:30 | Nott'm Forest – Brighton | De Cuyper, Gibbs-White, Groß |
-| lør 5.12. | 20:00 | Brentford – Man City | Haaland |
-| søn 6.12. | 14:00 | Everton – Fulham | Barry |
-| søn 6.12. | 14:00 | Newcastle – Sunderland | E.Le Fée |
-| søn 6.12. | 16:30 | Spurs – Arsenal | Van Hecke |
-
-15 spillere i spill. Interne oppgjør: Bournemouth–Hull City (4), Man Utd–Coventry City (2), Nott'm Forest–Brighton (3).
 
 ### GW15
 
@@ -320,15 +303,32 @@ Ingen spillere i troppen berøres.
 
 15 spillere i spill. Interne oppgjør: Hull City–Leeds (3), Spurs–Brighton (3), Everton–Man City (2), Man Utd–Sunderland (2).
 
+### GW19
+
+| Dato | UK-tid | Kamp | Troppen |
+|---|---|---|---|
+| fre 1.1. | 20:00 | Leeds – Everton | Barry, Justin, Trafford |
+| lør 2.1. | 12:30 | Brighton – Man Utd | B.Fernandes, De Cuyper, Groß |
+| lør 2.1. | 15:00 | Arsenal – Ipswich Town | — |
+| lør 2.1. | 15:00 | Brentford – Crystal Palace | — |
+| lør 2.1. | 15:00 | Liverpool – Coventry City | Thomas |
+| lør 2.1. | 15:00 | Nott'm Forest – Fulham | Gibbs-White |
+| lør 2.1. | 15:00 | Sunderland – Hull City | E.Le Fée, Tzolakis |
+| lør 2.1. | 17:30 | Bournemouth – Aston Villa | Evanilson, Silva, Tavernier |
+| søn 3.1. | 14:00 | Chelsea – Newcastle | — |
+| søn 3.1. | 16:30 | Man City – Spurs | Haaland, Van Hecke |
+
+15 spillere i spill. Interne oppgjør: Leeds–Everton (3), Brighton–Man Utd (3), Sunderland–Hull City (2), Man City–Spurs (2).
+
 ### Deadlines
 
 | Runde | Deadline (UTC) | Deadline (UK) |
 |---|---|---|
-| GW14 | `2026-12-05T11:00:00Z` | lør 5.12. 11:00 |
 | GW15 | `2026-12-12T13:30:00Z` | lør 12.12. 13:30 |
 | GW16 | `2026-12-19T11:00:00Z` | lør 19.12. 11:00 |
 | GW17 | `2026-12-26T11:00:00Z` | lør 26.12. 11:00 |
 | GW18 | `2026-12-29T18:00:00Z` | tir 29.12. 18:00 |
+| GW19 | `2027-01-01T18:30:00Z` | fre 1.1. 18:30 |
 
 ### Rundestruktur, alle 38
 
@@ -349,7 +349,7 @@ Antall ulike avsparkstidspunkt per runde. Står alle ti kampene på samme slott,
 | GW11 | 10 | 6 | 21.11.–23.11. |
 | GW12 | 10 | 6 | 27.11.–29.11. |
 | GW13 | 10 | 4 | 01.12.–03.12. |
-| GW14 | 10 | 6 | 05.12.–06.12. |
+| GW14 | 10 | 7 | 05.12.–06.12. |
 | GW15 | 10 | 6 | 12.12.–14.12. |
 | GW16 | 10 | 6 | 19.12.–21.12. |
 | GW17 | 10 | 7 | 26.12.–27.12. |
