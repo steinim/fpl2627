@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 4. desember 2026, før GW14 — Man Utd-forbud og Fernandes ut.*
+*Sist oppdatert: 5. desember 2026, før GW14-fristen — statuskjøring.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -81,7 +81,13 @@ Besluttet av brukeren. Man Utd er nr. 19 etter GW13 (8 poeng, 15–29, 1 seier p
 
 Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostnaden er overvurdert med et ukjent beløp. Minimumskravene i `03` er ikke gjennomført for Rogers, Ødegaard eller Isak.
 
+## GW13 — fasit
+
+56 poeng (snitt 43). OR 1 479 555 (`entry/history.csv`, data_checked). Totalt 766.
+
 ## GW14 — deadline lørdag 5.12. kl. 12:00
+
+**Endelig 5.12. kl. 10:30, etter statuskjøring:** oppstillingen under står. Alle 15 «a» unntatt Le Fée («i», kne, «expected back 13 Dec») i speilet 5.12. `forventning.py` med GW1–13 (02:27 UTC, ingen ❌): Fernandes 5,78, Haaland 5,48, Barry 5,24, Gibbs-White 5,22. `bytter.py` spar 290,93; beste plan (Van Hecke → Hill, Tavernier → Barnes) +2,60, robust +1,93 — **avvist**: drevet av Tavernier-skjevheten under (åpne saker), og bruker frikjøpene GW15-salget av Fernandes trenger. Pressekonferanser 3.–5.12.: Van Hecke tatt av i GW13 for gult kort, ikke skade (De Zerbi); Maresca «full squad», antyder rotasjon, Haaland «playing many minutes, is doing well»; Bogle tilbake hos Leeds, men Justin har startet 13 av 13 med Bogle i laget.
 
 **Foreløpig oppstilling 3-4-3:** Trafford; Silva, Justin, De Cuyper; Fernandes (C), Tavernier, Gibbs-White, Groß; Haaland (V), Barry, Evanilson. Benk: Tzolakis, Van Hecke, Thomas, Le Fée. Ingen bytter (frikjøp 2 → 3 inn i GW15). Ingen chip: ingen blank- eller dobbeltrunde, og Le Fée (0,00) står på benken.
 
@@ -94,6 +100,7 @@ Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostn
 ## Åpne saker
 
 - **B.Fernandes:** benket av Carrick i GW8 (`fravaer.csv`, telles som ikke-start-risiko; startandel 0,85). Carrick er sparket og Pochettino tatt over fra 18.11. (Man Utd, bekreftet 13.11.). Mekanismen bak raden er borte, men ingen årsakskategori i `fravaer.csv` passer, og å lage en er en modellendring. Står som kjent skjevhet: Fernandes er undervurdert med omtrent 0,15 i startsannsynlighet.
+- **Tavernier undervurdert etter GW13:** benket for sykdom (Rose 3.12.), kom inn i 28 min. `forventning.py` teller enhver innbytteropptreden som ikke-start uansett årsak; `fravaer.csv` dekker bare runder med 0 minutter. Startandel 0,70 (siste tre 0,67) mot 1,0 før. Å rette det er en modellendring (tilbaketest). Inntil da: planer som selger Tavernier vurderes med dette i mente.
 - **Gule kort:** Tavernier og Groß har 4 (summert fra `live/gw1–10.csv`). Ett til gir én kamps utestengelse. Ikke prissatt i modellen; benken dekker.
 - **Rank:** OR 3 024 051 etter GW10 (596 poeng). *(Rettet 21.11.: 2 068 776 var rundeplasseringen i GW10, ikke OR.)* Gapet til topp 100k lukkes ikke av en tropp som bare unngår tabber, og skal styre hvordan wildcardet bygges.
 - **Modell, tilgjengelighet:** FPL-sjansen brukes for neste runde, full tilgjengelighet etter. For spillere som er borte (to+ runder uten minutter) stemmer det. For spillere som **spiller med flagg** (knock) er det for høyt: 0,64–0,71 av forventet i rundene etter, ikke 1,00 (n = 26–61). Ikke endret ennå: én sesong, sju runder, overlappende observasjoner, og tilbaketesten på to sesonger kan ikke teste tilgjengelighet (historikken har ingen flagg). Plan: tilpass på GW3–14, test på GW15–19, endre `tilgjengelighet()` bare hvis det holder.
