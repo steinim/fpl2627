@@ -1,13 +1,14 @@
 # Forventede poeng — generert
 
-*Generert 06.12.2026 kl. 01:41 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–13 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
+*Generert 06.12.2026 kl. 21:52 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–13 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–13 summerer til sesongtotalene for 193 spillere, 19 felt; 486 spillere på lag som har spilt i GW14 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 06.12.2026 01:08 UTC, 0.5 t gammelt ved kjøring
+- ✅ Rundedata GW1–13 summerer til sesongtotalene for 0 spillere, 19 felt; 679 spillere på lag som har spilt i GW14 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 06.12.2026 18:08 UTC, 3.7 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
+- ⚠️ 23 spillere på lag som har spilt i GW14 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Raya minutes: sesong 1225, runder 1228; Raya bps: sesong 275, runder 277; Raya expected_goals_conceded: sesong 13.15, runder 13.28
 
 ## Modell og estimerte parametre
 
@@ -114,8 +115,8 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Hall | NEW | DEF | 5.2 | 3.61 | 2.96 | 3.16 | 3.48 | 2.98 | **16.20** | 15.96 | 0.14 | 0.12 | 1.00 | 7/13 |  | — |
 | Ajer | BRE | DEF | 4.6 | 3.07 | 3.39 | 3.16 | 3.16 | 3.21 | **15.99** | 15.02 | 0.11 | 0.06 | 1.00 | 6/13 |  | — |
 | Thomas ★ | COV | DEF | 4.0 | 3.62 | 2.78 | 3.36 | 3.19 | 2.68 | **15.62** | 15.29 | 0.13 | 0.10 | 1.00 | 7/11 |  | — |
+| Mukiele | SUN | DEF | 5.3 | 3.31 | 3.30 | 2.97 | 2.56 | 3.41 | **15.55** | 14.43 | 0.14 | 0.07 | 0.92 | 7/11 |  | UAVKLART FRAVÆR GW1, GW9 — telt som ikke-start; før årsaken i context/fravaer.csv | én kamp (GW4) står for 50% av xGI |
 | N.Williams | NFO | DEF | 4.8 | 3.07 | 3.56 | 2.59 | 2.86 | 3.34 | **15.42** | 14.91 | 0.18 | 0.15 | 1.00 | 2/13 |  | — |
-| Van Hecke ★ | TOT | DEF | 5.3 | 3.61 | 2.80 | 3.22 | 3.16 | 2.61 | **15.41** | 14.17 | 0.22 | 0.14 | 1.00 | 4/13 |  | — |
 
 ### MID
 

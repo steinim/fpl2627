@@ -1,15 +1,16 @@
 # Byttepakker — generert
 
-*Generert 06.12.2026 kl. 10:19 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
+*Generert 06.12.2026 kl. 21:52 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–13 summerer til sesongtotalene for 193 spillere, 19 felt; 486 spillere på lag som har spilt i GW14 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 06.12.2026 09:24 UTC, 0.9 t gammelt ved kjøring
+- ✅ Rundedata GW1–13 summerer til sesongtotalene for 0 spillere, 19 felt; 679 spillere på lag som har spilt i GW14 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 06.12.2026 18:08 UTC, 3.7 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 16 overganger stemmer med historikken i alle 14 runder
 - ✅ Frikjøp til GW15: 3. Kostnaden i hver runde stemmer med historikken
+- ⚠️ 23 spillere på lag som har spilt i GW14 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Raya minutes: sesong 1225, runder 1228; Raya bps: sesong 275, runder 277; Raya expected_goals_conceded: sesong 13.15, runder 13.28
 
 **Frikjøp, runde for runde:** GW1: første runde → 1 · GW2: 1 frikjøp, 0 brukt → 2 · GW3: 2 frikjøp, 0 brukt → 3 · GW4: 3 frikjøp, 2 brukt → 2 · GW5: 2 frikjøp, 0 brukt → 3 · GW6: 3 frikjøp, 1 brukt → 3 · GW7: 3 frikjøp, 3 brukt → 1 · GW8: 1 frikjøp, 0 brukt → 2 · GW9: 2 frikjøp, 2 brukt → 1 · GW10: 1 frikjøp, 0 brukt → 2 · GW11: 2 frikjøp, 2 brukt → 1 · GW12: wildcard, sparte overlever, ingen +1 i chiprunden (05) → 1 · GW13: 1 frikjøp, 0 brukt → 2 · GW14: 2 frikjøp, 0 brukt → 3
 
@@ -23,21 +24,21 @@ Bank **£0.2m**, frikjøp **3**. Salgspris etter regelen i `05`.
 
 | Spiller | Lag | Pos | Nå | Kjøpt | Salgspris | Sum GW15–19 | Robust | P(spiller) GW15 | Eid |
 |---|---|---|---|---|---|---|---|---|---|
-| Tzolakis | HUL | GKP | £4.7m | £4.7m | £4.7m | 15.75 | 15.75 | 0.91 | 14.1 % |
+| Tzolakis | HUL | GKP | £4.7m | £4.7m | £4.7m | 15.75 | 15.75 | 0.91 | 14.2 % |
 | Trafford | LEE | GKP | £5.2m | £5.1m | £5.1m | 15.75 | 15.74 | 0.91 | 10.3 % |
 | De Cuyper | BHA | DEF | £5.7m | £5.5m | £5.6m | 20.02 | 17.79 | 0.91 | 52.2 % |
-| Silva | BOU | DEF | £5.2m | £5.1m | £5.1m | 18.94 | 18.01 | 0.91 | 6.4 % |
+| Silva | BOU | DEF | £5.2m | £5.1m | £5.1m | 18.94 | 18.01 | 0.91 | 6.3 % |
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 16.46 | 15.94 | 0.91 | 3.3 % |
 | Thomas (COV) | COV | DEF | £4.0m | £4.0m | £4.0m | 15.62 | 15.29 | 0.91 | 6.5 % |
 | Van Hecke | TOT | DEF | £5.3m | £5.1m | £5.2m | 15.41 | 14.17 | 0.91 | 24.1 % |
-| Gibbs-White | NFO | MID | £7.9m | £7.8m | £7.8m | 24.32 | 23.62 | 0.91 | 13.6 % |
-| B.Fernandes | MUN | MID | £11.6m | £12.0m | £11.6m | 22.89 | 19.95 | 0.86 | 19.9 % |
-| Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 22.07 | 20.30 | 0.91 | 48.3 % |
-| Tavernier | BOU | MID | £7.0m | £6.4m | £6.7m | 20.11 | 18.80 | 0.91 | 38.4 % |
+| Gibbs-White | NFO | MID | £7.9m | £7.8m | £7.8m | 24.32 | 23.62 | 0.91 | 13.7 % |
+| B.Fernandes | MUN | MID | £11.6m | £12.0m | £11.6m | 22.89 | 19.95 | 0.86 | 20.1 % |
+| Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 22.07 | 20.30 | 0.91 | 48.2 % |
+| Tavernier | BOU | MID | £7.0m | £6.4m | £6.7m | 20.11 | 18.80 | 0.91 | 38.3 % |
 | E.Le Fée | SUN | MID | £5.6m | £5.7m | £5.6m | 18.35 | 16.72 | 0.69 | 2.1 % |
 | Haaland | MCI | FWD | £15.7m | £15.5m | £15.6m | 27.66 | 26.49 | 0.91 | 76.9 % |
-| Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 22.52 | 21.10 | 0.91 | 10.8 % |
-| Evanilson | BOU | FWD | £6.8m | £6.3m | £6.5m | 20.73 | 19.23 | 0.91 | 32.1 % |
+| Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 22.52 | 21.10 | 0.91 | 10.9 % |
+| Evanilson | BOU | FWD | £6.8m | £6.3m | £6.5m | 20.73 | 19.23 | 0.91 | 32.0 % |
 
 ## Spar — ingen bytter
 
@@ -45,7 +46,7 @@ Lagets forventede poeng: **288.59** over horisonten (robust 270.83). Per runde: 
 
 GW15: elleveren 47.10 + kapteinsledd 6.48 (Haaland, vise B.Fernandes) + innbytterledd 4.04. Benk: Trafford, Tavernier, Silva, Justin.
 
-## Beste planer (24827 lovlige av 64558 vurderte)
+## Beste planer (24808 lovlige av 64558 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -79,9 +80,9 @@ Beste tropp innenfor £100.1m (bank + salgspriser), funnet med lokalsøk på ell
 
 Per runde mot beste plan: GW15 -0.15, GW16 -0.36, GW17 -0.61, GW18 -1.15, GW19 +0.51.
 
-Ut (6): Trafford, Justin, B.Fernandes, Evanilson, Van Hecke, E.Le Fée. Inn (6): Steele £3.9m, Gabriel £8.2m, Jacquet £5.2m, Ødegaard £6.6m, Rudoni £5.1m, Isak £9.5m.
+Ut (6): Trafford, Justin, B.Fernandes, Evanilson, Van Hecke, E.Le Fée. Inn (6): Forster £3.9m, Gabriel £8.2m, Jacquet £5.2m, Ødegaard £6.6m, Rudoni £5.1m, Isak £9.5m.
 
-- Klubber etter: BHA 3 · ARS 2 · BOU 2 · COV 2 · LIV 2 · EVE 1 · HUL 1 · MCI 1 · NFO 1
+- Klubber etter: BOU 3 · ARS 2 · BHA 2 · COV 2 · LIV 2 · EVE 1 · HUL 1 · MCI 1 · NFO 1
 - Keeper- og forsvarsbudsjett (nåpris): £34.7m → £36.9m
 - Bank etter: £0.2m
 - Wildcardet beholder frikjøpene (`05`), planene bruker dem. Gevinsten over beste plan er det chipen kjøper i denne horisonten; det samme wildcardet senere kan være verdt mer eller mindre. Søket er ikke garantert optimalt.
@@ -138,10 +139,10 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Spiller | Lag | Pos | Pris | Eid | Sum GW15–19 | Robust | P(spiller) GW15 | Flagg |
 |---|---|---|---|---|---|---|---|---|
 | Horníček | NEW | GKP | £5.0m | 1.3 % | 14.79 | 14.71 | 0.91 | — |
-| Verbruggen | BHA | GKP | £4.8m | 26.4 % | 14.64 | 14.40 | 0.91 | — |
-| Kelleher | BRE | GKP | £5.0m | 5.8 % | 14.14 | 14.12 | 0.91 | — |
+| Verbruggen | BHA | GKP | £4.8m | 26.5 % | 14.64 | 14.40 | 0.91 | — |
+| Kelleher | BRE | GKP | £5.0m | 5.9 % | 14.14 | 14.12 | 0.91 | — |
 | Roefs | SUN | GKP | £4.8m | 2.2 % | 13.46 | 13.46 | 0.91 | — |
-| Lammens | MUN | GKP | £4.7m | 6.4 % | 13.32 | 13.27 | 0.91 | — |
+| Lammens | MUN | GKP | £4.7m | 6.3 % | 13.32 | 13.27 | 0.91 | — |
 | Sels | NFO | GKP | £4.9m | 1.2 % | 13.05 | 13.00 | 0.91 | — |
 | Leno | FUL | GKP | £4.5m | 4.0 % | 12.88 | 12.88 | 0.91 | — |
 | Kinsky | TOT | GKP | £4.5m | 17.4 % | 12.86 | 12.86 | 0.91 | — |
@@ -155,11 +156,11 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Muharemović | LEE | DEF | £5.3m | 11.7 % | 17.69 | 17.21 | 0.91 | — |
 | Elvedi | LEE | DEF | £4.5m | 0.3 % | 15.31 | 14.75 | 0.84 | UAVKLART FRAVÆR GW1, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Ødegaard | ARS | MID | £6.6m | 15.0 % | 20.90 | 18.94 | 0.91 | — |
-| Rogers | CHE | MID | £8.0m | 44.4 % | 19.72 | 18.79 | 0.91 | — |
-| Barnes | NEW | MID | £6.4m | 20.5 % | 19.72 | 18.11 | 0.91 | første straffeskytter (penalties_order 1) |
+| Rogers | CHE | MID | £8.0m | 44.1 % | 19.72 | 18.79 | 0.91 | — |
+| Barnes | NEW | MID | £6.4m | 20.7 % | 19.72 | 18.11 | 0.91 | første straffeskytter (penalties_order 1) |
 | Gomez (BHA) | BHA | MID | £5.1m | 4.2 % | 18.52 | 17.12 | 0.91 | — |
-| Isak | LIV | FWD | £9.5m | 29.3 % | 23.27 | 22.30 | 0.88 | UAVKLART FRAVÆR GW6 — telt som ikke-start; før årsaken i context/fravaer.csv |
-| Calvert-Lewin | LEE | FWD | £6.2m | 23.5 % | 20.27 | 18.82 | 0.91 | første straffeskytter (penalties_order 1) |
+| Isak | LIV | FWD | £9.5m | 29.2 % | 23.27 | 22.30 | 0.88 | UAVKLART FRAVÆR GW6 — telt som ikke-start; før årsaken i context/fravaer.csv |
+| Calvert-Lewin | LEE | FWD | £6.2m | 23.7 % | 20.27 | 18.82 | 0.91 | første straffeskytter (penalties_order 1) |
 
 ## Søkets omfang og forutsetninger
 
