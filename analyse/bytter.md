@@ -1,16 +1,15 @@
 # Byttepakker — generert
 
-*Generert 07.12.2026 kl. 01:52 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
+*Generert 07.12.2026 kl. 11:30 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–13 summerer til sesongtotalene for 0 spillere, 19 felt; 679 spillere på lag som har spilt i GW14 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 07.12.2026 00:34 UTC, 1.3 t gammelt ved kjøring
+- ✅ Speilet hentet 07.12.2026 08:51 UTC, 2.6 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 16 overganger stemmer med historikken i alle 14 runder
 - ✅ Frikjøp til GW15: 3. Kostnaden i hver runde stemmer med historikken
-- ⚠️ 18 spillere på lag som har spilt i GW14 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Raya expected_goals_conceded: sesong 13.30, runder 13; Gabriel expected_goals_conceded: sesong 13.56, runder 13.26; J.Timber expected_goals_conceded: sesong 8.84, runder 8.54
 
 **Frikjøp, runde for runde:** GW1: første runde → 1 · GW2: 1 frikjøp, 0 brukt → 2 · GW3: 2 frikjøp, 0 brukt → 3 · GW4: 3 frikjøp, 2 brukt → 2 · GW5: 2 frikjøp, 0 brukt → 3 · GW6: 3 frikjøp, 1 brukt → 3 · GW7: 3 frikjøp, 3 brukt → 1 · GW8: 1 frikjøp, 0 brukt → 2 · GW9: 2 frikjøp, 2 brukt → 1 · GW10: 1 frikjøp, 0 brukt → 2 · GW11: 2 frikjøp, 2 brukt → 1 · GW12: wildcard, sparte overlever, ingen +1 i chiprunden (05) → 1 · GW13: 1 frikjøp, 0 brukt → 2 · GW14: 2 frikjøp, 0 brukt → 3
 
@@ -30,11 +29,11 @@ Bank **£0.2m**, frikjøp **3**. Salgspris etter regelen i `05`.
 | Silva | BOU | DEF | £5.2m | £5.1m | £5.1m | 18.94 | 18.01 | 0.91 | 6.3 % |
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 16.46 | 15.94 | 0.91 | 3.3 % |
 | Thomas (COV) | COV | DEF | £4.0m | £4.0m | £4.0m | 15.62 | 15.29 | 0.91 | 6.5 % |
-| Van Hecke | TOT | DEF | £5.3m | £5.1m | £5.2m | 15.41 | 14.17 | 0.91 | 24.1 % |
+| Van Hecke | TOT | DEF | £5.3m | £5.1m | £5.2m | 15.41 | 14.17 | 0.91 | 24.2 % |
 | Gibbs-White | NFO | MID | £7.9m | £7.8m | £7.8m | 24.32 | 23.62 | 0.91 | 13.9 % |
-| B.Fernandes | MUN | MID | £11.6m | £12.0m | £11.6m | 22.89 | 19.95 | 0.86 | 20.2 % |
-| Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 22.07 | 20.30 | 0.91 | 48.2 % |
-| Tavernier | BOU | MID | £7.0m | £6.4m | £6.7m | 20.11 | 18.80 | 0.91 | 38.2 % |
+| B.Fernandes | MUN | MID | £11.6m | £12.0m | £11.6m | 22.89 | 19.95 | 0.86 | 20.3 % |
+| Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 22.07 | 20.30 | 0.91 | 48.1 % |
+| Tavernier | BOU | MID | £7.0m | £6.4m | £6.7m | 20.11 | 18.80 | 0.91 | 38.1 % |
 | E.Le Fée | SUN | MID | £5.6m | £5.7m | £5.6m | 18.35 | 16.72 | 0.69 | 2.1 % |
 | Haaland | MCI | FWD | £15.8m | £15.5m | £15.6m | 27.66 | 26.49 | 0.91 | 77.0 % |
 | Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 22.52 | 21.10 | 0.91 | 11.0 % |
@@ -156,11 +155,11 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Muharemović | LEE | DEF | £5.3m | 11.7 % | 17.69 | 17.21 | 0.91 | — |
 | Elvedi | LEE | DEF | £4.5m | 0.3 % | 15.31 | 14.75 | 0.84 | UAVKLART FRAVÆR GW1, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Ødegaard | ARS | MID | £6.6m | 14.9 % | 20.90 | 18.94 | 0.91 | — |
-| Rogers | CHE | MID | £8.0m | 43.8 % | 19.72 | 18.79 | 0.91 | — |
-| Barnes | NEW | MID | £6.4m | 21.0 % | 19.72 | 18.11 | 0.91 | første straffeskytter (penalties_order 1) |
+| Rogers | CHE | MID | £8.0m | 43.7 % | 19.72 | 18.79 | 0.91 | — |
+| Barnes | NEW | MID | £6.4m | 21.1 % | 19.72 | 18.11 | 0.91 | første straffeskytter (penalties_order 1) |
 | Gomez (BHA) | BHA | MID | £5.1m | 4.2 % | 18.52 | 17.12 | 0.91 | — |
 | Isak | LIV | FWD | £9.4m | 29.1 % | 23.27 | 22.30 | 0.88 | UAVKLART FRAVÆR GW6 — telt som ikke-start; før årsaken i context/fravaer.csv |
-| Calvert-Lewin | LEE | FWD | £6.3m | 23.9 % | 20.27 | 18.82 | 0.91 | første straffeskytter (penalties_order 1) |
+| Calvert-Lewin | LEE | FWD | £6.3m | 24.0 % | 20.27 | 18.82 | 0.91 | første straffeskytter (penalties_order 1) |
 
 ## Søkets omfang og forutsetninger
 

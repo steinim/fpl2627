@@ -1,14 +1,13 @@
 # Forventede poeng — generert
 
-*Generert 07.12.2026 kl. 01:52 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–13 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
+*Generert 07.12.2026 kl. 11:30 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–13 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–13 summerer til sesongtotalene for 0 spillere, 19 felt; 679 spillere på lag som har spilt i GW14 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 07.12.2026 00:34 UTC, 1.3 t gammelt ved kjøring
+- ✅ Speilet hentet 07.12.2026 08:51 UTC, 2.6 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
-- ⚠️ 18 spillere på lag som har spilt i GW14 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Raya expected_goals_conceded: sesong 13.30, runder 13; Gabriel expected_goals_conceded: sesong 13.56, runder 13.26; J.Timber expected_goals_conceded: sesong 8.84, runder 8.54
 
 ## Modell og estimerte parametre
 
