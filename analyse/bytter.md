@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 08.12.2026 kl. 03:31 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
+*Generert 08.12.2026 kl. 13:11 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–14 summerer til sesongtotalene for alle 679 spillere, 19 felt
-- ✅ Speilet hentet 07.12.2026 22:43 UTC, 4.8 t gammelt ved kjøring
+- ✅ Speilet hentet 08.12.2026 08:06 UTC, 5.1 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 16 overganger stemmer med historikken i alle 14 runder
 - ✅ Frikjøp til GW15: 3. Kostnaden i hver runde stemmer med historikken
@@ -30,10 +30,10 @@ Bank **£0.2m**, frikjøp **3**. Salgspris etter regelen i `05`.
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 16.41 | 15.91 | 0.93 | 3.2 % |
 | Thomas (COV) | COV | DEF | £4.0m | £4.0m | £4.0m | 15.59 | 15.26 | 0.93 | 6.5 % |
 | Van Hecke | TOT | DEF | £5.3m | £5.1m | £5.2m | 15.55 | 14.33 | 0.93 | 24.2 % |
-| Gibbs-White | NFO | MID | £7.9m | £7.8m | £7.8m | 25.19 | 24.52 | 0.93 | 14.1 % |
+| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 25.19 | 24.52 | 0.93 | 14.1 % |
 | B.Fernandes | MUN | MID | £11.6m | £12.0m | £11.6m | 24.03 | 21.27 | 0.90 | 20.5 % |
 | Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 22.56 | 20.87 | 0.93 | 48.1 % |
-| Tavernier | BOU | MID | £7.0m | £6.4m | £6.7m | 20.47 | 19.20 | 0.93 | 38.0 % |
+| Tavernier | BOU | MID | £7.0m | £6.4m | £6.7m | 20.47 | 19.20 | 0.93 | 37.9 % |
 | E.Le Fée | SUN | MID | £5.6m | £5.7m | £5.6m | 14.52 | 13.24 | 0.48 | 2.0 % |
 | Haaland | MCI | FWD | £15.8m | £15.5m | £15.6m | 28.17 | 27.08 | 0.93 | 77.0 % |
 | Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 23.15 | 21.80 | 0.93 | 11.1 % |
@@ -45,7 +45,7 @@ Lagets forventede poeng: **289.95** over horisonten (robust 273.24). Per runde: 
 
 GW15: elleveren 48.51 + kapteinsledd 6.59 (Haaland, vise B.Fernandes) + innbytterledd 2.57. Benk: Trafford, Silva, Justin, E.Le Fée.
 
-## Beste planer (27135 lovlige av 68644 vurderte)
+## Beste planer (27214 lovlige av 68644 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -69,7 +69,7 @@ Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
 ## Wildcard i GW15
 
-Beste tropp innenfor £100.1m (bank + salgspriser), funnet med lokalsøk på elleveren og kapteinen, deretter regnet med innbytterledd som planene over.
+Beste tropp innenfor £100.2m (bank + salgspriser), funnet med lokalsøk på elleveren og kapteinen, deretter regnet med innbytterledd som planene over.
 
 | | Forventet GW15–19 | Robust | Mot å spare | Mot beste plan |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Svarer på «bør X selges?»: den beste lovlige planen der spilleren går ut, m
 | **Justin ut:** GW15: E.Le Fée → Rudoni, Justin → Jacquet · GW16: Van Hecke → Elvedi | 0 | **+4.74** | +5.25 | +1.66 | £0.0m | £0.7m | BOU |
 | **Thomas (COV) ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Jacquet · GW16: Thomas (COV) → Elvedi | 0 | **+4.65** | +5.20 | +1.39 | £0.7m | £0.2m | BOU, LEE |
 | **Van Hecke ut:** GW15: E.Le Fée → Rudoni, Justin → Jacquet · GW16: Van Hecke → Elvedi | 0 | **+4.74** | +5.25 | +1.66 | £0.0m | £0.7m | BOU |
-| **Gibbs-White ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: Gibbs-White → Ødegaard | 0 | **+0.62** | +0.10 | +1.36 | £0.4m | £1.6m | BOU |
+| **Gibbs-White ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: Gibbs-White → Ødegaard | 0 | **+0.62** | +0.10 | +1.36 | £0.4m | £1.7m | BOU |
 | **B.Fernandes ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: B.Fernandes → Ødegaard | 0 | **+1.08** | +2.88 | +1.36 | £0.4m | £5.4m | BOU |
 | **Groß ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: Groß → Ødegaard | 0 | **+3.34** | +3.63 | +1.36 | £0.4m | £0.0m | BOU |
 | **Tavernier ut:** GW15: E.Le Fée → Rudoni, Tavernier → Ødegaard · GW16: Van Hecke → Hill | 0 | **+4.60** | +4.06 | +2.05 | £0.8m | £0.2m | BOU |
