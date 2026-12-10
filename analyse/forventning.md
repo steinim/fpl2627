@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 09.12.2026 kl. 14:48 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
+*Generert 10.12.2026 kl. 08:50 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–14 summerer til sesongtotalene for alle 679 spillere, 19 felt
-- ✅ Speilet hentet 09.12.2026 04:59 UTC, 9.8 t gammelt ved kjøring
+- ✅ Speilet hentet 10.12.2026 08:10 UTC, 0.7 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -108,7 +108,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Jacquet | LIV | DEF | 5.2 | 3.84 | 3.99 | 3.63 | 3.22 | 3.96 | **18.62** | 18.27 | 0.09 | 0.07 | 1.00 | 7/14 |  | — |
 | Muharemović | LEE | DEF | 5.3 | 3.23 | 4.03 | 3.41 | 3.70 | 3.86 | **18.23** | 17.76 | 0.08 | 0.06 | 1.00 | 9/14 |  | — |
 | Hill | BOU | DEF | 5.8 | 3.10 | 4.34 | 3.60 | 3.36 | 3.81 | **18.21** | 17.55 | 0.11 | 0.06 | 1.00 | 9/14 |  | — |
-| Virgil | LIV | DEF | 6.5 | 3.72 | 3.87 | 3.51 | 3.10 | 3.86 | **18.06** | 17.79 | 0.09 | 0.08 | 1.00 | 7/14 |  | — |
+| Virgil | LIV | DEF | 6.5 | 2.79 | 3.87 | 3.51 | 3.10 | 3.86 | **17.13** | 16.87 | 0.09 | 0.08 | 1.00 | 7/14 |  | GW15: FPL-sjanse 75 % |
 | Vuskovic | BHA | DEF | 5.4 | 3.75 | 3.87 | 3.03 | 3.06 | 3.12 | **16.83** | 16.39 | 0.15 | 0.12 | 1.00 | 4/14 |  | — |
 | Elvedi | LEE | DEF | 4.5 | 3.06 | 3.74 | 3.08 | 3.28 | 3.41 | **16.57** | 16.04 | 0.14 | 0.10 | 0.96 | 6/11 |  | UAVKLART FRAVÆR GW1, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Mukiele | SUN | DEF | 5.3 | 3.58 | 3.57 | 3.06 | 2.65 | 3.57 | **16.43** | 15.32 | 0.13 | 0.08 | 0.95 | 8/12 |  | UAVKLART FRAVÆR GW1, GW9 — telt som ikke-start; før årsaken i context/fravaer.csv |
