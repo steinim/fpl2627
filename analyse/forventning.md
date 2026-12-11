@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 11.12.2026 kl. 07:08 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
+*Generert 11.12.2026 kl. 12:57 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–14 summerer til sesongtotalene for alle 679 spillere, 19 felt
-- ✅ Speilet hentet 11.12.2026 01:54 UTC, 5.2 t gammelt ved kjøring
+- ✅ Speilet hentet 11.12.2026 01:54 UTC, 11.1 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -142,7 +142,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Spiller | Lag | Pos | Pris | GW15 | GW16 | GW17 | GW18 | GW19 | Sum | Robust | xGI/90 | Uten beste | Start | DC | Str | Flagg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Haaland ★ | MCI | FWD | 15.8 | 6.22 | 6.21 | 5.22 | 5.17 | 5.35 | **28.17** | 27.08 | 0.78 | 0.72 | 1.00 | 0/14 | 1 | første straffeskytter (penalties_order 1) |
-| Isak | LIV | FWD | 9.4 | 4.91 | 4.69 | 4.38 | 4.26 | 4.94 | **23.17** | 22.21 | 0.68 | 0.62 | 0.98 | 0/13 | 2 | UAVKLART FRAVÆR GW6 — telt som ikke-start; før årsaken i context/fravaer.csv |
+| Isak | LIV | FWD | 9.4 | 5.00 | 4.82 | 4.54 | 4.44 | 5.17 | **23.98** | 22.99 | 0.68 | 0.62 | 1.00 | 0/13 | 2 | — |
 | Barry ★ | EVE | FWD | 5.7 | 4.58 | 4.53 | 5.21 | 4.70 | 4.13 | **23.15** | 21.80 | 0.74 | 0.67 | 1.00 | 0/14 | 1 | første straffeskytter (penalties_order 1) |
 | Calvert-Lewin | LEE | FWD | 6.3 | 3.93 | 4.60 | 4.03 | 3.98 | 4.47 | **21.00** | 19.64 | 0.58 | 0.51 | 1.00 | 0/14 | 1 | første straffeskytter (penalties_order 1) |
 | Evanilson ★ | BOU | FWD | 6.8 | 3.51 | 4.81 | 3.73 | 4.22 | 4.43 | **20.71** | 19.29 | 0.56 | 0.48 | 1.00 | 0/14 |  | — |
