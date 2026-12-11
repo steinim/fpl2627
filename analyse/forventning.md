@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 10.12.2026 kl. 08:50 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
+*Generert 11.12.2026 kl. 07:08 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW15–19. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–14 summerer til sesongtotalene for alle 679 spillere, 19 felt
-- ✅ Speilet hentet 10.12.2026 08:10 UTC, 0.7 t gammelt ved kjøring
+- ✅ Speilet hentet 11.12.2026 01:54 UTC, 5.2 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
