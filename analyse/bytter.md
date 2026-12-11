@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 11.12.2026 kl. 07:08 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
+*Generert 11.12.2026 kl. 12:57 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW15–19. Bytter vurderes i GW15 og GW16. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–14 summerer til sesongtotalene for alle 679 spillere, 19 felt
-- ✅ Speilet hentet 11.12.2026 01:54 UTC, 5.2 t gammelt ved kjøring
+- ✅ Speilet hentet 11.12.2026 01:54 UTC, 11.0 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 16 overganger stemmer med historikken i alle 14 runder
 - ✅ Frikjøp til GW15: 3. Kostnaden i hver runde stemmer med historikken
@@ -45,7 +45,7 @@ Lagets forventede poeng: **289.95** over horisonten (robust 273.24). Per runde: 
 
 GW15: elleveren 48.51 + kapteinsledd 6.59 (Haaland, vise B.Fernandes) + innbytterledd 2.57. Benk: Trafford, Silva, Justin, E.Le Fée.
 
-## Beste planer (27246 lovlige av 68644 vurderte)
+## Beste planer (27246 lovlige av 68680 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -73,16 +73,16 @@ Beste tropp innenfor £100.2m (bank + salgspriser), funnet med lokalsøk på ell
 
 | | Forventet GW15–19 | Robust | Mot å spare | Mot beste plan |
 |---|---|---|---|---|
-| Wildcard | **294.03** | 277.89 | +4.08 | **-0.66** |
+| Wildcard | **293.42** | 277.48 | +3.46 | **-1.28** |
 | Beste plan | 294.69 | 278.49 | +4.74 | — |
 | Spar | 289.95 | 273.24 | — | — |
 
-Per runde mot beste plan: GW15 -0.07, GW16 +0.12, GW17 -0.02, GW18 -0.53, GW19 -0.16.
+Per runde mot beste plan: GW15 +0.76, GW16 -1.15, GW17 +0.04, GW18 -0.36, GW19 -0.57.
 
-Ut (5): Trafford, Justin, Evanilson, Van Hecke, E.Le Fée. Inn (5): Wilson (COV) £4.4m, Murillo £5.5m, Hill £5.8m, Rudoni £5.1m, Calvert-Lewin £6.3m.
+Ut (4): Trafford, Evanilson, Van Hecke, E.Le Fée. Inn (4): Steele £3.9m, Ajayi £4.2m, Rudoni £5.1m, Isak £9.4m.
 
-- Klubber etter: BOU 3 · COV 3 · BHA 2 · NFO 2 · EVE 1 · HUL 1 · LEE 1 · MCI 1 · MUN 1
-- Keeper- og forsvarsbudsjett (nåpris): £34.7m → £35.3m
+- Klubber etter: BHA 3 · BOU 2 · COV 2 · HUL 2 · EVE 1 · LEE 1 · LIV 1 · MCI 1 · MUN 1 · NFO 1
+- Keeper- og forsvarsbudsjett (nåpris): £34.7m → £32.3m
 - Bank etter: £0.0m
 - Wildcardet beholder frikjøpene (`05`), planene bruker dem. Gevinsten over beste plan er det chipen kjøper i denne horisonten; det samme wildcardet senere kan være verdt mer eller mindre. Søket er ikke garantert optimalt.
 
@@ -104,7 +104,7 @@ Svarer på «bør X selges?»: den beste lovlige planen der spilleren går ut, m
 | **Groß ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: Groß → Ødegaard | 0 | **+3.34** | +3.63 | +1.36 | £0.4m | £0.0m | BOU |
 | **Tavernier ut:** GW15: E.Le Fée → Rudoni, Tavernier → Ødegaard · GW16: Van Hecke → Hill | 0 | **+4.60** | +4.06 | +2.05 | £0.8m | £0.2m | BOU |
 | **E.Le Fée ut:** GW15: E.Le Fée → Rudoni, Justin → Jacquet · GW16: Van Hecke → Elvedi | 0 | **+4.74** | +5.25 | +1.66 | £0.0m | £0.7m | BOU |
-| **Haaland ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: Haaland → Isak | 0 | **+0.03** | +0.50 | +1.36 | £0.4m | £6.6m | BOU |
+| **Haaland ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Murillo · GW16: Haaland → Isak | 0 | **+0.34** | +0.80 | +1.36 | £0.4m | £6.6m | BOU |
 | **Barry ut:** GW15: E.Le Fée → Rudoni, Van Hecke → Jacquet · GW16: Barry → Calvert-Lewin | 0 | **+2.58** | +3.04 | +1.39 | £0.7m | £0.1m | BOU, LEE |
 | **Evanilson ut:** GW15: E.Le Fée → Rudoni, Evanilson → Calvert-Lewin · GW16: Van Hecke → Hill | 0 | **+4.45** | +4.55 | +1.62 | £0.9m | £0.3m | BOU, LEE |
 
@@ -146,7 +146,7 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Ajer | BRE | DEF | £4.6m | 5.5 % | 16.23 | 15.31 | 0.93 | — |
 | Ødegaard | ARS | MID | £6.6m | 14.7 % | 20.99 | 19.07 | 0.93 | — |
 | Rudoni | COV | MID | £5.1m | 4.1 % | 19.46 | 18.46 | 0.93 | første straffeskytter (penalties_order 1) |
-| Isak | LIV | FWD | £9.4m | 28.9 % | 23.17 | 22.21 | 0.91 | UAVKLART FRAVÆR GW6 — telt som ikke-start; før årsaken i context/fravaer.csv |
+| Isak | LIV | FWD | £9.4m | 28.9 % | 23.98 | 22.99 | 0.93 | — |
 | Calvert-Lewin | LEE | FWD | £6.3m | 24.5 % | 21.00 | 19.64 | 0.93 | første straffeskytter (penalties_order 1) |
 
 ## Søkets omfang og forutsetninger
