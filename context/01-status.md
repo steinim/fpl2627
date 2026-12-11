@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 5. desember 2026, før GW14-fristen — statuskjøring.*
+*Sist oppdatert: 11. desember 2026, før GW15-fristen — GW15-plan, GW19-frist rettet.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -26,7 +26,7 @@ Claude spiller laget: foreslår og begrunner bytter, kaptein og chips. Brukeren 
 | Free Hit 1 | Igjen |
 | Bench Boost 1 | Igjen |
 
-**Frist for alle tre: GW19-deadline, lørdag 2. januar kl. 14:30 norsk tid** (`05`). Én chip per runde, så de tre trenger tre ulike runder blant GW11–19.
+**Frist for begge: GW19-deadline, fredag 1. januar kl. 19:30 norsk tid** (`2027-01-01T18:30:00Z`, `fpl-data/events.csv` og `analyse/bytter.md`; rettet 11.12. — sto som «lørdag 2. januar kl. 14:30», som ikke stemmer med speilet: GW19 åpner med Leeds–Everton fredag 1.1. 20:00 UK). Én chip per runde, så de tre trenger tre ulike runder blant GW11–19.
 
 **Plan, 26.11.:**
 - **Wildcard:** spilt GW12. +6,99 mot beste plan over GW12–16 (robust +7,31); samme chip i GW13 ga +3,73.
@@ -96,6 +96,35 @@ Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostn
 **Rettet 4.12.:** Pochettino har ledet Man Utd i tre ligakamper, ikke to: 0–4 Liverpool (22.11.), 0–4 Brentford, 1–2 Newcastle.
 
 **Kilder 4.12.:** FFH-nyhetsbrev (brukes). LazyFPL forkastet etter regel 6 — anbefaler å starte Mbeumo «mot Crystal Palace», som er Man Utds GW15-kamp.
+
+## GW14 — fasit
+
+66 poeng (snitt 48). OR 1 479 555 → 965 860. Totalt 832. Fernandes (C) 16 × 2 = 32 (1 mål, 2 assist, 3 bonus, 3–1 mot Coventry). Benkepoeng 14 (Tzolakis 11).
+
+## GW15 — plan 11.12., deadline lørdag 12.12. kl. 14:30
+
+**Tre bytter (frikjøp 3, ingen minuspoeng):** B.Fernandes → Ødegaard, Evanilson → Isak, E.Le Fée → Rudoni. Bank £0,2m → £2,8m. Frikjøp inn i GW16: 1.
+
+`bytter.py` 11.12. (speil 01:54 UTC, ingen ❌), GW15–19, med byttene lagt inn via `--ekstra-bytter`:
+
+| Plan | Sum | Robust |
+|---|---|---|
+| Spar | 289,95 | 273,24 |
+| Beste plan med Fernandes (Le Fée → Rudoni, Justin → Jacquet, GW16 Van Hecke → Elvedi) | 294,69 | 278,49 |
+| **Planen over + GW16 Van Hecke → Hill (+2,16)** | **292,71** | **278,08** |
+| Fernandes → Barnes i stedet for Ødegaard, + GW16 Van Hecke → Gabriel (+3,50) | 292,97 | 278,78 |
+
+Man Utd-regelen koster 1,98 (robust 0,41) mot modellens beste — og modellen overvurderer Man Utds angrep etter regelen. Utløseren for ny vurdering (scoring i minst fire av seks under Pochettino) er ikke nådd: 2 av 4 (0, 0, 1, 3). Den kan bare nås om Man Utd scorer både mot Palace (b) og Arsenal (b).
+
+Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £34,7m, uendret. Bank £2,8m blokkerer ingenting; dekker GW16 Van Hecke → Hill (£2,2m igjen).
+
+**Oppstilling 3-4-3 (modellen):** Tzolakis; De Cuyper, Thomas, Van Hecke; Gibbs-White, Ødegaard, Groß, Rudoni; Haaland (C), Barry, Isak. Vise Gibbs-White. Benk: Trafford, Tavernier, Silva, Justin. Tavernier benkes: Bournemouth spilte Europa League torsdag, Rose 9.12.: «We have to rotate».
+
+**Minimumskrav, ikke gjort fullt:** Ødegaard 57 og 61 min i to av siste tre runder (årsak ikke slått opp). Isak 63 min i GW14; Iraola 8.12. nevnte ham i en diskusjon om minuttstyring. Isaks GW6-fravær ført i `fravaer.csv` (skade, over). Med raden stiger Isak fra 23,17 til 23,98 (robust 22,99); tabellen over er regnet før raden, så planen er undervurdert med inntil 0,81.
+
+**Gule kort:** Tavernier, Groß, Silva og De Cuyper har 4 (`live/gw1–14.csv`). Femte før GW19 gir én kamps utestengelse.
+
+**Chips:** ingen i GW15. Benkens forventning per runde, troppen etter planen (Hill fra GW16): GW15 12,51 · GW16 13,38 · GW17 13,14 · GW18 13,36 · GW19 12,72 — forskjellene er støy. Bench Boost og Free Hit må brukes i GW16–19; brukes ikke Bench Boost, er den verdt 0. Kriterium 1 i memory («benkepoeng over 20 i to av tre foregående runder») er ikke nådd i noen runde og ville latt chipen utløpe.
 
 ## Åpne saker
 
