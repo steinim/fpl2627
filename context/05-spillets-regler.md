@@ -51,7 +51,7 @@
 | Free Hit | Ubegrensede gratis bytter for én runde. Troppen tilbakestilles ved neste deadline | **Nei**, låst når byttene bekreftes | **Etter første runde** |
 | Wildcard | Alle bytter i runden er gratis, også de som alt er gjort | **Nei**, låst når den spilles | **Etter første runde** |
 
-**Frist for første sett: GW19-deadline, lørdag 2. januar 14:30.** Andre sett åpner etter samme tidspunkt. Andre Wildcard er lagt der for januarvinduet.
+**Frist for første sett: GW19-deadline, fredag 1. januar 19:30 norsk tid** (`2027-01-01T18:30:00Z`, `fpl-data/events.csv`; feilført som «lørdag 2. januar 14:30», rettet 11.12.). Andre sett åpner etter samme tidspunkt. Andre Wildcard er lagt der for januarvinduet.
 
 ⚠️ **Free Hit kan ikke spilles i to påfølgende runder.** Spilles den første i GW19, kan den andre tidligst aktiveres i GW21.
 
