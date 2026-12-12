@@ -103,7 +103,7 @@ Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostn
 
 ## GW15 — plan 11.12., deadline lørdag 12.12. kl. 14:30
 
-**Tre bytter (frikjøp 3, ingen minuspoeng):** B.Fernandes → Ødegaard, Evanilson → Isak, E.Le Fée → Rudoni. Bank £0,2m → £2,8m. Frikjøp inn i GW16: 1.
+**Utført 12.12. (frikjøp 3, ingen minuspoeng):** B.Fernandes → Barnes, Evanilson → Isak, E.Le Fée → Rudoni. Bank £0,2m → £3,0m. *Endret 12.12. kl. 13:40 fra Ødegaard til Barnes:* modellforskjellen 1,05 (20,99 mot 19,94) er støy; Barnes 90 min i seks av sju siste runder og første straffeskytter, Ødegaard 57/90/61 min og tredje. Med GW16 Van Hecke → Gabriel (+3,48): 293,28 mot 293,02 for Ødegaard + Hill (speil 12.12. 09:21 UTC). Frikjøp inn i GW16: 1.
 
 `bytter.py` 11.12. (speil 01:54 UTC, ingen ❌), GW15–19, med byttene lagt inn via `--ekstra-bytter`:
 
@@ -118,7 +118,7 @@ Man Utd-regelen koster 1,98 (robust 0,41) mot modellens beste — og modellen ov
 
 Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £34,7m, uendret. Bank £2,8m blokkerer ingenting; dekker GW16 Van Hecke → Hill (£2,2m igjen).
 
-**Oppstilling 3-4-3 (modellen):** Tzolakis; De Cuyper, Thomas, Van Hecke; Gibbs-White, Ødegaard, Groß, Rudoni; Haaland (C), Barry, Isak. Vise Gibbs-White. Benk: Trafford, Tavernier, Silva, Justin. Tavernier benkes: Bournemouth spilte Europa League torsdag, Rose 9.12.: «We have to rotate».
+**Oppstilling 3-4-3 (modellen):** Tzolakis; De Cuyper, Thomas, Van Hecke; Groß, Gibbs-White, Barnes, Rudoni; Haaland (C), Barry, Isak (V). Benk: Trafford, Tavernier, Silva, Justin. Tavernier benkes: Bournemouth spilte Europa League torsdag, Rose 9.12.: «We have to rotate».
 
 **Minimumskrav, ikke gjort fullt:** Ødegaard 57 og 61 min i to av siste tre runder (årsak ikke slått opp). Isak 63 min i GW14; Iraola 8.12. nevnte ham i en diskusjon om minuttstyring. Isaks GW6-fravær ført i `fravaer.csv` (skade, over). Med raden stiger Isak fra 23,17 til 23,98 (robust 22,99); tabellen over er regnet før raden, så planen er undervurdert med inntil 0,81.
 
