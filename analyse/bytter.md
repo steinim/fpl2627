@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 13.12.2026 kl. 05:37 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW16–20. Bytter vurderes i GW16 og GW17. Maks minuspoeng per runde: 0.*
+*Generert 13.12.2026 kl. 15:57 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW16–20. Bytter vurderes i GW16 og GW17. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–14 summerer til sesongtotalene for 414 spillere, 19 felt; 268 spillere på lag som har spilt i GW15 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 13.12.2026 01:28 UTC, 4.1 t gammelt ved kjøring
+- ✅ Rundedata GW1–14 summerer til sesongtotalene for 228 spillere, 19 felt; 454 spillere på lag som har spilt i GW15 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 13.12.2026 14:56 UTC, 1.0 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 19 overganger stemmer med historikken i alle 15 runder
 - ✅ Frikjøp til GW16: 1. Kostnaden i hver runde stemmer med historikken
@@ -35,9 +35,9 @@ Bank **£3.0m**, frikjøp **1**. Salgspris etter regelen i `05`.
 | Tavernier | BOU | MID | £6.9m | £6.4m | £6.6m | 20.85 | 19.53 | 0.91 | 36.6 % |
 | Barnes | NEW | MID | £6.5m | £6.4m | £6.4m | 19.38 | 17.92 | 0.91 | 24.5 % |
 | Rudoni | COV | MID | £5.1m | £5.1m | £5.1m | 18.80 | 17.85 | 0.91 | 4.7 % |
-| Haaland | MCI | FWD | £15.8m | £15.5m | £15.6m | 26.60 | 25.60 | 0.91 | 77.6 % |
+| Haaland | MCI | FWD | £15.8m | £15.5m | £15.6m | 26.60 | 25.60 | 0.91 | 77.7 % |
 | Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 23.62 | 22.21 | 0.91 | 11.6 % |
-| Isak | LIV | FWD | £9.4m | £9.4m | £9.4m | 23.28 | 22.33 | 0.91 | 28.4 % |
+| Isak | LIV | FWD | £9.4m | £9.4m | £9.4m | 23.28 | 22.33 | 0.91 | 28.2 % |
 
 ## Spar — ingen bytter
 
@@ -45,7 +45,7 @@ Lagets forventede poeng: **285.86** over horisonten (robust 271.88). Per runde: 
 
 GW16: elleveren 51.47 + kapteinsledd 6.70 (Haaland, vise Gibbs-White) + innbytterledd 3.31. Benk: Tzolakis, Rudoni, Van Hecke, Thomas (COV).
 
-## Beste planer (39195 lovlige av 51782 vurderte)
+## Beste planer (39194 lovlige av 51782 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -140,7 +140,7 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Raya | ARS | GKP | £6.2m | 42.7 % | 15.57 | 15.56 | 0.91 | — |
 | Gabriel | ARS | DEF | £8.3m | 29.2 % | 20.36 | 19.73 | 0.91 | — |
 | Murillo | NFO | DEF | £5.5m | 2.2 % | 19.25 | 18.85 | 0.91 | — |
-| Muharemović | LEE | DEF | £5.3m | 11.9 % | 18.26 | 17.79 | 0.91 | — |
+| Muharemović | LEE | DEF | £5.3m | 12.0 % | 18.26 | 17.79 | 0.91 | — |
 | Jacquet | LIV | DEF | £5.2m | 7.7 % | 18.03 | 17.69 | 0.91 | — |
 | Branthwaite | EVE | DEF | £5.5m | 2.3 % | 16.57 | 15.86 | 0.87 | UAVKLART FRAVÆR GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Elvedi | LEE | DEF | £4.5m | 0.3 % | 16.35 | 15.82 | 0.86 | UAVKLART FRAVÆR GW1, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
@@ -148,7 +148,7 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | B.Fernandes | MUN | MID | £11.7m | 21.4 % | 23.86 | 21.11 | 0.87 | første straffeskytter (penalties_order 1) |
 | Ødegaard | ARS | MID | £6.6m | 14.4 % | 20.77 | 18.86 | 0.91 | — |
 | Mbeumo | MUN | MID | £7.6m | 12.7 % | 19.33 | 17.50 | 0.91 | rollen endret? start siste 3: 33% mot 86% totalt |
-| Calvert-Lewin | LEE | FWD | £6.3m | 25.7 % | 21.11 | 19.72 | 0.91 | første straffeskytter (penalties_order 1) |
+| Calvert-Lewin | LEE | FWD | £6.3m | 25.9 % | 21.11 | 19.72 | 0.91 | første straffeskytter (penalties_order 1) |
 
 ## Søkets omfang og forutsetninger
 
