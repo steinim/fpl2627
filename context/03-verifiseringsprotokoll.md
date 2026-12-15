@@ -518,6 +518,14 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 
 ## Feillogg
 
+### 12.12.2026: modellvalg snudd på minutt-trend uten å slå opp årsaken
+
+**Hva skjedde:** før GW15-fristen anbefalte Claude Ødegaard (20,99 over GW15–19) foran Barnes (19,94). Brukeren var usikker. Claude snudde til Barnes med «sikrere minutter» som hovedgrunn: Ødegaard hadde 57, 90 og 61 min i GW12–14. Årsaken til de korte kampene var ikke slått opp, og samme svar hadde ført det som «ikke gjort». GW15: Ødegaard 90 min, 2 mål, 15 poeng. Barnes 75 min, 3 poeng.
+
+**Rotårsak:** et ledd Claude selv hadde merket «ikke gjort» ble brukt som grunnlag for å overstyre modellen, under tidspress og etter at brukeren uttrykte tvil. Trend ble brukt der mekanismen var ukjent.
+
+**Avledet regel:** et modellvalg snus ikke på en minutt-trend før årsaken er slått opp (bytte, belastning, skade, taktikk). Er forskjellen innenfor støy og årsaken ukjent, står modellens valg. Brukerens tvil er et spørsmål som skal besvares med oppslag, ikke en grunn til å snu.
+
 ### 01.12.2026: appens tilstand antatt etter fristen
 
 **Hva skjedde:** brukeren skrev «glemte fristen». Claude antok at GW12-laget sto, regnet et tap på 3,2 forventede poeng og skrev det til `01` (PR #14). Skjermbildet viste at GW13-oppstillingen allerede var satt riktig.
