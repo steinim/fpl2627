@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 14.12.2026 kl. 08:58 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
+*Generert 15.12.2026 kl. 05:18 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–14 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–14 summerer til sesongtotalene for 84 spillere, 19 felt; 599 spillere på lag som har spilt i GW15 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 14.12.2026 05:32 UTC, 3.4 t gammelt ved kjøring
+- ✅ Rundedata GW1–14 summerer til sesongtotalene for 0 spillere, 19 felt; 683 spillere på lag som har spilt i GW15 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 14.12.2026 23:14 UTC, 6.1 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -70,7 +70,7 @@ Bytter gjort etter GW15-deadline vises ikke.
 | Silva ★ | BOU | DEF | 5.2 | 4.65 | 3.79 | 3.61 | 4.09 | 3.09 | **19.24** | 18.37 | 0.18 | 0.13 | 1.00 | 10/14 |  | — |
 | Justin ★ | LEE | DEF | 4.6 | 3.66 | 3.05 | 3.32 | 3.52 | 2.94 | **16.49** | 15.99 | 0.17 | 0.14 | 1.00 | 4/14 |  | — |
 | Thomas ★ | COV | DEF | 3.9 | 2.76 | 3.31 | 3.17 | 2.66 | 3.20 | **15.10** | 14.78 | 0.13 | 0.10 | 1.00 | 7/12 |  | — |
-| Van Hecke ★ | TOT | DEF | 5.3 | 2.85 | 3.30 | 3.19 | 2.57 | 3.07 | **14.98** | 13.78 | 0.20 | 0.13 | 1.00 | 4/14 |  | — |
+| Van Hecke ★ | TOT | DEF | 5.3 | 2.14 | 3.30 | 3.19 | 2.57 | 3.07 | **14.26** | 13.13 | 0.20 | 0.13 | 1.00 | 4/14 |  | GW16: FPL-sjanse 75 % |
 | Gibbs-White ★ | NFO | MID | 8.0 | 5.56 | 4.87 | 4.64 | 5.18 | 5.29 | **25.54** | 24.85 | 0.61 | 0.58 | 1.00 | 0/13 | 1 | første straffeskytter (penalties_order 1) |
 | Groß ★ | BHA | MID | 6.3 | 5.15 | 4.04 | 3.79 | 4.65 | 4.26 | **21.90** | 20.26 | 0.53 | 0.45 | 1.00 | 1/14 | 1 | første straffeskytter (penalties_order 1) |
 | Tavernier ★ | BOU | MID | 6.9 | 4.71 | 3.74 | 4.19 | 4.49 | 3.72 | **20.85** | 19.53 | 0.61 | 0.54 | 0.79 | 1/13 | 3 | — |
