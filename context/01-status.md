@@ -15,7 +15,7 @@
 
 ## Roller
 
-Claude spiller laget: foreslår og begrunner bytter, kaptein og chips. Brukeren utfører i appen og kan overstyre.
+Claude foreslår og begrunner bytter, kaptein og chips. Laget diskuteres med brukeren før noe endres (brukeren 17.12.). Brukeren utfører i appen. Fullmakten til å pushe og merge uten godkjenning gjelder repoet, ikke laget.
 
 ## Chips
 
