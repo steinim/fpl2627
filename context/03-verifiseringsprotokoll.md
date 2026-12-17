@@ -582,6 +582,30 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 
 **Avledet regel:** første steg i hver runde-økt: sammenlign `01-status.md` med `fpl-data` og forrige samtale. Mangler en beslutning, føres den inn før noe annet gjøres.
 
+### 26.11.2026: en ventet kunngjøringsdato senket søkeinnsatsen
+
+**Hva skjedde:** kampprogramsjekken 19.11. skrev at MW21–23 ventes uken fra 30.11. Kunngjøringen kom samme dag (Circular 9, 19.11.). Det er ikke fastslått at den var ute da sjekken ble gjort.
+
+**Rotårsak:** den anslåtte datoen i `4675211` ble gjentatt fra uke til uke og brukt til å nedprioritere søket.
+
+**Avledet regel:** en ventet dato senker aldri søkeinnsatsen. Sjekk rundskrivslista for alle utestående runder ved hver kjøring.
+
+### 05.11.2026: «ingen flyttede kamper» skrevet etter en delvis diff
+
+**Hva skjedde:** kampprogramsjekken 5.11. meldte ingen ny kunngjøring og ingen flytting. Nott'm Forest–Everton (GW16) var flyttet 4.11. fra lør 19.12. 15:00 til søn 20.12. 14:00 (`news/4756414`), og det sto allerede i speilet. Rettet 6.11.
+
+**Rotårsak:** bare GW10–14 ble diffet, `state/kampprogram-endringer.log` ble ikke lest, og en endret md5 ble forklart med resultater uten kontroll.
+
+**Avledet regel:** les `state/kampprogram-endringer.log` og diff hele `fixtures.csv` mot `state/kampprogram-snapshot.csv` før noe sies om flyttinger. En md5-endring forklares aldri uten en diff på radnivå.
+
+### 22.10.2026: et rundskrivsnummer ført før det var lest
+
+**Hva skjedde:** kampprogramsjekken 17.10. skrev at MW13–16 «kommer som Circular 7». Nummeret viste seg å stemme, men var en prognose skrevet som fakta.
+
+**Rotårsak:** nummeret ble utledet av rekkefølgen, ikke lest.
+
+**Avledet regel:** et rundskrivsnummer føres først når det er lest i publikasjonslista.
+
 ### Ny feil, 19.–21. november: rundeplassering lest som totalplassering
 
 **Hva skjedde:** `entry/history.csv` har kolonnene `gw, points, gw_rank, overall_rank, …`. Claude leste `gw_rank` (2 068 776 i GW10) som OR og skrev i tre dager at OR var 2,07 millioner og «steg fra 3 469 937». Riktig: OR 3 469 937 etter GW9 og 3 024 051 etter GW10. Oppdaget 21.11. da `entry.json` viste `summary_overall_rank` 3 023 936.
