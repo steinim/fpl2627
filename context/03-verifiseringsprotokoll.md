@@ -518,6 +518,30 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 
 ## Feillogg
 
+### 17.12.2026: blankrunde talt i finalister, ikke i kamper
+
+**Hva skjedde:** kampprogramsjekken 10.12. skrev at ligacupfinalen 21.3. gir «en blankrunde for to lag i GW30». Det er inntil fire. Hver finalist har en motstander som også mister kampen, og ingen av de mulige finalistene møter hverandre i GW30: Man City–Man Utd, Fulham–Liverpool, Ipswich–Crystal Palace, Everton–Spurs. At kampene må flyttes, er utledet og ikke kunngjort av PL.
+
+**Rotårsak:** finalistene ble talt uten at GW30-oppsettet ble slått opp.
+
+**Avledet regel:** en blankrunde regnes i kamper fra `fixtures.csv`. Hver kamp som faller ut, gir to lag uten kamp. List kampparene før antallet skrives.
+
+### 17.12.2026: en bekreftelse ført som manglende i sju uker
+
+**Hva skjedde:** kampprogramsjekkene fra 29.10. til 10.12. førte GW16 Chelsea–Aston Villa (man 21.12. 20:00) som ikke formelt bekreftet. chelseafc.com hadde bekreftet datoen i «Chelsea vs Aston Villa fixture details confirmed», publisert dagen etter at begge lag røk ut av ligacupen. Ingen deadline og intet avspark ble påvirket.
+
+**Rotårsak:** kjøringene leste artikkelen fra 19.10. på nytt i stedet for å søke etter en nyere. «Jeg fant ingen» ble skrevet som «det finnes ingen».
+
+**Avledet regel:** når et vilkår faller bort, søk på kampen hos begge klubber. Artikkelen som stilte vilkåret, er ikke bevis for at det fortsatt er åpent.
+
+### 10.12.2026: en ufullstendig cuprunde så komplett ut
+
+**Hva skjedde:** kampprogramsjekken 3.12. listet to av fire kvartfinaler i ligacupen. Liverpool–Bournemouth og Man City–Bradford manglet, og begge berørte troppen.
+
+**Rotårsak:** bare kvartfinaler som allerede hadde flyttet en PL-kamp, ble ført opp.
+
+**Avledet regel:** en cuprunde føres med alle kamper som berører PL-klubber, med «dato ikke lest» der den mangler.
+
 ### 12.12.2026: modellvalg snudd på minutt-trend uten å slå opp årsaken
 
 **Hva skjedde:** før GW15-fristen anbefalte Claude Ødegaard (20,99 over GW15–19) foran Barnes (19,94). Brukeren var usikker. Claude snudde til Barnes med «sikrere minutter» som hovedgrunn: Ødegaard hadde 57, 90 og 61 min i GW12–14. Årsaken til de korte kampene var ikke slått opp, og samme svar hadde ført det som «ikke gjort». GW15: Ødegaard 90 min, 2 mål, 15 poeng. Barnes 75 min, 3 poeng.
