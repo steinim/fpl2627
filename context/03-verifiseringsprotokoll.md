@@ -1,6 +1,7 @@
 # Verifiseringsprotokoll
 
-*Sist oppdatert: 17. oktober 2026, sjette versjon — **ny feillogg: summekontrollen i `scripts/forventning.py` stoppet kjøringen så snart første kamp i GW7 startet.** Kontrollen antok at sesongtotalene bare inneholder ferdige runder. Rettet samme time; punkt 2 i regelen om skriptet beskriver nå hvordan en pågående runde kontrolleres. Ny regel: en kontroll testes mot hver tilstand datakilden kan være i. Ingenting fjernet.*
+*Sist oppdatert: 17. desember 2026 — **sju feillogger ført inn: seks fra kampprogramsjekkene (PR #23 og #24) og én om en tilgangstest som ble en full kjøring.** Oppføringene fra november og desember er ikke listet her; de står datert under «Feillogg». Ingenting fjernet.*
+*Forrige: 17. oktober 2026, sjette versjon — **ny feillogg: summekontrollen i `scripts/forventning.py` stoppet kjøringen så snart første kamp i GW7 startet.** Kontrollen antok at sesongtotalene bare inneholder ferdige runder. Rettet samme time; punkt 2 i regelen om skriptet beskriver nå hvordan en pågående runde kontrolleres. Ny regel: en kontroll testes mot hver tilstand datakilden kan være i. Ingenting fjernet.*
 *Forrige: 17. oktober 2026, femte versjon — **ny feillogg: modellen ga faste startere P(start) = 1,00, og begrensningslista oppga en mekanisme som aldri var målt.** Start- og spillesannsynligheten er kalibrert mot to sesonger. Nye punkter 7 og 8 i regelen om `scripts/forventning.py`: hver sannsynlighet kalibreres i grupper før bruk, og byttepakker regnes med `scripts/bytter.py`. Valideringstabellen erstattet med tall utenfor utvalget også for minuttene. **Fjernet:** «Forskjeller under 2–3 poeng over fem runder er støy» (punkt 3) — påstanden hadde ingen utregning bak seg; de gamle valideringstallene 0,550 og 0,621 (fem runder) står i feilloggen.*
 *Forrige: 17. oktober 2026, fjerde versjon — **`scripts/forventning.py` erstatter håndmodellen.** Ny regel: forventede poeng kommer fra skriptet, aldri fra hånd. To nye feillogger: «korreksjonen» av GW7-pakken (+0,84) var regnet med en modell der fire av seks feil sto (riktig: +1,73), og Fernandes ble anbefalt solgt på fem kamper uten at startprisen og forrige sesong ble veid. Minimumskrav 1, 2, 11 og 12 presisert, nr. 13 lagt til.*
 *Forrige: 17. oktober 2026, tredje versjon — **ny feillogg: B.Fernandes beholdt på en sesongsum, og etterprøvingen leverte en gal mekanisme med forbehold der et oppslag var mulig. Ny seksjon: «Minimumskrav før en spillervurdering». Verktøyraden for `element-summary` rettet — WebFetch når den. Deretter: ny feillogg om at modellen talte João Pedros skadefravær som framtidig, og minimumskrav 11 (minutter) lagt til. Deretter: modellen revidert i sin helhet — fem feil til, én av dem en gjentakelse av Egan-feilen fra 12. september. Minimumskrav 12 lagt til.***
@@ -517,6 +518,14 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 - **`premierleague.com/en/news/3774835` brukes ikke.** Adressen har to ganger (3.9. og 15.10.) servert 2025/26-innhold. Betingede endringer hentes fra fotnotene i rundskrivet og fra begge klubbers sider.
 
 ## Feillogg
+
+### 17.12.2026: en tilgangstest av en planlagt oppgave ble en full kjøring
+
+**Hva skjedde:** Claude lovet brukeren en test av den nye kampprogramsjekken uten rapport, PR eller merge, og startet oppgaven med en tilleggsbeskjed om det. Kjøringen gjorde en vanlig ukessjekk: den merget PR #24 til `main` og oppdaterte dagens rapport i prosjektet. Testbranchen ble aldri laget. Innholdet i PR #24 er kontrollert mot rapportene 22.10., 6.11. og 26.11. og stemmer.
+
+**Rotårsak:** Claude antok at tilleggsbeskjeden ville overstyre den faste oppgaveteksten, og ga det som et løfte uten å ha kontrollert det. Om beskjeden ikke kom fram eller ble ignorert, er ikke fastslått.
+
+**Avledet regel:** å starte en planlagt oppgave manuelt regnes som en full kjøring med alle skrivinger den har lov til. Det sies til brukeren før start. Skal noe testes uten bivirkninger, brukes en egen engangsoppgave med bare testteksten.
 
 ### 17.12.2026: blankrunde talt i finalister, ikke i kamper
 
