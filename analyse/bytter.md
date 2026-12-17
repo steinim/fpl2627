@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 17.12.2026 kl. 01:25 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW16–20. Bytter vurderes i GW16 og GW17. Maks minuspoeng per runde: 0.*
+*Generert 17.12.2026 kl. 08:24 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW16–20. Bytter vurderes i GW16 og GW17. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for alle 683 spillere, 19 felt
-- ✅ Speilet hentet 17.12.2026 00:50 UTC, 0.6 t gammelt ved kjøring
+- ✅ Speilet hentet 17.12.2026 07:02 UTC, 1.4 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 19 overganger stemmer med historikken i alle 15 runder
 - ✅ Frikjøp til GW16: 1. Kostnaden i hver runde stemmer med historikken
@@ -141,13 +141,13 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Kinsky | TOT | GKP | £4.5m | 17.1 % | 13.30 | 13.30 | 0.93 | — |
 | Gabriel | ARS | DEF | £8.3m | 29.7 % | 20.08 | 19.47 | 0.93 | — |
 | Hill | BOU | DEF | £5.9m | 11.4 % | 18.76 | 18.14 | 0.93 | — |
-| Muharemović | LEE | DEF | £5.4m | 13.3 % | 18.73 | 18.30 | 0.93 | — |
+| Muharemović | LEE | DEF | £5.4m | 13.4 % | 18.73 | 18.30 | 0.93 | — |
 | Jacquet | LIV | DEF | £5.2m | 7.9 % | 18.42 | 18.11 | 0.93 | — |
 | Branthwaite | EVE | DEF | £5.5m | 2.3 % | 16.93 | 16.23 | 0.91 | UAVKLART FRAVÆR GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | O'Nien | SUN | DEF | £3.9m | 2.8 % | 14.87 | 13.17 | 0.89 | UAVKLART FRAVÆR GW2, GW3, GW4, GW5, GW6 — telt som ikke-start; før årsaken i context/fravaer.csv · rollen endret? start siste 3: 100% mot 60% totalt · én kamp (GW15) står for 62% av xGI |
 | Murillo | NFO | DEF | £5.5m | 2.0 % | 14.58 | 14.28 | 0.00 | GW16: ute til 27.12. ifølge FPL-nyhet · GW17: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW18: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW19: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW20: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) |
-| B.Fernandes | MUN | MID | £11.7m | 20.7 % | 24.46 | 21.80 | 0.91 | første straffeskytter (penalties_order 1) |
-| Ødegaard | ARS | MID | £6.7m | 16.6 % | 22.62 | 20.89 | 0.93 | — |
+| B.Fernandes | MUN | MID | £11.7m | 20.6 % | 24.46 | 21.80 | 0.91 | første straffeskytter (penalties_order 1) |
+| Ødegaard | ARS | MID | £6.7m | 16.7 % | 22.62 | 20.89 | 0.93 | — |
 | Mbeumo | MUN | MID | £7.6m | 12.2 % | 20.78 | 19.06 | 0.93 | — |
 | Calvert-Lewin | LEE | FWD | £6.4m | 27.0 % | 21.61 | 20.30 | 0.93 | første straffeskytter (penalties_order 1) |
 

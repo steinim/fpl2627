@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 17.12.2026 kl. 01:25 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
+*Generert 17.12.2026 kl. 08:24 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for alle 683 spillere, 19 felt
-- ✅ Speilet hentet 17.12.2026 00:50 UTC, 0.6 t gammelt ved kjøring
+- ✅ Speilet hentet 17.12.2026 07:02 UTC, 1.4 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -150,7 +150,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Havertz | ARS | FWD | 7.4 | 3.85 | 3.47 | 3.16 | 3.78 | 3.50 | **17.76** | 17.11 | 0.44 | 0.39 | 0.83 | 0/13 | 4 | — |
 | Thiago | BRE | FWD | 7.7 | 3.46 | 3.33 | 3.26 | 3.89 | 2.55 | **16.50** | 15.70 | 0.65 | 0.58 | 0.68 | 0/12 | 1 | UAVKLART FRAVÆR GW11, GW12, GW13 — telt som ikke-start; før årsaken i context/fravaer.csv | første straffeskytter (penalties_order 1) |
 | Delap | NFO | FWD | 5.3 | 3.13 | 2.88 | 2.74 | 3.06 | 3.13 | **14.95** | 13.96 | 0.45 | 0.38 | 0.79 | 0/12 | 3 | UAVKLART FRAVÆR GW14 — telt som ikke-start; før årsaken i context/fravaer.csv |
-| Isidor | SUN | FWD | 5.3 | 3.08 | 3.09 | 2.99 | 3.07 | 2.73 | **14.95** | 12.98 | 0.57 | 0.38 | 0.85 | 0/6 |  | UAVKLART FRAVÆR GW7, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv | rollen endret? start siste 3: 100% mot 40% totalt | GW16: FPL-sjanse 75 % |
+| Muniz | FUL | FWD | 5.3 | 3.31 | 3.36 | 2.69 | 2.63 | 2.66 | **14.65** | 14.08 | 0.55 | 0.48 | 0.84 | 0/5 | 1 | UAVKLART FRAVÆR GW2, GW7 — telt som ikke-start; før årsaken i context/fravaer.csv | rollen endret? start siste 3: 100% mot 33% totalt | første straffeskytter (penalties_order 1) |
 
 ## Uavklart fravær i troppen og valgte spillere
 
