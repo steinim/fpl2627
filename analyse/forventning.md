@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 16.12.2026 kl. 09:11 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
+*Generert 17.12.2026 kl. 01:25 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for alle 683 spillere, 19 felt
-- ✅ Speilet hentet 16.12.2026 07:57 UTC, 1.2 t gammelt ved kjøring
+- ✅ Speilet hentet 17.12.2026 00:50 UTC, 0.6 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -124,7 +124,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Gibbs-White ★ | NFO | MID | 8.0 | 5.62 | 4.91 | 4.64 | 5.17 | 5.28 | **25.62** | 24.94 | 0.60 | 0.56 | 1.00 | 0/14 | 1 | første straffeskytter (penalties_order 1) |
 | B.Fernandes | MUN | MID | 11.7 | 4.07 | 5.41 | 5.43 | 4.34 | 5.20 | **24.46** | 21.80 | 0.64 | 0.50 | 0.98 | 1/14 | 1 | første straffeskytter (penalties_order 1) |
 | Groß ★ | BHA | MID | 6.3 | 5.46 | 4.26 | 3.98 | 4.86 | 4.50 | **23.06** | 21.56 | 0.55 | 0.48 | 1.00 | 1/15 | 1 | første straffeskytter (penalties_order 1) |
-| Ødegaard | ARS | MID | 6.6 | 4.94 | 4.41 | 4.01 | 4.86 | 4.40 | **22.62** | 20.89 | 0.55 | 0.46 | 1.00 | 0/15 | 3 | — |
+| Ødegaard | ARS | MID | 6.7 | 4.94 | 4.41 | 4.01 | 4.86 | 4.40 | **22.62** | 20.89 | 0.55 | 0.46 | 1.00 | 0/15 | 3 | — |
 | Tavernier ★ | BOU | MID | 6.9 | 4.91 | 3.82 | 4.27 | 4.47 | 3.72 | **21.19** | 19.85 | 0.58 | 0.51 | 0.85 | 1/14 | 3 | — |
 | Wirtz | LIV | MID | 8.1 | 4.46 | 4.17 | 3.98 | 4.69 | 3.88 | **21.19** | 20.12 | 0.51 | 0.44 | 1.00 | 0/15 |  | — |
 | Mbeumo | MUN | MID | 7.6 | 3.33 | 4.53 | 4.63 | 3.75 | 4.54 | **20.78** | 19.06 | 0.69 | 0.58 | 0.75 | 0/13 | 2 | — |
