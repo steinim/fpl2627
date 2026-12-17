@@ -50,6 +50,6 @@ Enkeltbytter som hver for seg gir mening kan sammen endre lagets form uten at no
 
 **Kanonisk kilde: `main` på `github.com/steinim/fpl2627`.** Ingen lokale kopier, ingen prosjektopplasting. Les fra en fersk klon eller `raw.githubusercontent.com`.
 
-**Ved skriving:** les fila fra `main` først, aldri fra hukommelse eller fra et tidligere svar i samme økt. Skriv på en branch, åpne PR, vis diffen i svaret. Claude kan merge selv (brukeren 19.11.). En økt uten skrivetilgang leverer diffen som tekst og sier at den ikke er lagt inn.
+**Ved skriving:** les fila fra `main` først, aldri fra hukommelse eller fra et tidligere svar i samme økt. Skriv på en branch, åpne PR, vis diffen i svaret. Claude committer, pusher og merger til `main` i dette repoet uten å be om godkjenning (brukeren 17.12., utvider 19.11.). En økt uten skrivetilgang leverer diffen som tekst og sier at den ikke er lagt inn.
 
 **Når en beslutning eller antakelse endres:** oppdater filen samme økt, ikke senere. En kjent feil i kontekstfilene rettes samme time den oppdages (se `03`). List alltid hva som *fjernes* når en seksjon skrives om, ikke bare hva som legges til.
