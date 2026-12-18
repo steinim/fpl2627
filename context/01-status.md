@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 18. desember 2026, før GW16-fristen — Man Utd-regelen opphevet.*
+*Sist oppdatert: 18. desember 2026, før GW16-fristen — GW16: Van Hecke → Muharemović besluttet; Man Utd-regelen opphevet.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -127,6 +127,17 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 **Gule kort:** Tavernier, Groß, Silva og De Cuyper har 4 (`live/gw1–14.csv`). Femte før GW19 gir én kamps utestengelse.
 
 **Chips:** ingen i GW15. Benkens forventning per runde, troppen etter planen (Hill fra GW16): GW15 12,51 · GW16 13,38 · GW17 13,14 · GW18 13,36 · GW19 12,72 — forskjellene er støy. Bench Boost og Free Hit må brukes i GW16–19; brukes ikke Bench Boost, er den verdt 0. Kriterium 1 i memory («benkepoeng over 20 i to av tre foregående runder») er ikke nådd i noen runde og ville latt chipen utløpe.
+
+## GW16 — besluttet 18.12., deadline lørdag 19.12. kl. 12:00
+
+**Bytte (brukeren, 18.12. kveld): Van Hecke → Muharemović.** Frikjøp 1 brukes. Erstatter GW16-byttet i GW15-planen (Van Hecke → Hill/Gabriel).
+
+- `bytter.py` (speil 18.12. 14:52 UTC, ingen ❌, med Van Heckes GW15-fravær ført i `fravaer.csv`): Van Hecke → Muharemović +5,53 over GW16–20 (robust +5,23), Hill +5,60, Jacquet +5,25 — støy.
+- Hill valgt bort på minimumskrav 5: samme forventning til £0,5m mer, og tredje Bournemouth-spiller i elleveren mens Rose sier forsvaret lekker (17.12.).
+- Muharemović foran Jacquet: DefCon 10/15 mot 8/15, mest robust (18,30; 69 poeng uten beste runde). Lagnytt: ikke på PLs skadeliste (15:20 GMT 18.12.), ikke nevnt av Farke.
+- Anti-drift: LEE 3 (Trafford, Justin, Muharemović), BHA 2, BOU 2, øvrige 1. Keeper/forsvar £34,6m → £34,7m. Bank £3,0m → £2,8m. LEE fullt stenger Calvert-Lewin; han ligger under Barry og Isak i modellen (20,42 mot 23,17 og 23,13), og sperren løses ved å selge Justin.
+
+**Anbefalt, ikke bekreftet av brukeren:** Bench Boost i GW16 (benk 12,71; senere runder 12,99–13,66 — støy; Free Hit +1,05 til +2,06 per runde, spares som skadeforsikring og brukes senest GW19). Kaptein Haaland (6,64), vise Gibbs-White (5,62). Risiko: Justin «d» 75 %, og Trafford, Justin og Muharemović står i samme kamp.
 
 ## Åpne saker
 
