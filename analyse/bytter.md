@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 18.12.2026 kl. 15:05 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW16–20. Bytter vurderes i GW16 og GW17. Maks minuspoeng per runde: 0.*
+*Generert 18.12.2026 kl. 16:59 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW16–20. Bytter vurderes i GW16 og GW17. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for alle 683 spillere, 19 felt
-- ✅ Speilet hentet 18.12.2026 14:52 UTC, 0.2 t gammelt ved kjøring
+- ✅ Speilet hentet 18.12.2026 14:52 UTC, 2.1 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 19 overganger stemmer med historikken i alle 15 runder
 - ✅ Frikjøp til GW16: 1. Kostnaden i hver runde stemmer med historikken
@@ -29,7 +29,7 @@ Bank **£3.0m**, frikjøp **1**. Salgspris etter regelen i `05`.
 | Silva | BOU | DEF | £5.2m | £5.1m | £5.1m | 19.32 | 18.47 | 0.93 | 6.8 % |
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 15.27 | 14.80 | 0.70 | 3.2 % |
 | Thomas (COV) | COV | DEF | £3.9m | £4.0m | £3.9m | 15.12 | 14.81 | 0.93 | 6.2 % |
-| Van Hecke | TOT | DEF | £5.3m | £5.1m | £5.2m | 11.33 | 10.42 | 0.50 | 21.7 % |
+| Van Hecke | TOT | DEF | £5.3m | £5.1m | £5.2m | 14.29 | 13.15 | 0.70 | 21.7 % |
 | Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 25.62 | 24.94 | 0.93 | 16.0 % |
 | Groß | BHA | MID | £6.3m | £6.1m | £6.2m | 23.06 | 21.56 | 0.93 | 49.1 % |
 | Tavernier | BOU | MID | £6.9m | £6.4m | £6.6m | 21.19 | 19.85 | 0.93 | 37.3 % |
@@ -41,31 +41,31 @@ Bank **£3.0m**, frikjøp **1**. Salgspris etter regelen i `05`.
 
 ## Spar — ingen bytter
 
-Lagets forventede poeng: **286.00** over horisonten (robust 272.66). Per runde: GW16 61.63, GW17 55.90, GW18 55.48, GW19 57.89, GW20 55.10.
+Lagets forventede poeng: **286.59** over horisonten (robust 273.12). Per runde: GW16 61.70, GW17 56.07, GW18 55.58, GW19 57.97, GW20 55.27.
 
-GW16: elleveren 51.98 + kapteinsledd 7.03 (Haaland, vise Gibbs-White) + innbytterledd 2.63. Benk: Trafford, Rudoni, Justin, Van Hecke.
+GW16: elleveren 51.98 + kapteinsledd 7.03 (Haaland, vise Gibbs-White) + innbytterledd 2.70. Benk: Trafford, Rudoni, Justin, Van Hecke.
 
-## Beste planer (39320 lovlige av 51718 vurderte)
+## Beste planer (39195 lovlige av 51839 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
 | Plan | Minus | Endring GW16–20 | Robust endring | Endring GW16 | Bank etter GW16 | Bank etter GW17 | Klubber med 3 |
 |---|---|---|---|---|---|---|---|
-| GW16: Van Hecke → Hill · GW17: Rudoni → Ødegaard | 0 | **+6.19** | +5.55 | +1.84 | £2.3m | £0.7m | BOU |
-| GW16: Van Hecke → Muharemović · GW17: Rudoni → Ødegaard | 0 | **+6.12** | +5.69 | +1.40 | £2.8m | £1.2m | LEE |
-| GW16: Van Hecke → Hill · GW17: Barnes → Ødegaard | 0 | **+6.09** | +5.77 | +1.84 | £2.3m | £2.0m | BOU |
-| GW16: Van Hecke → Muharemović · GW17: Barnes → Ødegaard | 0 | **+6.02** | +5.91 | +1.40 | £2.8m | £2.5m | LEE |
-| GW16: Rudoni → Ødegaard · GW17: Van Hecke → Murillo | 0 | **+5.97** | +5.44 | +1.10 | £1.4m | £1.1m | — |
-| GW16: Van Hecke → Muharemović · GW17: Rudoni → Mbeumo | 0 | **+5.89** | +5.30 | +1.40 | £2.8m | £0.3m | LEE |
-| GW16: Van Hecke → Hill · GW17: Barnes → Mbeumo | 0 | **+5.87** | +5.39 | +1.84 | £2.3m | £1.1m | BOU |
-| GW16: Van Hecke → Jacquet · GW17: Rudoni → Ødegaard | 0 | **+5.84** | +5.50 | +1.33 | £3.0m | £1.4m | — |
-| GW16: Rudoni → Ødegaard · GW17: Van Hecke → Muharemović | 0 | **+5.82** | +5.25 | +1.10 | £1.4m | £1.2m | LEE |
-| GW16: Barnes → Ødegaard · GW17: Van Hecke → Murillo | 0 | **+5.81** | +5.65 | +1.04 | £2.7m | £2.4m | — |
-| GW16: Van Hecke → Muharemović · GW17: Barnes → Mbeumo | 0 | **+5.79** | +5.52 | +1.40 | £2.8m | £1.6m | LEE |
-| GW16: Van Hecke → Jacquet · GW17: Barnes → Ødegaard | 0 | **+5.74** | +5.72 | +1.33 | £3.0m | £2.7m | — |
-| GW16: Barnes → Ødegaard · GW17: Van Hecke → Muharemović | 0 | **+5.66** | +5.46 | +1.04 | £2.7m | £2.5m | LEE |
-| GW16: Van Hecke → Jacquet · GW17: Rudoni → Mbeumo | 0 | **+5.62** | +5.11 | +1.33 | £3.0m | £0.5m | — |
-| GW16: Rudoni → Ødegaard · GW17: Van Hecke → Jacquet | 0 | **+5.61** | +5.11 | +1.10 | £1.4m | £1.4m | — |
+| GW16: Van Hecke → Hill · GW17: Rudoni → Ødegaard | 0 | **+5.60** | +5.09 | +1.77 | £2.3m | £0.7m | BOU |
+| GW16: Van Hecke → Muharemović · GW17: Rudoni → Ødegaard | 0 | **+5.53** | +5.23 | +1.33 | £2.8m | £1.2m | LEE |
+| GW16: Van Hecke → Hill · GW17: Barnes → Ødegaard | 0 | **+5.50** | +5.32 | +1.77 | £2.3m | £2.0m | BOU |
+| GW16: Rudoni → Ødegaard · GW17: Van Hecke → Murillo | 0 | **+5.45** | +5.05 | +1.10 | £1.4m | £1.1m | — |
+| GW16: Van Hecke → Muharemović · GW17: Barnes → Ødegaard | 0 | **+5.43** | +5.46 | +1.33 | £2.8m | £2.5m | LEE |
+| GW16: Rudoni → Ødegaard · GW17: Barnes → Mbeumo | 0 | **+5.41** | +4.41 | +1.10 | £1.4m | £0.2m | — |
+| GW16: Thomas (COV) → Hill · GW17: Barnes → Ødegaard | 0 | **+5.39** | +4.93 | +1.84 | £1.0m | £0.7m | BOU |
+| GW16: Barnes → Ødegaard · GW17: Rudoni → Mbeumo | 0 | **+5.35** | +4.39 | +1.04 | £2.7m | £0.2m | — |
+| GW16: Thomas (COV) → Muharemović · GW17: Barnes → Ødegaard | 0 | **+5.33** | +5.09 | +1.40 | £1.5m | £1.2m | LEE |
+| GW16: Van Hecke → Muharemović · GW17: Rudoni → Mbeumo | 0 | **+5.30** | +4.84 | +1.33 | £2.8m | £0.3m | LEE |
+| GW16: Rudoni → Ødegaard · GW17: Van Hecke → Muharemović | 0 | **+5.29** | +4.86 | +1.10 | £1.4m | £1.2m | LEE |
+| GW16: Barnes → Ødegaard · GW17: Van Hecke → Murillo | 0 | **+5.29** | +5.26 | +1.04 | £2.7m | £2.4m | — |
+| GW16: Van Hecke → Hill · GW17: Barnes → Mbeumo | 0 | **+5.28** | +4.93 | +1.77 | £2.3m | £1.1m | BOU |
+| GW16: Van Hecke → Jacquet · GW17: Rudoni → Ødegaard | 0 | **+5.25** | +5.04 | +1.26 | £3.0m | £1.4m | — |
+| GW16: Justin → Hill · GW17: Rudoni → Ødegaard | 0 | **+5.22** | +4.61 | +1.74 | £1.6m | £0.0m | BOU |
 
 ## Wildcard i GW16
 
@@ -73,17 +73,17 @@ Beste tropp innenfor £99.9m (bank + salgspriser), funnet med lokalsøk på elle
 
 | | Forventet GW16–20 | Robust | Mot å spare | Mot beste plan |
 |---|---|---|---|---|
-| Wildcard | **294.97** | 278.98 | +8.97 | **+2.78** |
-| Beste plan | 292.19 | 278.21 | +6.19 | — |
-| Spar | 286.00 | 272.66 | — | — |
+| Wildcard | **296.45** | 280.43 | +9.86 | **+4.25** |
+| Beste plan | 292.19 | 278.21 | +5.60 | — |
+| Spar | 286.59 | 273.12 | — | — |
 
-Per runde mot beste plan: GW16 -0.50, GW17 +0.88, GW18 +0.54, GW19 -0.68, GW20 +2.56.
+Per runde mot beste plan: GW16 +0.03, GW17 +1.00, GW18 +1.53, GW19 -0.45, GW20 +2.14.
 
-Ut (8): Thomas (COV), Barnes, Rudoni, Isak, Trafford, Tavernier, Van Hecke, Justin. Inn (8): Forster £3.9m, Hill £5.9m, Murillo £5.5m, O'Shea £3.9m, B.Fernandes £11.7m, Ødegaard £6.7m, Gomez (BHA) £5.0m, Calvert-Lewin £6.4m.
+Ut (6): Barnes, Rudoni, Isak, Trafford, Van Hecke, Justin. Inn (6): Kinsky £4.5m, Muharemović £5.4m, O'Shea £3.9m, B.Fernandes £11.7m, Ødegaard £6.7m, Calvert-Lewin £6.4m.
 
-- Klubber etter: BHA 3 · BOU 3 · NFO 2 · ARS 1 · EVE 1 · HUL 1 · IPS 1 · LEE 1 · MCI 1 · MUN 1
-- Keeper- og forsvarsbudsjett (nåpris): £34.6m → £34.8m
-- Bank etter: £0.1m
+- Klubber etter: BHA 2 · BOU 2 · LEE 2 · ARS 1 · COV 1 · EVE 1 · HUL 1 · IPS 1 · MCI 1 · MUN 1 · NFO 1 · TOT 1
+- Keeper- og forsvarsbudsjett (nåpris): £34.6m → £33.3m
+- Bank etter: £0.0m
 - Wildcardet beholder frikjøpene (`05`), planene bruker dem. Gevinsten over beste plan er det chipen kjøper i denne horisonten; det samme wildcardet senere kan være verdt mer eller mindre. Søket er ikke garantert optimalt.
 
 ## Beste plan som selger hver spiller
@@ -92,21 +92,21 @@ Svarer på «bør X selges?»: den beste lovlige planen der spilleren går ut, m
 
 | Plan | Minus | Endring GW16–20 | Robust endring | Endring GW16 | Bank etter GW16 | Bank etter GW17 | Klubber med 3 |
 |---|---|---|---|---|---|---|---|
-| **Tzolakis ut:** GW16: Van Hecke → Hill · GW17: Tzolakis → Raya | 0 | **+3.30** | +3.16 | +1.84 | £2.3m | £0.8m | BOU |
-| **Trafford ut:** GW16: Van Hecke → Hill · GW17: Trafford → Raya | 0 | **+3.97** | +3.84 | +1.84 | £2.3m | £1.2m | BOU |
-| **De Cuyper ut:** GW16: Van Hecke → Muharemović · GW17: De Cuyper → Gabriel | 0 | **+4.49** | +5.56 | +1.40 | £2.8m | £0.1m | LEE |
-| **Silva ut:** GW16: Van Hecke → Hill · GW17: Silva → Murillo | 0 | **+4.01** | +4.24 | +1.84 | £2.3m | £1.9m | — |
-| **Justin ut:** GW16: Van Hecke → Hill · GW17: Justin → Murillo | 0 | **+5.42** | +5.42 | +1.84 | £2.3m | £1.3m | BOU |
-| **Thomas (COV) ut:** GW16: Thomas (COV) → Hill · GW17: Barnes → Ødegaard | 0 | **+5.38** | +4.93 | +1.84 | £1.0m | £0.7m | BOU |
-| **Van Hecke ut:** GW16: Van Hecke → Hill · GW17: Rudoni → Ødegaard | 0 | **+6.19** | +5.55 | +1.84 | £2.3m | £0.7m | BOU |
-| **Gibbs-White ut:** GW16: Van Hecke → O'Nien · GW17: Gibbs-White → B.Fernandes | 0 | **+3.05** | -0.21 | +1.09 | £4.3m | £0.5m | — |
-| **Groß ut:** GW16: Van Hecke → Hill · GW17: Groß → Ødegaard | 0 | **+3.92** | +3.62 | +1.84 | £2.3m | £1.8m | BOU |
-| **Tavernier ut:** GW16: Van Hecke → Hill · GW17: Tavernier → Ødegaard | 0 | **+5.19** | +4.79 | +1.84 | £2.3m | £2.2m | — |
-| **Barnes ut:** GW16: Van Hecke → Hill · GW17: Barnes → Ødegaard | 0 | **+6.09** | +5.77 | +1.84 | £2.3m | £2.0m | BOU |
-| **Rudoni ut:** GW16: Van Hecke → Hill · GW17: Rudoni → Ødegaard | 0 | **+6.19** | +5.55 | +1.84 | £2.3m | £0.7m | BOU |
-| **Haaland ut:** GW17: Rudoni → B.Fernandes, Haaland → Calvert-Lewin | 0 | **+0.95** | -1.73 | +0.00 | £3.0m | £5.6m | LEE |
-| **Barry ut:** GW16: Van Hecke → Hill · GW17: Barry → Calvert-Lewin | 0 | **+2.05** | +2.05 | +1.84 | £2.3m | £1.6m | BOU, LEE |
-| **Isak ut:** GW17: Barnes → B.Fernandes, Isak → Calvert-Lewin | 0 | **+4.51** | +2.53 | +0.00 | £3.0m | £0.6m | LEE |
+| **Tzolakis ut:** GW16: Van Hecke → Hill · GW17: Tzolakis → Raya | 0 | **+2.70** | +2.71 | +1.77 | £2.3m | £0.8m | BOU |
+| **Trafford ut:** GW16: Rudoni → Ødegaard · GW17: Trafford → Raya | 0 | **+3.56** | +2.90 | +1.10 | £1.4m | £0.3m | — |
+| **De Cuyper ut:** GW16: Barnes → Ødegaard · GW17: De Cuyper → Gabriel | 0 | **+3.96** | +4.64 | +1.04 | £2.7m | £0.0m | — |
+| **Silva ut:** GW16: Rudoni → Ødegaard · GW17: Silva → Murillo | 0 | **+3.60** | +3.17 | +1.10 | £1.4m | £1.0m | — |
+| **Justin ut:** GW16: Justin → Hill · GW17: Rudoni → Ødegaard | 0 | **+5.22** | +4.61 | +1.74 | £1.6m | £0.0m | BOU |
+| **Thomas (COV) ut:** GW16: Thomas (COV) → Hill · GW17: Barnes → Ødegaard | 0 | **+5.39** | +4.93 | +1.84 | £1.0m | £0.7m | BOU |
+| **Van Hecke ut:** GW16: Van Hecke → Hill · GW17: Rudoni → Ødegaard | 0 | **+5.60** | +5.09 | +1.77 | £2.3m | £0.7m | BOU |
+| **Gibbs-White ut:** GW16: Van Hecke → O'Nien · GW17: Gibbs-White → B.Fernandes | 0 | **+2.46** | -0.67 | +1.02 | £4.3m | £0.5m | — |
+| **Groß ut:** GW16: Van Hecke → Hill · GW17: Groß → Ødegaard | 0 | **+3.33** | +3.16 | +1.77 | £2.3m | £1.8m | BOU |
+| **Tavernier ut:** GW16: Van Hecke → Hill · GW17: Tavernier → Ødegaard | 0 | **+4.60** | +4.34 | +1.77 | £2.3m | £2.2m | — |
+| **Barnes ut:** GW16: Van Hecke → Hill · GW17: Barnes → Ødegaard | 0 | **+5.50** | +5.32 | +1.77 | £2.3m | £2.0m | BOU |
+| **Rudoni ut:** GW16: Van Hecke → Hill · GW17: Rudoni → Ødegaard | 0 | **+5.60** | +5.09 | +1.77 | £2.3m | £0.7m | BOU |
+| **Haaland ut:** GW17: Rudoni → B.Fernandes, Haaland → Calvert-Lewin | 0 | **+0.97** | -1.72 | +0.00 | £3.0m | £5.6m | LEE |
+| **Barry ut:** GW16: Rudoni → Ødegaard · GW17: Barry → Calvert-Lewin | 0 | **+1.64** | +1.11 | +1.10 | £1.4m | £0.7m | LEE |
+| **Isak ut:** GW17: Barnes → B.Fernandes, Isak → Calvert-Lewin | 0 | **+4.53** | +2.55 | +0.00 | £3.0m | £0.6m | LEE |
 
 ## Anti-drift for de tre beste planene
 
@@ -115,21 +115,21 @@ Svarer på «bør X selges?»: den beste lovlige planen der spilleren går ut, m
 - Klubber etter: BOU 3 · BHA 2 · LEE 2 · ARS 1 · COV 1 · EVE 1 · HUL 1 · LIV 1 · MCI 1 · NEW 1 · NFO 1
 - Keeper- og forsvarsbudsjett (nåpris): £34.6m → £35.2m. Flytter det mer enn £1,0m, er det en strukturendring (CLAUDE.md).
 - Bank: £3.0m → £2.3m etter GW16 → £0.7m etter GW17
-- Endring per runde: GW16 +1.84, GW17 +0.88, GW18 +0.39, GW19 +2.28, GW20 +0.80
+- Endring per runde: GW16 +1.77, GW17 +0.71, GW18 +0.29, GW19 +2.20, GW20 +0.63
 
 **GW16: Van Hecke → Muharemović · GW17: Rudoni → Ødegaard**
 
 - Klubber etter: LEE 3 · BHA 2 · BOU 2 · ARS 1 · COV 1 · EVE 1 · HUL 1 · LIV 1 · MCI 1 · NEW 1 · NFO 1
 - Keeper- og forsvarsbudsjett (nåpris): £34.6m → £34.7m. Flytter det mer enn £1,0m, er det en strukturendring (CLAUDE.md).
 - Bank: £3.0m → £2.8m etter GW16 → £1.2m etter GW17
-- Endring per runde: GW16 +1.40, GW17 +0.61, GW18 +0.66, GW19 +2.39, GW20 +1.06
+- Endring per runde: GW16 +1.33, GW17 +0.43, GW18 +0.55, GW19 +2.31, GW20 +0.90
 
 **GW16: Van Hecke → Hill · GW17: Barnes → Ødegaard**
 
 - Klubber etter: BOU 3 · BHA 2 · COV 2 · LEE 2 · ARS 1 · EVE 1 · HUL 1 · LIV 1 · MCI 1 · NFO 1
 - Keeper- og forsvarsbudsjett (nåpris): £34.6m → £35.2m. Flytter det mer enn £1,0m, er det en strukturendring (CLAUDE.md).
 - Bank: £3.0m → £2.3m etter GW16 → £2.0m etter GW17
-- Endring per runde: GW16 +1.84, GW17 +1.03, GW18 +0.27, GW19 +2.15, GW20 +0.81
+- Endring per runde: GW16 +1.77, GW17 +0.85, GW18 +0.17, GW19 +2.07, GW20 +0.64
 
 ## Spillere inn i planene over
 
