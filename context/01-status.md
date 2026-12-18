@@ -137,7 +137,9 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 - Muharemović foran Jacquet: DefCon 10/15 mot 8/15, mest robust (18,30; 69 poeng uten beste runde). Lagnytt: ikke på PLs skadeliste (15:20 GMT 18.12.), ikke nevnt av Farke.
 - Anti-drift: LEE 3 (Trafford, Justin, Muharemović), BHA 2, BOU 2, øvrige 1. Keeper/forsvar £34,6m → £34,7m. Bank £3,0m → £2,8m. LEE fullt stenger Calvert-Lewin; han ligger under Barry og Isak i modellen (20,42 mot 23,17 og 23,13), og sperren løses ved å selge Justin.
 
-**Anbefalt, ikke bekreftet av brukeren:** Bench Boost i GW16 (benk 12,71; senere runder 12,99–13,66 — støy; Free Hit +1,05 til +2,06 per runde, spares som skadeforsikring og brukes senest GW19). Kaptein Haaland (6,64), vise Gibbs-White (5,62). Risiko: Justin «d» 75 %, og Trafford, Justin og Muharemović står i samme kamp.
+**Satt i appen 18.12. kl. 21:18 (skjermbilde):** byttet gjort, Bench Boost aktiv, Haaland (C), Gibbs-White (V), oppstilling som anbefalt. Free Hit vises som «Unavailable» — trolig fordi Bench Boost er aktiv i runden (én chip per runde, `05`); sjekkes i GW17.
+
+**Begrunnelse:** Bench Boost i GW16 (benk 12,71; senere runder 12,99–13,66 — støy; Free Hit +1,05 til +2,06 per runde, spares som skadeforsikring og brukes senest GW19). Kaptein Haaland (6,64), vise Gibbs-White (5,62). Risiko: Justin «d» 75 %, og Trafford, Justin og Muharemović står i samme kamp.
 
 ## Åpne saker
 
