@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 18.12.2026 kl. 16:59 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
+*Generert 18.12.2026 kl. 23:42 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW16–20. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for alle 683 spillere, 19 felt
-- ✅ Speilet hentet 18.12.2026 14:52 UTC, 2.1 t gammelt ved kjøring
+- ✅ Speilet hentet 18.12.2026 23:30 UTC, 0.2 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -70,7 +70,7 @@ Bytter gjort etter GW15-deadline vises ikke.
 | Silva ★ | BOU | DEF | 5.2 | 4.77 | 3.81 | 3.65 | 4.00 | 3.09 | **19.32** | 18.47 | 0.17 | 0.13 | 1.00 | 11/15 |  | — |
 | Justin ★ | LEE | DEF | 4.6 | 2.73 | 2.94 | 3.28 | 3.48 | 2.84 | **15.27** | 14.80 | 0.16 | 0.12 | 1.00 | 4/15 |  | GW16: FPL-sjanse 75 % |
 | Thomas ★ | COV | DEF | 3.9 | 2.78 | 3.32 | 3.17 | 2.62 | 3.23 | **15.12** | 14.81 | 0.12 | 0.09 | 1.00 | 8/13 |  | — |
-| Van Hecke ★ | TOT | DEF | 5.3 | 2.15 | 3.32 | 3.21 | 2.55 | 3.07 | **14.29** | 13.15 | 0.20 | 0.13 | 1.00 | 4/14 |  | GW16: FPL-sjanse 75 % |
+| Van Hecke ★ | TOT | DEF | 5.3 | 2.86 | 3.32 | 3.21 | 2.55 | 3.07 | **15.01** | 13.81 | 0.20 | 0.13 | 1.00 | 4/14 |  | — |
 | Gibbs-White ★ | NFO | MID | 8.0 | 5.62 | 4.91 | 4.64 | 5.17 | 5.28 | **25.62** | 24.94 | 0.60 | 0.56 | 1.00 | 0/14 | 1 | første straffeskytter (penalties_order 1) |
 | Groß ★ | BHA | MID | 6.3 | 5.46 | 4.26 | 3.98 | 4.86 | 4.50 | **23.06** | 21.56 | 0.55 | 0.48 | 1.00 | 1/15 | 1 | første straffeskytter (penalties_order 1) |
 | Tavernier ★ | BOU | MID | 6.9 | 4.91 | 3.82 | 4.27 | 4.47 | 3.72 | **21.19** | 19.85 | 0.58 | 0.51 | 0.85 | 1/14 | 3 | — |
