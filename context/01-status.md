@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 11. desember 2026, før GW15-fristen — GW15-plan, GW19-frist rettet.*
+*Sist oppdatert: 18. desember 2026, før GW16-fristen — Man Utd-regelen opphevet.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -66,9 +66,11 @@ Bank £0,2m. Klubber: BOU 3 · BHA 2 · LEE 2 · øvrige 1. Keeper/forsvar £34,
 
 **Fernandes vurdert 30.11., beholdes:** 6 mål+assist på 7,13 xGI (ikke underprestasjon); 33 av 51 poeng i GW2 og GW10. Robust 20,15 mot Gibbs-White 21,81 til £3,8m mindre — er salgskandidaten når £3–4m trengs. Beste salgsplan −1,36.
 
-## Beslutning 4.12.: ingen Man Utd-spillere resten av sesongen
+## Beslutning 4.12.: ingen Man Utd-spillere — **opphevet 18.12.**
 
 Besluttet av brukeren. Man Utd er nr. 19 etter GW13 (8 poeng, 15–29, 1 seier på 13). 9 av 15 mål kom i GW2 (5–2 Ipswich) og GW10 (4–4 Villa); de andre elleve kampene ga 0,55 per kamp. Fernandes' poeng følger de samme to kampene (23 og 10; 2 poeng eller mindre i 10 av 12 starter). **Regelen overstyrer `bytter.py`**, som holder Man Utds angrep oppe (A 1,16; prior 1,21) og derfor foreslår Mbeumo og Fernandes. Vurderes på nytt før GW19, eller tidligere hvis Man Utd scorer i minst fire av seks kamper under Pochettino.
+
+**Opphevet av brukeren 18.12., før GW16-fristen.** Regelen bygde på mål, og målene var avslutningsvarians, ikke mekanisme (`03`). Man Utds xG per kamp, summert fra `live/gw{n}.json` for dagens tropp: sesong 1,83 (nr. 4 av 20), GW10–15 2,18 (nr. 3), under Pochettino GW11–15 1,90 (nr. 6). Under Pochettino: 5 mål på 9,51 xG (0,64 / 2,45 / 1,42 / 2,22 / 2,78). Utløseren teller også mål og har samme svakhet. Modellens A 1,15 stemmer med xG. Man Utd-spillere vurderes fra nå av som alle andre, med minimumskravene i `03`. Forbehold: spillere som har forlatt klubben er ikke med i summen; forsvaret er ikke vurdert.
 
 **Fernandes selges.** Tidspunkt (GW14 eller GW15) avgjøres før GW14-fristen. `bytter.py` 4.12. mot spar 295,00 (robust 275,07), GW14–18:
 
@@ -79,7 +81,7 @@ Besluttet av brukeren. Man Utd er nr. 19 etter GW13 (8 poeng, 15–29, 1 seier p
 | GW14: Fernandes → Rogers (alene) | −7,29 | −4,01 |
 | GW15: Fernandes → Ødegaard, Evanilson → Isak | −2,37 | −0,55 |
 
-Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostnaden er overvurdert med et ukjent beløp. Minimumskravene i `03` er ikke gjennomført for Rogers, Ødegaard eller Isak.
+Alle tallene bygger på Man Utd-styrken regelen over sa var for høy. *Rettet 18.12.: xG viser at den ikke var for høy (se over).* Minimumskravene i `03` er ikke gjennomført for Rogers, Ødegaard eller Isak.
 
 ## GW13 — fasit
 
@@ -114,7 +116,7 @@ Alle tallene bygger på Man Utd-styrken regelen over sier er for høy, så kostn
 | **Planen over + GW16 Van Hecke → Hill (+2,16)** | **292,71** | **278,08** |
 | Fernandes → Barnes i stedet for Ødegaard, + GW16 Van Hecke → Gabriel (+3,50) | 292,97 | 278,78 |
 
-Man Utd-regelen koster 1,98 (robust 0,41) mot modellens beste — og modellen overvurderer Man Utds angrep etter regelen. Utløseren for ny vurdering (scoring i minst fire av seks under Pochettino) er ikke nådd: 2 av 4 (0, 0, 1, 3). Den kan bare nås om Man Utd scorer både mot Palace (b) og Arsenal (b).
+Man Utd-regelen koster 1,98 (robust 0,41) mot modellens beste — og modellen overvurderer Man Utds angrep etter regelen. *Rettet 18.12.: feil, xG støtter modellen (se beslutningen 4.12.).* Utløseren for ny vurdering (scoring i minst fire av seks under Pochettino) er ikke nådd: 2 av 4 (0, 0, 1, 3). Den kan bare nås om Man Utd scorer både mot Palace (b) og Arsenal (b).
 
 Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £34,7m, uendret. Bank £2,8m blokkerer ingenting; dekker GW16 Van Hecke → Hill (£2,2m igjen).
 
