@@ -228,53 +228,36 @@ Ingen spillere i troppen berøres.
 
 ## Kampprogram — generert fra speilet
 
-*Generert 13.12.2026 kl. 07:04 UTC av `scripts/gen_kampprogram.py` fra `fpl-data`. **Rør ikke denne blokka for hånd** — endringer blir overskrevet ved neste kjøring. Endringsloggen og verifiseringsnotatene ligger under markøren.*
+*Generert 19.12.2026 kl. 20:33 UTC av `scripts/gen_kampprogram.py` fra `fpl-data`. **Rør ikke denne blokka for hånd** — endringer blir overskrevet ved neste kjøring. Endringsloggen og verifiseringsnotatene ligger under markøren.*
 
 **Strukturkontroll: ingen avvik.** 380 kamper, 38 runder, 20 lag, alle runder med nøyaktig 10 kamper og 20 unike lag. Ingen blankrunde, ingen dobbelrunde, 0 kamper med foreløpig klokkeslett. csv og json i speilet er identiske.
 
-**Spillerkolonnen bygger på `entry/picks/gw15.csv`** (15 spillere) — nyeste tilgjengelige øyeblikksbilde. Bytter gjort etter GW15-deadline vises ikke.
+**Spillerkolonnen bygger på `entry/picks/gw16.csv`** (15 spillere) — nyeste tilgjengelige øyeblikksbilde. Bytter gjort etter GW16-deadline vises ikke.
 
-
-### GW16
-
-| Dato | UK-tid | Kamp | Troppen |
-|---|---|---|---|
-| lør 19.12. | 12:30 | Brentford – Newcastle | Barnes |
-| lør 19.12. | 15:00 | Bournemouth – Coventry City | Rudoni, Silva, Tavernier, Thomas |
-| lør 19.12. | 15:00 | Leeds – Fulham | Justin, Trafford |
-| lør 19.12. | 15:00 | Man City – Hull City | Haaland, Tzolakis |
-| lør 19.12. | 17:30 | Liverpool – Spurs | Isak, Van Hecke |
-| søn 20.12. | 14:00 | Brighton – Ipswich Town | De Cuyper, Groß |
-| søn 20.12. | 14:00 | Nott'm Forest – Everton | Barry, Gibbs-White |
-| søn 20.12. | 14:00 | Sunderland – Crystal Palace | — |
-| søn 20.12. | 16:30 | Arsenal – Man Utd | — |
-| man 21.12. | 20:00 | Chelsea – Aston Villa | — |
-
-15 spillere i spill. Interne oppgjør: Bournemouth–Coventry City (4), Man City–Hull City (2), Liverpool–Spurs (2), Nott'm Forest–Everton (2).
 
 ### GW17
 
 | Dato | UK-tid | Kamp | Troppen |
 |---|---|---|---|
-| lør 26.12. | 12:30 | Aston Villa – Leeds | Justin, Trafford |
+| lør 26.12. | 12:30 | Aston Villa – Leeds | Justin, Muharemović, Trafford |
 | lør 26.12. | 15:00 | Everton – Sunderland | Barry |
 | lør 26.12. | 15:00 | Fulham – Brighton | De Cuyper, Groß |
 | lør 26.12. | 15:00 | Ipswich Town – Brentford | — |
-| lør 26.12. | 15:00 | Spurs – Bournemouth | Silva, Tavernier, Van Hecke |
+| lør 26.12. | 15:00 | Spurs – Bournemouth | Silva, Tavernier |
 | lør 26.12. | 17:30 | Hull City – Liverpool | Isak, Tzolakis |
 | lør 26.12. | 20:00 | Newcastle – Man City | Barnes, Haaland |
 | søn 27.12. | 14:00 | Coventry City – Chelsea | Rudoni, Thomas |
 | søn 27.12. | 16:30 | Man Utd – Nott'm Forest | Gibbs-White |
 | søn 27.12. | 19:00 | Crystal Palace – Arsenal | — |
 
-15 spillere i spill. Interne oppgjør: Spurs–Bournemouth (3), Hull City–Liverpool (2), Newcastle–Man City (2).
+15 spillere i spill. Interne oppgjør: Hull City–Liverpool (2), Newcastle–Man City (2).
 
 ### GW18
 
 | Dato | UK-tid | Kamp | Troppen |
 |---|---|---|---|
-| tir 29.12. | 19:30 | Hull City – Leeds | Justin, Trafford, Tzolakis |
-| tir 29.12. | 19:30 | Spurs – Brighton | De Cuyper, Groß, Van Hecke |
+| tir 29.12. | 19:30 | Hull City – Leeds | Justin, Muharemović, Trafford, Tzolakis |
+| tir 29.12. | 19:30 | Spurs – Brighton | De Cuyper, Groß |
 | tir 29.12. | 20:15 | Everton – Man City | Barry, Haaland |
 | ons 30.12. | 19:30 | Coventry City – Brentford | Rudoni, Thomas |
 | ons 30.12. | 19:30 | Crystal Palace – Bournemouth | Silva, Tavernier |
@@ -284,13 +267,13 @@ Ingen spillere i troppen berøres.
 | ons 30.12. | 20:15 | Aston Villa – Liverpool | Isak |
 | ons 30.12. | 20:15 | Ipswich Town – Chelsea | — |
 
-15 spillere i spill. Interne oppgjør: Hull City–Leeds (3), Spurs–Brighton (3), Everton–Man City (2), Newcastle–Nott'm Forest (2).
+15 spillere i spill. Interne oppgjør: Hull City–Leeds (4), Everton–Man City (2), Newcastle–Nott'm Forest (2).
 
 ### GW19
 
 | Dato | UK-tid | Kamp | Troppen |
 |---|---|---|---|
-| fre 1.1. | 20:00 | Leeds – Everton | Barry, Justin, Trafford |
+| fre 1.1. | 20:00 | Leeds – Everton | Barry, Justin, Muharemović, Trafford |
 | lør 2.1. | 12:30 | Brighton – Man Utd | De Cuyper, Groß |
 | lør 2.1. | 15:00 | Arsenal – Ipswich Town | — |
 | lør 2.1. | 15:00 | Brentford – Crystal Palace | — |
@@ -299,9 +282,9 @@ Ingen spillere i troppen berøres.
 | lør 2.1. | 15:00 | Sunderland – Hull City | Tzolakis |
 | lør 2.1. | 17:30 | Bournemouth – Aston Villa | Silva, Tavernier |
 | søn 3.1. | 14:00 | Chelsea – Newcastle | Barnes |
-| søn 3.1. | 16:30 | Man City – Spurs | Haaland, Van Hecke |
+| søn 3.1. | 16:30 | Man City – Spurs | Haaland |
 
-15 spillere i spill. Interne oppgjør: Leeds–Everton (3), Liverpool–Coventry City (3), Man City–Spurs (2).
+15 spillere i spill. Interne oppgjør: Leeds–Everton (4), Liverpool–Coventry City (3).
 
 ### GW20
 
@@ -313,22 +296,39 @@ Ingen spillere i troppen berøres.
 | tir 5.1. | 19:30 | Nott'm Forest – Hull City | Gibbs-White, Tzolakis |
 | tir 5.1. | 20:15 | Sunderland – Liverpool | Isak |
 | ons 6.1. | 19:30 | Crystal Palace – Chelsea | — |
-| ons 6.1. | 19:30 | Fulham – Spurs | Van Hecke |
+| ons 6.1. | 19:30 | Fulham – Spurs | — |
 | ons 6.1. | 19:30 | Ipswich Town – Coventry City | Rudoni, Thomas |
-| ons 6.1. | 20:15 | Leeds – Man City | Haaland, Justin, Trafford |
+| ons 6.1. | 20:15 | Leeds – Man City | Haaland, Justin, Muharemović, Trafford |
 | tor 7.1. | 20:00 | Man Utd – Newcastle | Barnes |
 
-15 spillere i spill. Interne oppgjør: Brighton–Bournemouth (4), Nott'm Forest–Hull City (2), Leeds–Man City (3).
+15 spillere i spill. Interne oppgjør: Brighton–Bournemouth (4), Nott'm Forest–Hull City (2), Leeds–Man City (4).
+
+### GW21
+
+| Dato | UK-tid | Kamp | Troppen |
+|---|---|---|---|
+| lør 16.1. | 12:30 | Coventry City – Everton | Barry, Rudoni, Thomas |
+| lør 16.1. | 15:00 | Chelsea – Sunderland | — |
+| lør 16.1. | 15:00 | Hull City – Arsenal | Tzolakis |
+| lør 16.1. | 15:00 | Liverpool – Crystal Palace | Isak |
+| lør 16.1. | 15:00 | Man City – Nott'm Forest | Gibbs-White, Haaland |
+| lør 16.1. | 15:00 | Newcastle – Fulham | Barnes |
+| lør 16.1. | 17:30 | Aston Villa – Man Utd | — |
+| søn 17.1. | 14:00 | Bournemouth – Ipswich Town | Silva, Tavernier |
+| søn 17.1. | 16:30 | Spurs – Leeds | Justin, Muharemović, Trafford |
+| man 18.1. | 20:00 | Brentford – Brighton | De Cuyper, Groß |
+
+15 spillere i spill. Interne oppgjør: Coventry City–Everton (3), Man City–Nott'm Forest (2).
 
 ### Deadlines
 
 | Runde | Deadline (UTC) | Deadline (UK) |
 |---|---|---|
-| GW16 | `2026-12-19T11:00:00Z` | lør 19.12. 11:00 |
 | GW17 | `2026-12-26T11:00:00Z` | lør 26.12. 11:00 |
 | GW18 | `2026-12-29T18:00:00Z` | tir 29.12. 18:00 |
 | GW19 | `2027-01-01T18:30:00Z` | fre 1.1. 18:30 |
 | GW20 | `2027-01-05T18:00:00Z` | tir 5.1. 18:00 |
+| GW21 | `2027-01-16T11:00:00Z` | lør 16.1. 11:00 |
 
 ### Rundestruktur, alle 38
 
