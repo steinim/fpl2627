@@ -1,14 +1,14 @@
 # Forventede poeng — generert
 
-*Generert 19.12.2026 kl. 18:24 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
+*Generert 19.12.2026 kl. 23:02 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–15 summerer til sesongtotalene for 619 spillere, 19 felt; 64 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 19.12.2026 14:30 UTC, 3.9 t gammelt ved kjøring
+- ✅ Rundedata GW1–15 summerer til sesongtotalene for 337 spillere, 19 felt; 346 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 19.12.2026 18:42 UTC, 4.3 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
-- ⚠️ 18 spillere på lag som har spilt i GW16 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Van den Berg bps: sesong 151, runder 152; Ajer bps: sesong 226, runder 225; Ajer defensive_contribution: sesong 137, runder 138
+- ⚠️ 43 spillere på lag som har spilt i GW16 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Valdimarsson bps: sesong -1, runder 0; Valdimarsson expected_goals_conceded: sesong 1.26, runder 1.56; Van den Berg defensive_contribution: sesong 75, runder 76
 
 ## Modell og estimerte parametre
 
