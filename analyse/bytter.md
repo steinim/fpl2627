@@ -1,15 +1,16 @@
 # Byttepakker — generert
 
-*Generert 20.12.2026 kl. 14:39 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW17–21. Bytter vurderes i GW17 og GW18. Maks minuspoeng per runde: 0.*
+*Generert 20.12.2026 kl. 18:21 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW17–21. Bytter vurderes i GW17 og GW18. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–15 summerer til sesongtotalene for 337 spillere, 19 felt; 346 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 20.12.2026 11:55 UTC, 2.7 t gammelt ved kjøring
+- ✅ Rundedata GW1–15 summerer til sesongtotalene for 73 spillere, 19 felt; 610 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 20.12.2026 17:08 UTC, 1.2 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 20 overganger stemmer med historikken i alle 16 runder
 - ✅ Frikjøp til GW17: 1. Kostnaden i hver runde stemmer med historikken
+- ⚠️ 22 spillere på lag som har spilt i GW16 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Raya minutes: sesong 1362, runder 1366; Raya saves: sesong 33, runder 34; Raya bps: sesong 290, runder 294
 
 **Frikjøp, runde for runde:** GW1: første runde → 1 · GW2: 1 frikjøp, 0 brukt → 2 · GW3: 2 frikjøp, 0 brukt → 3 · GW4: 3 frikjøp, 2 brukt → 2 · GW5: 2 frikjøp, 0 brukt → 3 · GW6: 3 frikjøp, 1 brukt → 3 · GW7: 3 frikjøp, 3 brukt → 1 · GW8: 1 frikjøp, 0 brukt → 2 · GW9: 2 frikjøp, 2 brukt → 1 · GW10: 1 frikjøp, 0 brukt → 2 · GW11: 2 frikjøp, 2 brukt → 1 · GW12: wildcard, sparte overlever, ingen +1 i chiprunden (05) → 1 · GW13: 1 frikjøp, 0 brukt → 2 · GW14: 2 frikjøp, 0 brukt → 3 · GW15: 3 frikjøp, 3 brukt → 1 · GW16: 1 frikjøp, 1 brukt → 1
 
@@ -25,19 +26,19 @@ Bank **£2.8m**, frikjøp **1**. Salgspris etter regelen i `05`.
 |---|---|---|---|---|---|---|---|---|---|
 | Tzolakis | HUL | GKP | £4.7m | £4.7m | £4.7m | 16.43 | 16.43 | 0.91 | 14.7 % |
 | Trafford | LEE | GKP | £5.2m | £5.1m | £5.1m | 15.61 | 15.60 | 0.91 | 11.1 % |
-| Silva | BOU | DEF | £5.3m | £5.1m | £5.2m | 18.91 | 18.06 | 0.91 | 7.4 % |
-| De Cuyper | BHA | DEF | £5.8m | £5.5m | £5.6m | 18.43 | 16.65 | 0.91 | 54.2 % |
-| Muharemović | LEE | DEF | £5.4m | £5.4m | £5.4m | 18.02 | 17.63 | 0.91 | 14.6 % |
+| Silva | BOU | DEF | £5.3m | £5.1m | £5.2m | 18.91 | 18.06 | 0.91 | 7.5 % |
+| De Cuyper | BHA | DEF | £5.8m | £5.5m | £5.6m | 18.43 | 16.65 | 0.91 | 54.3 % |
+| Muharemović | LEE | DEF | £5.4m | £5.4m | £5.4m | 18.02 | 17.63 | 0.91 | 14.7 % |
 | Thomas (COV) | COV | DEF | £3.9m | £4.0m | £3.9m | 15.78 | 15.46 | 0.91 | 6.1 % |
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 15.50 | 15.05 | 0.91 | 3.1 % |
-| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.09 | 23.47 | 0.91 | 15.8 % |
-| Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 21.63 | 20.25 | 0.91 | 49.6 % |
-| Tavernier | BOU | MID | £6.9m | £6.4m | £6.6m | 21.07 | 19.73 | 0.91 | 37.3 % |
-| Barnes | NEW | MID | £6.5m | £6.4m | £6.4m | 19.49 | 18.03 | 0.91 | 23.6 % |
+| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.09 | 23.47 | 0.91 | 15.7 % |
+| Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 21.63 | 20.25 | 0.91 | 49.7 % |
+| Tavernier | BOU | MID | £6.9m | £6.4m | £6.6m | 21.07 | 19.73 | 0.91 | 37.1 % |
+| Barnes | NEW | MID | £6.5m | £6.4m | £6.4m | 19.49 | 18.03 | 0.91 | 23.8 % |
 | Rudoni | COV | MID | £5.1m | £5.1m | £5.1m | 19.08 | 18.11 | 0.91 | 4.4 % |
-| Haaland | MCI | FWD | £15.9m | £15.5m | £15.7m | 27.24 | 26.23 | 0.91 | 78.6 % |
-| Isak | LIV | FWD | £9.2m | £9.4m | £9.2m | 23.49 | 22.51 | 0.91 | 24.3 % |
-| Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 23.11 | 21.73 | 0.91 | 11.4 % |
+| Haaland | MCI | FWD | £15.9m | £15.5m | £15.7m | 27.24 | 26.23 | 0.91 | 78.7 % |
+| Isak | LIV | FWD | £9.2m | £9.4m | £9.2m | 23.49 | 22.51 | 0.91 | 24.1 % |
+| Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 23.11 | 21.73 | 0.91 | 11.3 % |
 
 ## Spar — ingen bytter
 
@@ -45,7 +46,7 @@ Lagets forventede poeng: **285.32** over horisonten (robust 272.49). Per runde: 
 
 GW17: elleveren 46.72 + kapteinsledd 5.93 (Haaland, vise Barry) + innbytterledd 3.56. Benk: Trafford, Tavernier, Thomas (COV), Justin.
 
-## Beste planer (36059 lovlige av 51426 vurderte)
+## Beste planer (35584 lovlige av 50901 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -79,11 +80,11 @@ Beste tropp innenfor £100.0m (bank + salgspriser), funnet med lokalsøk på ell
 
 Per runde mot beste plan: GW17 +0.76, GW18 +0.50, GW19 -0.91, GW20 +0.74, GW21 -1.41.
 
-Ut (5): Barnes, Isak, Trafford, Rudoni, Justin. Inn (5): Wilson (COV) £4.3m, O'Shea £3.9m, B.Fernandes £11.7m, Ødegaard £6.7m, Calvert-Lewin £6.4m.
+Ut (5): Barnes, Isak, Trafford, Rudoni, Justin. Inn (5): Valdimarsson £4.4m, O'Shea £3.9m, B.Fernandes £11.7m, Ødegaard £6.7m, Calvert-Lewin £6.4m.
 
-- Klubber etter: BHA 2 · BOU 2 · COV 2 · LEE 2 · ARS 1 · EVE 1 · HUL 1 · IPS 1 · MCI 1 · MUN 1 · NFO 1
-- Keeper- og forsvarsbudsjett (nåpris): £34.9m → £33.3m
-- Bank etter: £0.1m
+- Klubber etter: BHA 2 · BOU 2 · LEE 2 · ARS 1 · BRE 1 · COV 1 · EVE 1 · HUL 1 · IPS 1 · MCI 1 · MUN 1 · NFO 1
+- Keeper- og forsvarsbudsjett (nåpris): £34.9m → £33.4m
+- Bank etter: £0.0m
 - Wildcardet beholder frikjøpene (`05`), planene bruker dem. Gevinsten over beste plan er det chipen kjøper i denne horisonten; det samme wildcardet senere kan være verdt mer eller mindre. Søket er ikke garantert optimalt.
 
 ## Beste plan som selger hver spiller
@@ -140,18 +141,18 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Raya | ARS | GKP | £6.2m | 42.7 % | 15.54 | 15.53 | 0.91 | — |
 | Hill | BOU | DEF | £5.9m | 13.1 % | 18.35 | 17.74 | 0.91 | — |
 | Jacquet | LIV | DEF | £5.3m | 8.3 % | 17.96 | 17.64 | 0.91 | — |
-| Murillo | NFO | DEF | £5.5m | 1.8 % | 17.33 | 16.98 | 0.91 | GW17: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW18: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW19: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW20: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) · GW21: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) |
+| Murillo | NFO | DEF | £5.5m | 1.8 % | 17.33 | 16.98 | 0.91 | — |
 | B.Fernandes | MUN | MID | £11.7m | 19.7 % | 24.86 | 22.11 | 0.88 | første straffeskytter (penalties_order 1) |
-| Ødegaard | ARS | MID | £6.7m | 19.5 % | 21.66 | 20.05 | 0.91 | — |
-| Mbeumo | MUN | MID | £7.6m | 11.6 % | 21.40 | 19.59 | 0.91 | — |
-| Wirtz | LIV | MID | £8.1m | 37.0 % | 21.37 | 20.26 | 0.91 | — |
-| Gomez (BHA) | BHA | MID | £5.0m | 4.7 % | 18.25 | 17.12 | 0.91 | — |
-| Evanilson | BOU | FWD | £6.8m | 32.6 % | 20.72 | 19.31 | 0.91 | — |
+| Ødegaard | ARS | MID | £6.7m | 19.6 % | 21.66 | 20.05 | 0.91 | — |
+| Mbeumo | MUN | MID | £7.6m | 11.5 % | 21.40 | 19.59 | 0.91 | — |
+| Wirtz | LIV | MID | £8.1m | 37.1 % | 21.37 | 20.26 | 0.91 | — |
+| Gomez (BHA) | BHA | MID | £5.0m | 4.9 % | 18.25 | 17.12 | 0.91 | — |
+| Evanilson | BOU | FWD | £6.8m | 32.4 % | 20.72 | 19.31 | 0.91 | — |
 
 ## Søkets omfang og forutsetninger
 
-- Kandidater per posisjon: GKP 25, DEF 27, MID 25, FWD 25 (25 beste på forventning, 10 beste per million).
-- 385 enkeltbytter vurdert i hver runde. Utvalg for kombinasjoner: 112 i GW17, 110 i GW18. Søket er ikke uttømmende for kombinasjoner.
+- Kandidater per posisjon: GKP 25, DEF 26, MID 25, FWD 25 (25 beste på forventning, 10 beste per million).
+- 380 enkeltbytter vurdert i hver runde. Utvalg for kombinasjoner: 112 i GW17, 110 i GW18. Søket er ikke uttømmende for kombinasjoner.
 - Priser er dagens. Prisendringer før byttet er ikke modellert.
 - De operative reglene i `arkiv/01` (template i premiumslottene, differensialer bare mellom £4,0m og £5,5m og maks tre samtidig, ett bytte per runde) er ikke modellert. Eierandelen står i tabellene; sjekk reglene for spillerne som kommer inn.
 - Bytter i tredje runde og senere er ikke med. En plan som sparer, har verdi utover horisonten som tabellen ikke viser.

@@ -1,13 +1,14 @@
 # Forventede poeng — generert
 
-*Generert 20.12.2026 kl. 08:06 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
+*Generert 20.12.2026 kl. 18:21 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
-- ✅ Rundedata GW1–15 summerer til sesongtotalene for 337 spillere, 19 felt; 346 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 20.12.2026 06:01 UTC, 2.1 t gammelt ved kjøring
+- ✅ Rundedata GW1–15 summerer til sesongtotalene for 73 spillere, 19 felt; 610 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
+- ✅ Speilet hentet 20.12.2026 17:08 UTC, 1.2 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
+- ⚠️ 22 spillere på lag som har spilt i GW16 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Raya minutes: sesong 1362, runder 1366; Raya saves: sesong 33, runder 34; Raya bps: sesong 290, runder 294
 
 ## Modell og estimerte parametre
 
@@ -107,7 +108,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Hill | BOU | DEF | 5.9 | 3.72 | 3.54 | 3.87 | 3.01 | 4.21 | **18.35** | 17.74 | 0.14 | 0.10 | 1.00 | 10/15 |  | — |
 | Muharemović ★ | LEE | DEF | 5.4 | 3.45 | 3.80 | 3.98 | 3.32 | 3.47 | **18.02** | 17.63 | 0.10 | 0.08 | 1.00 | 10/15 |  | — |
 | Jacquet | LIV | DEF | 5.3 | 3.72 | 3.23 | 4.07 | 3.28 | 3.65 | **17.96** | 17.64 | 0.10 | 0.08 | 1.00 | 8/15 |  | — |
-| Murillo | NFO | DEF | 5.5 | 3.13 | 3.44 | 3.88 | 4.12 | 2.75 | **17.33** | 16.98 | 0.14 | 0.13 | 1.00 | 10/15 |  | GW17: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW18: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW19: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW20: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW21: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) |
+| Murillo | NFO | DEF | 5.5 | 3.13 | 3.44 | 3.88 | 4.12 | 2.75 | **17.33** | 16.98 | 0.14 | 0.13 | 1.00 | 10/15 |  | — |
 | Branthwaite | EVE | DEF | 5.5 | 3.86 | 3.19 | 3.09 | 3.49 | 3.42 | **17.05** | 16.35 | 0.10 | 0.07 | 0.98 | 10/14 |  | UAVKLART FRAVÆR GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Hall | NEW | DEF | 5.2 | 3.30 | 3.63 | 3.00 | 2.87 | 3.67 | **16.48** | 16.28 | 0.15 | 0.13 | 1.00 | 8/15 |  | — |
 | Thomas ★ | COV | DEF | 3.9 | 3.32 | 3.17 | 2.62 | 3.23 | 3.43 | **15.78** | 15.46 | 0.12 | 0.09 | 1.00 | 8/13 |  | — |
