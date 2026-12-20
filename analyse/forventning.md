@@ -1,14 +1,13 @@
 # Forventede poeng — generert
 
-*Generert 19.12.2026 kl. 23:02 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
+*Generert 20.12.2026 kl. 08:06 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–15 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for 337 spillere, 19 felt; 346 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 19.12.2026 18:42 UTC, 4.3 t gammelt ved kjøring
+- ✅ Speilet hentet 20.12.2026 06:01 UTC, 2.1 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
-- ⚠️ 43 spillere på lag som har spilt i GW16 avviker fra grunnlaget pluss live-fila — runden er ikke ferdig, og bootstrap og live-fila hentes hver for seg. Brukes ikke i modellen: Valdimarsson bps: sesong -1, runder 0; Valdimarsson expected_goals_conceded: sesong 1.26, runder 1.56; Van den Berg defensive_contribution: sesong 75, runder 76
 
 ## Modell og estimerte parametre
 
@@ -67,8 +66,8 @@ Bytter gjort etter GW16-deadline vises ikke.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Tzolakis ★ | HUL | GKP | 4.7 | 3.39 | 3.38 | 3.27 | 3.21 | 3.18 | **16.43** | 16.43 | 0.00 | 0.00 | 1.00 |  |  | — |
 | Trafford ★ | LEE | GKP | 5.2 | 3.11 | 3.23 | 3.26 | 2.96 | 3.04 | **15.61** | 15.60 | 0.00 | 0.00 | 1.00 |  |  | — |
-| Silva ★ | BOU | DEF | 5.2 | 3.81 | 3.65 | 4.00 | 3.09 | 4.35 | **18.91** | 18.06 | 0.17 | 0.13 | 1.00 | 11/15 |  | — |
-| De Cuyper ★ | BHA | DEF | 5.7 | 3.73 | 3.66 | 4.05 | 3.79 | 3.19 | **18.43** | 16.65 | 0.47 | 0.37 | 1.00 | 0/15 |  | — |
+| Silva ★ | BOU | DEF | 5.3 | 3.81 | 3.65 | 4.00 | 3.09 | 4.35 | **18.91** | 18.06 | 0.17 | 0.13 | 1.00 | 11/15 |  | — |
+| De Cuyper ★ | BHA | DEF | 5.8 | 3.73 | 3.66 | 4.05 | 3.79 | 3.19 | **18.43** | 16.65 | 0.47 | 0.37 | 1.00 | 0/15 |  | — |
 | Muharemović ★ | LEE | DEF | 5.4 | 3.45 | 3.80 | 3.98 | 3.32 | 3.47 | **18.02** | 17.63 | 0.10 | 0.08 | 1.00 | 10/15 |  | — |
 | Thomas ★ | COV | DEF | 3.9 | 3.32 | 3.17 | 2.62 | 3.23 | 3.43 | **15.78** | 15.46 | 0.12 | 0.09 | 1.00 | 8/13 |  | — |
 | Justin ★ | LEE | DEF | 4.6 | 2.94 | 3.28 | 3.48 | 2.84 | 2.96 | **15.50** | 15.05 | 0.16 | 0.12 | 1.00 | 4/15 |  | — |
@@ -77,8 +76,8 @@ Bytter gjort etter GW16-deadline vises ikke.
 | Tavernier ★ | BOU | MID | 6.9 | 3.82 | 4.27 | 4.47 | 3.72 | 4.79 | **21.07** | 19.73 | 0.58 | 0.51 | 0.85 | 1/14 | 3 | — |
 | Barnes ★ | NEW | MID | 6.5 | 3.95 | 4.13 | 3.63 | 3.73 | 4.03 | **19.49** | 18.03 | 0.44 | 0.37 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
 | Rudoni ★ | COV | MID | 5.1 | 4.10 | 4.01 | 3.34 | 3.74 | 3.88 | **19.08** | 18.11 | 0.45 | 0.39 | 1.00 | 2/14 | 1 | første straffeskytter (penalties_order 1) |
-| Haaland ★ | MCI | FWD | 15.8 | 5.48 | 5.42 | 5.61 | 4.90 | 5.83 | **27.24** | 26.23 | 0.84 | 0.78 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
-| Isak ★ | LIV | FWD | 9.3 | 4.52 | 4.39 | 5.15 | 4.25 | 5.18 | **23.49** | 22.51 | 0.65 | 0.58 | 1.00 | 0/14 | 2 | — |
+| Haaland ★ | MCI | FWD | 15.9 | 5.48 | 5.42 | 5.61 | 4.90 | 5.83 | **27.24** | 26.23 | 0.84 | 0.78 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
+| Isak ★ | LIV | FWD | 9.2 | 4.52 | 4.39 | 5.15 | 4.25 | 5.18 | **23.49** | 22.51 | 0.65 | 0.58 | 1.00 | 0/14 | 2 | — |
 | Barry ★ | EVE | FWD | 5.7 | 5.11 | 4.60 | 4.07 | 4.87 | 4.45 | **23.11** | 21.73 | 0.71 | 0.64 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
 
 ## Beste per posisjon (sum over horisonten)
@@ -103,20 +102,20 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Spiller | Lag | Pos | Pris | GW17 | GW18 | GW19 | GW20 | GW21 | Sum | Robust | xGI/90 | Uten beste | Start | DC | Str | Flagg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Gabriel | ARS | DEF | 8.3 | 3.83 | 3.75 | 4.53 | 3.82 | 3.89 | **19.82** | 19.25 | 0.16 | 0.13 | 1.00 | 5/15 |  | — |
-| Silva ★ | BOU | DEF | 5.2 | 3.81 | 3.65 | 4.00 | 3.09 | 4.35 | **18.91** | 18.06 | 0.17 | 0.13 | 1.00 | 11/15 |  | — |
-| De Cuyper ★ | BHA | DEF | 5.7 | 3.73 | 3.66 | 4.05 | 3.79 | 3.19 | **18.43** | 16.65 | 0.47 | 0.37 | 1.00 | 0/15 |  | — |
+| Silva ★ | BOU | DEF | 5.3 | 3.81 | 3.65 | 4.00 | 3.09 | 4.35 | **18.91** | 18.06 | 0.17 | 0.13 | 1.00 | 11/15 |  | — |
+| De Cuyper ★ | BHA | DEF | 5.8 | 3.73 | 3.66 | 4.05 | 3.79 | 3.19 | **18.43** | 16.65 | 0.47 | 0.37 | 1.00 | 0/15 |  | — |
 | Hill | BOU | DEF | 5.9 | 3.72 | 3.54 | 3.87 | 3.01 | 4.21 | **18.35** | 17.74 | 0.14 | 0.10 | 1.00 | 10/15 |  | — |
 | Muharemović ★ | LEE | DEF | 5.4 | 3.45 | 3.80 | 3.98 | 3.32 | 3.47 | **18.02** | 17.63 | 0.10 | 0.08 | 1.00 | 10/15 |  | — |
-| Jacquet | LIV | DEF | 5.2 | 3.72 | 3.23 | 4.07 | 3.28 | 3.65 | **17.96** | 17.64 | 0.10 | 0.08 | 1.00 | 8/15 |  | — |
+| Jacquet | LIV | DEF | 5.3 | 3.72 | 3.23 | 4.07 | 3.28 | 3.65 | **17.96** | 17.64 | 0.10 | 0.08 | 1.00 | 8/15 |  | — |
 | Murillo | NFO | DEF | 5.5 | 3.13 | 3.44 | 3.88 | 4.12 | 2.75 | **17.33** | 16.98 | 0.14 | 0.13 | 1.00 | 10/15 |  | GW17: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW18: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW19: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW20: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) | GW21: tilgjengelig f.o.m. 27.12. (tolket fra FPL-nyhet) |
 | Branthwaite | EVE | DEF | 5.5 | 3.86 | 3.19 | 3.09 | 3.49 | 3.42 | **17.05** | 16.35 | 0.10 | 0.07 | 0.98 | 10/14 |  | UAVKLART FRAVÆR GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Hall | NEW | DEF | 5.2 | 3.30 | 3.63 | 3.00 | 2.87 | 3.67 | **16.48** | 16.28 | 0.15 | 0.13 | 1.00 | 8/15 |  | — |
-| Araujo | LIV | DEF | 5.5 | 3.30 | 2.87 | 3.56 | 2.87 | 3.21 | **15.81** | 14.77 | 0.15 | 0.09 | 0.89 | 6/12 |  | — |
 | Thomas ★ | COV | DEF | 3.9 | 3.32 | 3.17 | 2.62 | 3.23 | 3.43 | **15.78** | 15.46 | 0.12 | 0.09 | 1.00 | 8/13 |  | — |
 | Van Hecke | TOT | DEF | 5.2 | 3.32 | 3.21 | 2.55 | 3.07 | 3.38 | **15.52** | 14.29 | 0.20 | 0.13 | 1.00 | 4/14 |  | — |
 | Justin ★ | LEE | DEF | 4.6 | 2.94 | 3.28 | 3.48 | 2.84 | 2.96 | **15.50** | 15.05 | 0.16 | 0.12 | 1.00 | 4/15 |  | — |
 | Elvedi | LEE | DEF | 4.5 | 3.05 | 3.31 | 3.43 | 2.79 | 2.89 | **15.47** | 14.98 | 0.13 | 0.09 | 0.97 | 6/12 |  | UAVKLART FRAVÆR GW1, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Vuskovic | BHA | DEF | 5.6 | 3.12 | 3.14 | 3.16 | 3.04 | 2.61 | **15.07** | 14.69 | 0.14 | 0.12 | 1.00 | 5/15 |  | — |
+| Calafiori | ARS | DEF | 5.6 | 2.86 | 2.83 | 3.46 | 2.93 | 2.99 | **15.06** | 14.44 | 0.21 | 0.17 | 0.83 | 0/13 |  | UAVKLART FRAVÆR GW13 — telt som ikke-start; før årsaken i context/fravaer.csv |
 
 ### MID
 
@@ -142,8 +141,8 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 
 | Spiller | Lag | Pos | Pris | GW17 | GW18 | GW19 | GW20 | GW21 | Sum | Robust | xGI/90 | Uten beste | Start | DC | Str | Flagg |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Haaland ★ | MCI | FWD | 15.8 | 5.48 | 5.42 | 5.61 | 4.90 | 5.83 | **27.24** | 26.23 | 0.84 | 0.78 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
-| Isak ★ | LIV | FWD | 9.3 | 4.52 | 4.39 | 5.15 | 4.25 | 5.18 | **23.49** | 22.51 | 0.65 | 0.58 | 1.00 | 0/14 | 2 | — |
+| Haaland ★ | MCI | FWD | 15.9 | 5.48 | 5.42 | 5.61 | 4.90 | 5.83 | **27.24** | 26.23 | 0.84 | 0.78 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
+| Isak ★ | LIV | FWD | 9.2 | 4.52 | 4.39 | 5.15 | 4.25 | 5.18 | **23.49** | 22.51 | 0.65 | 0.58 | 1.00 | 0/14 | 2 | — |
 | Barry ★ | EVE | FWD | 5.7 | 5.11 | 4.60 | 4.07 | 4.87 | 4.45 | **23.11** | 21.73 | 0.71 | 0.64 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
 | Evanilson | BOU | FWD | 6.8 | 3.77 | 4.26 | 4.39 | 3.67 | 4.63 | **20.72** | 19.31 | 0.54 | 0.46 | 1.00 | 0/15 |  | — |
 | Calvert-Lewin | LEE | FWD | 6.4 | 4.13 | 4.10 | 4.53 | 4.10 | 3.62 | **20.48** | 19.27 | 0.58 | 0.51 | 1.00 | 0/15 | 1 | første straffeskytter (penalties_order 1) |
