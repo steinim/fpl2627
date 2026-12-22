@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 22.12.2026 kl. 02:09 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW17–21. Bytter vurderes i GW17 og GW18. Maks minuspoeng per runde: 0.*
+*Generert 22.12.2026 kl. 08:50 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW17–21. Bytter vurderes i GW17 og GW18. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–15 summerer til sesongtotalene for 0 spillere, 19 felt; 686 spillere på lag som har spilt i GW16 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 21.12.2026 22:55 UTC, 3.2 t gammelt ved kjøring
+- ✅ Speilet hentet 22.12.2026 03:46 UTC, 5.1 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 20 overganger stemmer med historikken i alle 16 runder
 - ✅ Frikjøp til GW17: 1. Kostnaden i hver runde stemmer med historikken
@@ -30,13 +30,13 @@ Bank **£2.8m**, frikjøp **1**. Salgspris etter regelen i `05`.
 | Muharemović | LEE | DEF | £5.4m | £5.4m | £5.4m | 18.02 | 17.63 | 0.91 | 15.1 % |
 | Thomas (COV) | COV | DEF | £3.9m | £4.0m | £3.9m | 15.78 | 15.46 | 0.91 | 6.1 % |
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 15.50 | 15.05 | 0.91 | 3.1 % |
-| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.09 | 23.47 | 0.91 | 15.4 % |
+| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.09 | 23.47 | 0.91 | 15.3 % |
 | Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 21.63 | 20.25 | 0.91 | 49.8 % |
-| Tavernier | BOU | MID | £6.9m | £6.4m | £6.6m | 21.07 | 19.73 | 0.91 | 36.1 % |
-| Barnes | NEW | MID | £6.5m | £6.4m | £6.4m | 19.49 | 18.03 | 0.91 | 24.3 % |
-| Rudoni | COV | MID | £5.1m | £5.1m | £5.1m | 19.08 | 18.11 | 0.91 | 4.3 % |
+| Tavernier | BOU | MID | £6.8m | £6.4m | £6.6m | 21.07 | 19.73 | 0.91 | 35.9 % |
+| Barnes | NEW | MID | £6.5m | £6.4m | £6.4m | 19.49 | 18.03 | 0.91 | 24.4 % |
+| Rudoni | COV | MID | £5.1m | £5.1m | £5.1m | 19.08 | 18.11 | 0.91 | 4.2 % |
 | Haaland | MCI | FWD | £15.9m | £15.5m | £15.7m | 27.24 | 26.23 | 0.91 | 78.8 % |
-| Isak | LIV | FWD | £9.2m | £9.4m | £9.2m | 23.49 | 22.51 | 0.91 | 23.6 % |
+| Isak | LIV | FWD | £9.2m | £9.4m | £9.2m | 23.49 | 22.51 | 0.91 | 23.5 % |
 | Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 23.11 | 21.73 | 0.91 | 11.3 % |
 
 ## Spar — ingen bytter
@@ -45,7 +45,7 @@ Lagets forventede poeng: **285.32** over horisonten (robust 272.49). Per runde: 
 
 GW17: elleveren 46.72 + kapteinsledd 5.93 (Haaland, vise Barry) + innbytterledd 3.56. Benk: Trafford, Tavernier, Thomas (COV), Justin.
 
-## Beste planer (35601 lovlige av 50901 vurderte)
+## Beste planer (35612 lovlige av 50901 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -141,12 +141,12 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Hill | BOU | DEF | £5.9m | 13.3 % | 18.35 | 17.74 | 0.91 | — |
 | Jacquet | LIV | DEF | £5.3m | 8.5 % | 17.96 | 17.64 | 0.91 | — |
 | Murillo | NFO | DEF | £5.5m | 1.7 % | 17.33 | 16.98 | 0.91 | — |
-| B.Fernandes | MUN | MID | £11.7m | 20.0 % | 24.86 | 22.11 | 0.88 | første straffeskytter (penalties_order 1) |
-| Ødegaard | ARS | MID | £6.8m | 19.7 % | 21.66 | 20.05 | 0.91 | — |
+| B.Fernandes | MUN | MID | £11.7m | 20.1 % | 24.86 | 22.11 | 0.88 | første straffeskytter (penalties_order 1) |
+| Ødegaard | ARS | MID | £6.8m | 19.8 % | 21.66 | 20.05 | 0.91 | — |
 | Mbeumo | MUN | MID | £7.5m | 11.4 % | 21.40 | 19.59 | 0.91 | — |
 | Wirtz | LIV | MID | £8.1m | 37.2 % | 21.37 | 20.26 | 0.91 | — |
-| Gomez (BHA) | BHA | MID | £5.0m | 5.4 % | 18.25 | 17.12 | 0.91 | — |
-| Evanilson | BOU | FWD | £6.8m | 31.4 % | 20.72 | 19.31 | 0.91 | — |
+| Gomez (BHA) | BHA | MID | £5.0m | 5.5 % | 18.25 | 17.12 | 0.91 | — |
+| Evanilson | BOU | FWD | £6.8m | 31.1 % | 20.72 | 19.31 | 0.91 | — |
 
 ## Søkets omfang og forutsetninger
 
