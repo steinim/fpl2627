@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 23.12.2026 kl. 19:57 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–16 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
+*Generert 24.12.2026 kl. 08:48 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–16 (data_checked). Horisont: GW17–21. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–16 summerer til sesongtotalene for alle 686 spillere, 19 felt
-- ✅ Speilet hentet 23.12.2026 17:48 UTC, 2.2 t gammelt ved kjøring
+- ✅ Speilet hentet 24.12.2026 03:06 UTC, 5.7 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -130,7 +130,7 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Tavernier ★ | BOU | MID | 6.8 | 3.88 | 4.26 | 4.51 | 3.71 | 4.80 | **21.16** | 19.86 | 0.56 | 0.49 | 0.90 | 1/15 | 3 | — |
 | Barnes ★ | NEW | MID | 6.6 | 4.16 | 4.32 | 3.75 | 3.79 | 4.27 | **20.27** | 18.90 | 0.46 | 0.39 | 1.00 | 0/16 | 1 | første straffeskytter (penalties_order 1) |
 | Rogers | CHE | MID | 8.0 | 4.02 | 4.01 | 4.14 | 3.80 | 4.06 | **20.03** | 19.18 | 0.40 | 0.35 | 1.00 | 1/16 |  | — |
-| Gomez | BHA | MID | 5.0 | 3.86 | 3.58 | 4.15 | 3.92 | 3.53 | **19.04** | 17.99 | 0.39 | 0.34 | 1.00 | 3/16 |  | — |
+| Gomez | BHA | MID | 5.1 | 3.86 | 3.58 | 4.15 | 3.92 | 3.53 | **19.04** | 17.99 | 0.39 | 0.34 | 1.00 | 3/16 |  | — |
 | Szoboszlai | LIV | MID | 6.9 | 3.83 | 3.54 | 4.09 | 3.33 | 3.92 | **18.72** | 17.53 | 0.45 | 0.39 | 0.95 | 1/13 | 1 | UAVKLART FRAVÆR GW6, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv | første straffeskytter (penalties_order 1) |
 | Rudoni ★ | COV | MID | 5.1 | 3.24 | 4.20 | 3.43 | 3.82 | 4.02 | **18.70** | 17.82 | 0.47 | 0.41 | 1.00 | 2/15 | 1 | første straffeskytter (penalties_order 1) | GW17: FPL-sjanse 75 % |
 | Dewsbury-Hall | EVE | MID | 6.7 | 4.00 | 3.57 | 3.20 | 3.73 | 3.43 | **17.94** | 16.64 | 0.32 | 0.26 | 1.00 | 0/16 |  | — |
