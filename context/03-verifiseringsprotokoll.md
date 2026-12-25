@@ -1,6 +1,7 @@
 # Verifiseringsprotokoll
 
-*Sist oppdatert: 17. desember 2026 — **sju feillogger ført inn: seks fra kampprogramsjekkene (PR #23 og #24) og én om en tilgangstest som ble en full kjøring.** Oppføringene fra november og desember er ikke listet her; de står datert under «Feillogg». Ingenting fjernet.*
+*Sist oppdatert: 25. desember 2026 — **ny feillogg: bytteplan for GW18 anbefalt sammen med Free Hit i samme runde.** Ingenting fjernet.*
+*Forrige: 17. desember 2026 — **sju feillogger ført inn: seks fra kampprogramsjekkene (PR #23 og #24) og én om en tilgangstest som ble en full kjøring.** Oppføringene fra november og desember er ikke listet her; de står datert under «Feillogg». Ingenting fjernet.*
 *Forrige: 17. oktober 2026, sjette versjon — **ny feillogg: summekontrollen i `scripts/forventning.py` stoppet kjøringen så snart første kamp i GW7 startet.** Kontrollen antok at sesongtotalene bare inneholder ferdige runder. Rettet samme time; punkt 2 i regelen om skriptet beskriver nå hvordan en pågående runde kontrolleres. Ny regel: en kontroll testes mot hver tilstand datakilden kan være i. Ingenting fjernet.*
 *Forrige: 17. oktober 2026, femte versjon — **ny feillogg: modellen ga faste startere P(start) = 1,00, og begrensningslista oppga en mekanisme som aldri var målt.** Start- og spillesannsynligheten er kalibrert mot to sesonger. Nye punkter 7 og 8 i regelen om `scripts/forventning.py`: hver sannsynlighet kalibreres i grupper før bruk, og byttepakker regnes med `scripts/bytter.py`. Valideringstabellen erstattet med tall utenfor utvalget også for minuttene. **Fjernet:** «Forskjeller under 2–3 poeng over fem runder er støy» (punkt 3) — påstanden hadde ingen utregning bak seg; de gamle valideringstallene 0,550 og 0,621 (fem runder) står i feilloggen.*
 *Forrige: 17. oktober 2026, fjerde versjon — **`scripts/forventning.py` erstatter håndmodellen.** Ny regel: forventede poeng kommer fra skriptet, aldri fra hånd. To nye feillogger: «korreksjonen» av GW7-pakken (+0,84) var regnet med en modell der fire av seks feil sto (riktig: +1,73), og Fernandes ble anbefalt solgt på fem kamper uten at startprisen og forrige sesong ble veid. Minimumskrav 1, 2, 11 og 12 presisert, nr. 13 lagt til.*
@@ -518,6 +519,14 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 - **`premierleague.com/en/news/3774835` brukes ikke.** Adressen har to ganger (3.9. og 15.10.) servert 2025/26-innhold. Betingede endringer hentes fra fotnotene i rundskrivet og fra begge klubbers sider.
 
 ## Feillogg
+
+### 25.12.2026: bytteplan for GW18 anbefalt sammen med Free Hit i samme runde
+
+**Hva skjedde:** svaret 22.12. begrunnet å spare byttet med en plan som brukte begge frikjøpene i GW18 (+3,55), og anbefalte samtidig Free Hit i GW18. Free Hit-troppen tilbakestilles ved neste deadline, så byttene kan ikke gjøres i den runden. Rettet 25.12. før GW17-fristen. Beslutningen om å spare sto seg etter ny utregning, men begrunnelsen var gal.
+
+**Rotårsak:** `bytter.py` vurderer bytter i de to neste rundene og kjenner ikke en planlagt chip. Tabellen og Free Hit-kjøringen ble lest hver for seg.
+
+**Avledet regel:** er en Free Hit planlagt i en av de to neste rundene, brukes ikke plantabellen i `bytter.md` direkte. Verdien av å spare regnes fra runden etter chipen (`--fra-runde`, `--frikjop`), mot å bytte nå.
 
 ### 17.12.2026: en tilgangstest av en planlagt oppgave ble en full kjøring
 

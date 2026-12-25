@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 18. desember 2026, før GW16-fristen — GW16: Van Hecke → Muharemović besluttet; Man Utd-regelen opphevet.*
+*Sist oppdatert: 25. desember 2026, før GW17-fristen — GW17: spar byttet, Haaland (C); Free Hit besluttet til GW18.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -23,14 +23,15 @@ Claude foreslår og begrunner bytter, kaptein og chips. Laget diskuteres med bru
 |---|---|
 | Triple Captain 1 | Brukt GW5 (Haaland, 6 × 3 = 18) |
 | Wildcard 1 | Spilt GW12 (besluttet 26.11.) |
-| Free Hit 1 | Igjen |
-| Bench Boost 1 | Igjen |
+| Free Hit 1 | Igjen — besluttet til GW18 (brukeren 25.12.) |
+| Bench Boost 1 | Brukt GW16 |
 
-**Frist for begge: GW19-deadline, fredag 1. januar kl. 19:30 norsk tid** (`2027-01-01T18:30:00Z`, `fpl-data/events.csv` og `analyse/bytter.md`; rettet 11.12. — sto som «lørdag 2. januar kl. 14:30», som ikke stemmer med speilet: GW19 åpner med Leeds–Everton fredag 1.1. 20:00 UK). Én chip per runde, så de tre trenger tre ulike runder blant GW11–19.
+**Frist for Free Hit: GW19-deadline, fredag 1. januar kl. 19:30 norsk tid** (`2027-01-01T18:30:00Z`, `fpl-data/events.csv` og `analyse/bytter.md`; rettet 11.12. — sto som «lørdag 2. januar kl. 14:30», som ikke stemmer med speilet: GW19 åpner med Leeds–Everton fredag 1.1. 20:00 UK). Én chip per runde, så de tre trenger tre ulike runder blant GW11–19.
 
 **Plan, 26.11.:**
 - **Wildcard:** spilt GW12. +6,99 mot beste plan over GW12–16 (robust +7,31); samme chip i GW13 ga +3,73.
-- **Bench Boost og Free Hit:** to runder blant GW13–19. Vurderes hver runde mot beste senere runde før fristen, ikke mot å spare.
+- **Bench Boost:** spilt GW16.
+- **Free Hit:** GW18 (besluttet 25.12., se GW17-seksjonen). Reserve: GW19.
 
 **Trukket 19.11.:** «Wildcard GW16» fra `02`. Skrevet før sesongen på fikstursvanskelighet, aldri regnet med modellen og aldri besluttet av brukeren.
 
@@ -141,11 +142,26 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 
 **Begrunnelse:** Bench Boost i GW16 (benk 12,71; senere runder 12,99–13,66 — støy; Free Hit +1,05 til +2,06 per runde, spares som skadeforsikring og brukes senest GW19). Kaptein Haaland (6,64), vise Gibbs-White (5,62). Risiko: Justin «d» 75 %, og Trafford, Justin og Muharemović står i samme kamp.
 
+## GW16 — fasit
+
+109 poeng (snitt 68). OR 1 414 466 → 809 713. Totalt 989. Bench Boost ga 18 (Trafford 6, Justin 6, Thomas 4, Rudoni 2). Haaland (C) 13 × 2 = 26.
+
+## GW17 — besluttet 25.12., deadline lørdag 26.12. kl. 12:00
+
+**Ingen bytter (brukeren, 25.12.).** Frikjøpet rulles: 1 → 2 inn i GW18. **Free Hit spilles i GW18**, deadline tirsdag 29.12. kl. 19:00. De 2 frikjøpene overlever chipen, uten +1 i chiprunden (`05`), og kan brukes tidligst i GW19.
+
+**Oppstilling 3-4-3:** Tzolakis; De Cuyper, Silva, Thomas; Groß, Gibbs-White, Barnes, Tavernier; Haaland (C), Barry (V), Isak. Benk: Trafford, Muharemović, Rudoni, Justin. Ikke bekreftet satt i appen.
+
+- **Rudoni på benken:** skulder, «d» 75 % (FPL 23.12.). Lampard 23.12.: «we're monitoring him». Modellen: Tavernier 3,88 mot Rudoni 3,24.
+- **Haaland:** Maresca 23.12. sier han må hviles, men ikke når. Modellen 5,63 mot Barry 5,15, uten hvilen. Over omtrent 10 % ekstra sjanse for benk er Barry bedre (regnet for hånd, ikke av skriptet). Sjekkes før fristen, sammen med Rudoni.
+- **Free Hit, `bytter.py` (speil 25.12. 02:44 UTC, ingen ❌), mot beste bytte i runden:** GW17 +3,28, GW18 +2,31, GW19 +1,24. GW18 velges likevel: Haaland-hvile mot Everton (72 timer etter Newcastle) og karantener etter GW17 er ikke priset i modellen, og chipen kan ikke angres. Dette er en vurdering, ikke et modellresultat. Vurderes på nytt før GW18-fristen.
+- **Valgt bort: Rudoni → Mbeumo nå.** +1,03 i GW17, og 0,84 mer enn å spare over GW17–21 med Free Hit i GW18 — støy. Banken ville gått fra £2,8m til £0,4m og gjort Fernandes vanskeligere å få inn. Minimumskravene i `03` er ikke gjennomført for Mbeumo.
+
 ## Åpne saker
 
 - **B.Fernandes:** benket av Carrick i GW8 (`fravaer.csv`, telles som ikke-start-risiko; startandel 0,85). Carrick er sparket og Pochettino tatt over fra 18.11. (Man Utd, bekreftet 13.11.). Mekanismen bak raden er borte, men ingen årsakskategori i `fravaer.csv` passer, og å lage en er en modellendring. Står som kjent skjevhet: Fernandes er undervurdert med omtrent 0,15 i startsannsynlighet.
 - **Tavernier undervurdert etter GW13:** benket for sykdom (Rose 3.12.), kom inn i 28 min. `forventning.py` teller enhver innbytteropptreden som ikke-start uansett årsak; `fravaer.csv` dekker bare runder med 0 minutter. Startandel 0,70 (siste tre 0,67) mot 1,0 før. Å rette det er en modellendring (tilbaketest). Inntil da: planer som selger Tavernier vurderes med dette i mente.
-- **Gule kort:** Tavernier og Groß har 4 (summert fra `live/gw1–10.csv`). Ett til gir én kamps utestengelse. Ikke prissatt i modellen; benken dekker.
+- **Gule kort:** De Cuyper, Silva, Groß og Tavernier har 4 (summert fra `live/gw1–16.json`). Ett til før GW19 gir én kamps utestengelse. Ikke prissatt i modellen.
 - **Rank:** OR 3 024 051 etter GW10 (596 poeng). *(Rettet 21.11.: 2 068 776 var rundeplasseringen i GW10, ikke OR.)* Gapet til topp 100k lukkes ikke av en tropp som bare unngår tabber, og skal styre hvordan wildcardet bygges.
 - **Modell, tilgjengelighet:** FPL-sjansen brukes for neste runde, full tilgjengelighet etter. For spillere som er borte (to+ runder uten minutter) stemmer det. For spillere som **spiller med flagg** (knock) er det for høyt: 0,64–0,71 av forventet i rundene etter, ikke 1,00 (n = 26–61). Ikke endret ennå: én sesong, sju runder, overlappende observasjoner, og tilbaketesten på to sesonger kan ikke teste tilgjengelighet (historikken har ingen flagg). Plan: tilpass på GW3–14, test på GW15–19, endre `tilgjengelighet()` bare hvis det holder.
 - **`bytter.py` velger elleveren etter forventede poeng per spiller**, ikke etter lagverdi med innbyttere. Den starter derfor ikke en usikker spiller med en sikker dekning på benken, selv når det gir mer (Thomas/Diop i GW11: +0,45). Bør velge elleveren som maksimerer `runde()`.
