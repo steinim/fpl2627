@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 25.12.2026 kl. 23:59 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW17–21. Bytter vurderes i GW17 og GW18. Maks minuspoeng per runde: 0.*
+*Generert 26.12.2026 kl. 08:37 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW17–21. Bytter vurderes i GW17 og GW18. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–16 summerer til sesongtotalene for alle 686 spillere, 19 felt
-- ✅ Speilet hentet 25.12.2026 22:07 UTC, 1.9 t gammelt ved kjøring
+- ✅ Speilet hentet 26.12.2026 02:34 UTC, 6.0 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 20 overganger stemmer med historikken i alle 16 runder
 - ✅ Frikjøp til GW17: 1. Kostnaden i hver runde stemmer med historikken
@@ -30,14 +30,14 @@ Bank **£2.8m**, frikjøp **1**. Salgspris etter regelen i `05`.
 | Muharemović | LEE | DEF | £5.5m | £5.4m | £5.4m | 18.10 | 17.73 | 0.93 | 15.6 % |
 | Thomas (COV) | COV | DEF | £3.9m | £4.0m | £3.9m | 16.30 | 15.98 | 0.93 | 6.0 % |
 | Justin | LEE | DEF | £4.6m | £4.5m | £4.5m | 15.80 | 15.36 | 0.93 | 3.2 % |
-| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.07 | 23.45 | 0.93 | 14.5 % |
+| Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.07 | 23.45 | 0.93 | 14.4 % |
 | Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 21.85 | 20.56 | 0.93 | 49.9 % |
-| Tavernier | BOU | MID | £6.8m | £6.4m | £6.6m | 21.16 | 19.86 | 0.93 | 32.6 % |
+| Tavernier | BOU | MID | £6.8m | £6.4m | £6.6m | 21.16 | 19.86 | 0.93 | 32.1 % |
 | Barnes | NEW | MID | £6.6m | £6.4m | £6.5m | 20.27 | 18.90 | 0.93 | 24.9 % |
 | Rudoni | COV | MID | £5.1m | £5.1m | £5.1m | 18.70 | 17.82 | 0.70 | 3.7 % |
 | Haaland | MCI | FWD | £15.9m | £15.5m | £15.7m | 27.94 | 27.02 | 0.93 | 78.7 % |
-| Isak | LIV | FWD | £9.2m | £9.4m | £9.2m | 23.68 | 22.74 | 0.93 | 21.9 % |
-| Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 22.94 | 21.56 | 0.93 | 11.6 % |
+| Isak | LIV | FWD | £9.2m | £9.4m | £9.2m | 23.68 | 22.74 | 0.93 | 21.7 % |
+| Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 22.94 | 21.56 | 0.93 | 11.7 % |
 
 ## Spar — ingen bytter
 
@@ -45,7 +45,7 @@ Lagets forventede poeng: **286.77** over horisonten (robust 274.46). Per runde: 
 
 GW17: elleveren 47.41 + kapteinsledd 5.98 (Haaland, vise Barry) + innbytterledd 2.76. Benk: Trafford, Muharemović, Rudoni, Justin.
 
-## Beste planer (36524 lovlige av 51573 vurderte)
+## Beste planer (36529 lovlige av 51573 vurderte)
 
 Endring = forventede poeng mot å spare, over hele horisonten, etter minuspoeng.
 
@@ -139,17 +139,17 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 |---|---|---|---|---|---|---|---|---|
 | A.Becker | LIV | GKP | £5.5m | 4.9 % | 14.81 | 14.81 | 0.93 | — |
 | Horníček | NEW | GKP | £5.0m | 1.2 % | 14.48 | 14.41 | 0.93 | — |
-| Hill | BOU | DEF | £6.0m | 13.2 % | 18.28 | 17.71 | 0.93 | — |
-| Jacquet | LIV | DEF | £5.3m | 9.3 % | 18.27 | 17.96 | 0.93 | — |
+| Hill | BOU | DEF | £6.0m | 13.1 % | 18.28 | 17.71 | 0.93 | — |
+| Jacquet | LIV | DEF | £5.3m | 9.4 % | 18.27 | 17.96 | 0.93 | — |
 | Elvedi | LEE | DEF | £4.5m | 0.8 % | 15.81 | 15.34 | 0.91 | UAVKLART FRAVÆR GW1, GW8 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Bogle | LEE | DEF | £4.9m | 12.3 % | 15.39 | 14.46 | 0.84 | UAVKLART FRAVÆR GW13 — telt som ikke-start; før årsaken i context/fravaer.csv |
-| Hume | SUN | DEF | £4.1m | 3.0 % | 14.44 | 13.61 | 0.93 | UAVKLART FRAVÆR GW4 — telt som ikke-start; før årsaken i context/fravaer.csv |
-| B.Fernandes | MUN | MID | £11.7m | 21.1 % | 27.60 | 25.06 | 0.91 | første straffeskytter (penalties_order 1) |
-| Mbeumo | MUN | MID | £7.5m | 11.1 % | 22.22 | 20.44 | 0.93 | — |
-| Ødegaard | ARS | MID | £6.8m | 20.2 % | 21.45 | 19.88 | 0.93 | — |
-| Gomez (BHA) | BHA | MID | £5.1m | 6.5 % | 19.04 | 17.99 | 0.93 | — |
-| Calvert-Lewin | LEE | FWD | £6.5m | 29.7 % | 23.21 | 20.92 | 0.93 | første straffeskytter (penalties_order 1) |
-| Evanilson | BOU | FWD | £6.7m | 27.3 % | 20.37 | 19.01 | 0.93 | — |
+| Hume | SUN | DEF | £4.1m | 3.1 % | 14.44 | 13.61 | 0.93 | UAVKLART FRAVÆR GW4 — telt som ikke-start; før årsaken i context/fravaer.csv |
+| B.Fernandes | MUN | MID | £11.7m | 21.2 % | 27.60 | 25.06 | 0.91 | første straffeskytter (penalties_order 1) |
+| Mbeumo | MUN | MID | £7.5m | 11.0 % | 22.22 | 20.44 | 0.93 | — |
+| Ødegaard | ARS | MID | £6.8m | 20.3 % | 21.45 | 19.88 | 0.93 | — |
+| Gomez (BHA) | BHA | MID | £5.1m | 6.6 % | 19.04 | 17.99 | 0.93 | — |
+| Calvert-Lewin | LEE | FWD | £6.5m | 29.8 % | 23.21 | 20.92 | 0.93 | første straffeskytter (penalties_order 1) |
+| Evanilson | BOU | FWD | £6.7m | 26.8 % | 20.37 | 19.01 | 0.93 | — |
 
 ## Søkets omfang og forutsetninger
 
