@@ -228,29 +228,12 @@ Ingen spillere i troppen berøres.
 
 ## Kampprogram — generert fra speilet
 
-*Generert 22.12.2026 kl. 22:28 UTC av `scripts/gen_kampprogram.py` fra `fpl-data`. **Rør ikke denne blokka for hånd** — endringer blir overskrevet ved neste kjøring. Endringsloggen og verifiseringsnotatene ligger under markøren.*
+*Generert 26.12.2026 kl. 21:05 UTC av `scripts/gen_kampprogram.py` fra `fpl-data`. **Rør ikke denne blokka for hånd** — endringer blir overskrevet ved neste kjøring. Endringsloggen og verifiseringsnotatene ligger under markøren.*
 
 **Strukturkontroll: ingen avvik.** 380 kamper, 38 runder, 20 lag, alle runder med nøyaktig 10 kamper og 20 unike lag. Ingen blankrunde, ingen dobbelrunde, 0 kamper med foreløpig klokkeslett. csv og json i speilet er identiske.
 
-**Spillerkolonnen bygger på `entry/picks/gw16.csv`** (15 spillere) — nyeste tilgjengelige øyeblikksbilde. Bytter gjort etter GW16-deadline vises ikke.
+**Spillerkolonnen bygger på `entry/picks/gw17.csv`** (15 spillere) — nyeste tilgjengelige øyeblikksbilde. Bytter gjort etter GW17-deadline vises ikke.
 
-
-### GW17
-
-| Dato | UK-tid | Kamp | Troppen |
-|---|---|---|---|
-| lør 26.12. | 12:30 | Aston Villa – Leeds | Justin, Muharemović, Trafford |
-| lør 26.12. | 15:00 | Everton – Sunderland | Barry |
-| lør 26.12. | 15:00 | Fulham – Brighton | De Cuyper, Groß |
-| lør 26.12. | 15:00 | Ipswich Town – Brentford | — |
-| lør 26.12. | 15:00 | Spurs – Bournemouth | Silva, Tavernier |
-| lør 26.12. | 17:30 | Hull City – Liverpool | Isak, Tzolakis |
-| lør 26.12. | 20:00 | Newcastle – Man City | Barnes, Haaland |
-| søn 27.12. | 14:00 | Coventry City – Chelsea | Rudoni, Thomas |
-| søn 27.12. | 16:30 | Man Utd – Nott'm Forest | Gibbs-White |
-| søn 27.12. | 19:00 | Crystal Palace – Arsenal | — |
-
-15 spillere i spill. Interne oppgjør: Hull City–Liverpool (2), Newcastle–Man City (2).
 
 ### GW18
 
@@ -320,15 +303,32 @@ Ingen spillere i troppen berøres.
 
 15 spillere i spill. Interne oppgjør: Coventry City–Everton (3), Man City–Nott'm Forest (2).
 
+### GW22
+
+| Dato | UK-tid | Kamp | Troppen |
+|---|---|---|---|
+| lør 23.1. | 15:00 | Fulham – Aston Villa | — |
+| lør 23.1. | 15:00 | Ipswich Town – Hull City | Tzolakis |
+| lør 23.1. | 17:30 | Arsenal – Newcastle | Barnes |
+| lør 23.1. | 20:00 | Brighton – Man City | De Cuyper, Groß, Haaland |
+| søn 24.1. | 14:00 | Crystal Palace – Spurs | — |
+| søn 24.1. | 14:00 | Everton – Brentford | Barry |
+| søn 24.1. | 14:00 | Nott'm Forest – Bournemouth | Gibbs-White, Silva, Tavernier |
+| søn 24.1. | 14:00 | Sunderland – Coventry City | Rudoni, Thomas |
+| søn 24.1. | 16:30 | Man Utd – Liverpool | Isak |
+| man 25.1. | 20:00 | Leeds – Chelsea | Justin, Muharemović, Trafford |
+
+15 spillere i spill. Interne oppgjør: Brighton–Man City (3), Nott'm Forest–Bournemouth (3).
+
 ### Deadlines
 
 | Runde | Deadline (UTC) | Deadline (UK) |
 |---|---|---|
-| GW17 | `2026-12-26T11:00:00Z` | lør 26.12. 11:00 |
 | GW18 | `2026-12-29T18:00:00Z` | tir 29.12. 18:00 |
 | GW19 | `2027-01-01T18:30:00Z` | fre 1.1. 18:30 |
 | GW20 | `2027-01-05T18:00:00Z` | tir 5.1. 18:00 |
 | GW21 | `2027-01-16T11:00:00Z` | lør 16.1. 11:00 |
+| GW22 | `2027-01-23T13:30:00Z` | lør 23.1. 13:30 |
 
 ### Rundestruktur, alle 38
 
