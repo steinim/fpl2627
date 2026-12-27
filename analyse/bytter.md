@@ -1,12 +1,12 @@
 # Byttepakker — generert
 
-*Generert 27.12.2026 kl. 08:47 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW18–22. Bytter vurderes i GW18 og GW19. Maks minuspoeng per runde: 0.*
+*Generert 27.12.2026 kl. 15:26 UTC av `scripts/bytter.py` fra `fpl-data`. **Rør ikke fila for hånd.** Horisont GW18–22. Bytter vurderes i GW18 og GW19. Maks minuspoeng per runde: 0.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–16 summerer til sesongtotalene for 206 spillere, 19 felt; 483 spillere på lag som har spilt i GW17 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 27.12.2026 02:46 UTC, 6.0 t gammelt ved kjøring
+- ✅ Speilet hentet 27.12.2026 10:00 UTC, 5.4 t gammelt ved kjøring
 - ✅ Bytteregler i API-et stemmer med 05 og skriptet: maks 3 per klubb, maks 5 frikjøp, halve prisstigningen ved salg, tropp på 15
 - ✅ Bank regnet fra 20 overganger stemmer med historikken i alle 17 runder
 - ✅ Frikjøp til GW18: 2. Kostnaden i hver runde stemmer med historikken
@@ -32,11 +32,11 @@ Bank **£2.8m**, frikjøp **2**. Salgspris etter regelen i `05`.
 | Thomas (COV) | COV | DEF | £3.9m | £4.0m | £3.9m | 15.83 | 15.52 | 0.91 | 5.9 % |
 | Gibbs-White | NFO | MID | £8.0m | £7.8m | £7.9m | 24.11 | 23.48 | 0.91 | 14.1 % |
 | Groß | BHA | MID | £6.4m | £6.1m | £6.2m | 21.64 | 20.35 | 0.91 | 50.1 % |
-| Tavernier | BOU | MID | £6.7m | £6.4m | £6.5m | 21.02 | 19.72 | 0.91 | 31.0 % |
+| Tavernier | BOU | MID | £6.7m | £6.4m | £6.5m | 21.02 | 19.72 | 0.91 | 30.9 % |
 | Barnes | NEW | MID | £6.6m | £6.4m | £6.5m | 19.23 | 17.96 | 0.91 | 25.9 % |
 | Rudoni | COV | MID | £5.0m | £5.1m | £5.0m | 17.89 | 17.07 | 0.68 | 3.4 % |
 | Haaland | MCI | FWD | £15.9m | £15.5m | £15.7m | 27.27 | 26.37 | 0.91 | 78.9 % |
-| Isak | LIV | FWD | £9.1m | £9.4m | £9.1m | 23.39 | 22.45 | 0.91 | 20.8 % |
+| Isak | LIV | FWD | £9.1m | £9.4m | £9.1m | 23.39 | 22.45 | 0.91 | 20.7 % |
 | Barry | EVE | FWD | £5.7m | £5.7m | £5.7m | 22.56 | 21.21 | 0.91 | 11.3 % |
 
 ## Spar — ingen bytter
@@ -153,7 +153,7 @@ Flaggene kommer fra `forventning.py`. Én kamp som bærer xGI-en, slår ut i rob
 | Ødegaard | ARS | MID | £6.8m | 20.6 % | 21.37 | 19.80 | 0.91 | — |
 | Gomez (BHA) | BHA | MID | £5.1m | 6.8 % | 18.81 | 17.77 | 0.91 | — |
 | Calvert-Lewin | LEE | FWD | £6.5m | 30.7 % | 23.48 | 21.12 | 0.91 | første straffeskytter (penalties_order 1) |
-| Evanilson | BOU | FWD | £6.6m | 25.2 % | 20.21 | 18.86 | 0.91 | — |
+| Evanilson | BOU | FWD | £6.6m | 25.1 % | 20.21 | 18.86 | 0.91 | — |
 
 ## Søkets omfang og forutsetninger
 
