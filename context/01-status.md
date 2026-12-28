@@ -179,6 +179,7 @@ Med GW1–16 (som CI): 294,19 / 293,89 / 291,96. Forskjellen mellom GW18 og GW19
 **Tropp (59,62 mot 57,68 for dagens tropp):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Groß, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, Thomas, Mfuni, Ahoka. Kost £98,4m av £99,7m.
 
 - **Besluttet av brukeren 28.12.:** troppen over med Fernandes (C) og Haaland (V), med mindre det blir bekreftet at Haaland starter.
+- **Free Hit er aktivert i appen (brukeren 28.12. kl. 22:35).** Den kan ikke angres. Bytter er fortsatt gratis fram til fristen.
 - **Groß for Mbeumo (besluttet av brukeren 28.12. kl. 22:33):** modellen har Mbeumo 0,67 foran, men fortrinnet er borte ved omtrent 14 % lavere forventning. Mbeumo spilte 90 minutter i én av de fire siste og kom fra benken i GW11–13; Cunha er på vei tilbake. Groß: 90 minutter i alle GW9–17, xGI/90 0,65 i GW12–17. Banken på £1,3m tåler prisendringer.
 - **Reserve hvis Haaland meldes ute (åpent):** Isak eller N.Jackson (AVL). GW12–17: Isak 0 målpoeng på 4,06 xGI, Jackson 5 på 3,95. Modellen GW18: 4,89 mot 4,35.
 - **Haaland, terskel (regnet med Mbeumo-troppen; rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: Isak, Gabriel og Barnes inn for Haaland, Mfuni og Ahoka.
