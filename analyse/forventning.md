@@ -1,12 +1,12 @@
 # Forventede poeng — generert
 
-*Generert 28.12.2026 kl. 09:45 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–16 (data_checked). Horisont: GW18–22. Fraværsfil: context/fravaer.csv.*
+*Generert 28.12.2026 kl. 11:04 UTC av `scripts/forventning.py` fra `fpl-data`. **Rør ikke fila for hånd.** Grunnlag: GW1–16 (data_checked). Horisont: GW18–22. Fraværsfil: context/fravaer.csv.*
 
 ## Kontroller
 
 - ✅ Poengregler: alle 13 kategorier i API-ets game_config stemmer med skriptet
 - ✅ Rundedata GW1–16 summerer til sesongtotalene for 0 spillere, 19 felt; 691 spillere på lag som har spilt i GW17 er kontrollert mot grunnlaget pluss live-fila
-- ✅ Speilet hentet 28.12.2026 08:46 UTC, 1.0 t gammelt ved kjøring
+- ✅ Speilet hentet 28.12.2026 08:46 UTC, 2.3 t gammelt ved kjøring
 - ✅ Lagstyrke-prior fra context/lagstyrke-prior.csv (ρ = 0.5); opprykksprior brukt for COV, HUL, IPS
 
 ## Modell og estimerte parametre
@@ -145,10 +145,10 @@ Spillere med minst 180 minutter og status ulik «u». ★ = i troppen. Sortert p
 | Calvert-Lewin | LEE | FWD | 6.5 | 4.62 | 5.25 | 4.64 | 4.02 | 4.95 | **23.48** | 21.12 | 0.70 | 0.58 | 1.00 | 0/16 | 1 | første straffeskytter (penalties_order 1) |
 | Isak ★ | LIV | FWD | 9.1 | 4.42 | 5.22 | 4.24 | 5.20 | 4.31 | **23.39** | 22.45 | 0.65 | 0.59 | 1.00 | 0/15 | 2 | — |
 | Barry ★ | EVE | FWD | 5.7 | 4.60 | 4.00 | 4.84 | 4.35 | 4.77 | **22.56** | 21.21 | 0.67 | 0.60 | 1.00 | 0/16 | 1 | første straffeskytter (penalties_order 1) |
+| Thiago | BRE | FWD | 7.9 | 4.46 | 5.23 | 3.42 | 4.46 | 4.05 | **21.63** | 20.67 | 0.65 | 0.59 | 1.00 | 0/13 | 1 | første straffeskytter (penalties_order 1) |
 | Evanilson | BOU | FWD | 6.6 | 4.14 | 4.33 | 3.60 | 4.55 | 3.58 | **20.21** | 18.86 | 0.52 | 0.44 | 1.00 | 0/16 |  | — |
 | N.Jackson | AVL | FWD | 7.0 | 4.18 | 3.76 | 3.80 | 4.43 | 3.70 | **19.87** | 17.67 | 0.61 | 0.47 | 1.00 | 0/15 | 3 | — |
 | Havertz | ARS | FWD | 7.5 | 3.36 | 3.99 | 3.67 | 3.23 | 3.54 | **17.79** | 17.19 | 0.45 | 0.40 | 0.88 | 0/14 | 4 | — |
-| Thiago | BRE | FWD | 7.9 | 3.53 | 4.18 | 2.76 | 3.61 | 3.29 | **17.38** | 16.61 | 0.65 | 0.59 | 0.77 | 0/13 | 1 | UAVKLART FRAVÆR GW11, GW12, GW13 — telt som ikke-start; før årsaken i context/fravaer.csv | første straffeskytter (penalties_order 1) |
 | Delap | NFO | FWD | 5.3 | 2.99 | 3.43 | 3.42 | 2.71 | 3.26 | **15.81** | 14.91 | 0.49 | 0.43 | 0.85 | 0/13 | 3 | UAVKLART FRAVÆR GW14 — telt som ikke-start; før årsaken i context/fravaer.csv |
 | Thomas-Asante | COV | FWD | 5.0 | 3.45 | 2.80 | 3.01 | 3.11 | 2.70 | **15.08** | 13.91 | 0.42 | 0.32 | 0.81 | 1/9 | 5 | rollen endret? start siste 3: 100% mot 56% totalt |
 
