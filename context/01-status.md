@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 28. desember 2026, før GW18-fristen — GW17 foreløpig fasit; Free Hit i GW18 og tropp besluttet; kaptein avhenger av Maresca.*
+*Sist oppdatert: 28. desember 2026, før GW18-fristen — GW17 foreløpig fasit; Free Hit i GW18 og tropp besluttet; Fernandes (C) etter kveldssjekken 28.12.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -178,10 +178,11 @@ Med GW1–16 (som CI): 294,19 / 293,89 / 291,96. Forskjellen mellom GW18 og GW19
 
 **Tropp (60,30 mot 57,68 for dagens tropp, robust +1,66):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Mbeumo, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, Thomas, Mfuni, Ahoka. Kost £99,7m av £99,7m.
 
-- **Besluttet av brukeren 28.12.:** troppen over med Fernandes (C) og Haaland (V), med mindre det blir bekreftet at Haaland starter. Chipen bekreftes først etter Maresca 28.12.
+- **Besluttet av brukeren 28.12.:** troppen over med Fernandes (C) og Haaland (V), med mindre det blir bekreftet at Haaland starter.
 - **Haaland, terskel (rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: Isak, Gabriel og Barnes inn for Haaland, Mfuni og Ahoka.
 - **Kapteinsledd med visekaptein:** sikker Haaland (1,00): Fernandes 6,64, Haaland 6,37. Dagens 0,93: 6,61 mot 6,36. Forskjellen er støy.
 - **João Pedro:** kne, 75 %. Ikke med uten klarsignal.
+- **Kveldssjekk 28.12. kl. 20:** Maresca sa at spillere må hviles, uten å nevne Haaland (sitat via FFS og BBC/Yahoo). Haaland ble ikke sett i opptak fra restitusjonsøkta søndag; ingen skade meldt. Status: uklart, altså Fernandes (C) og Haaland (V). Troppen er uendret, og prisene i speilet (28.12. 08:46 UTC) gir fortsatt £99,7m av £99,7m.
 
 ## Åpne saker
 
