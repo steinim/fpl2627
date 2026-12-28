@@ -23,7 +23,7 @@ Claude foreslår og begrunner bytter, kaptein og chips. Laget diskuteres med bru
 |---|---|
 | Triple Captain 1 | Brukt GW5 (Haaland, 6 × 3 = 18) |
 | Wildcard 1 | Spilt GW12 (besluttet 26.11.) |
-| Free Hit 1 | Igjen — besluttet til GW18 (brukeren 25.12.) |
+| Free Hit 1 | Brukt i GW18 (aktivert 28.12.) |
 | Bench Boost 1 | Brukt GW16 |
 
 **Frist for Free Hit: GW19-deadline, fredag 1. januar kl. 19:30 norsk tid** (`2027-01-01T18:30:00Z`, `fpl-data/events.csv` og `analyse/bytter.md`; rettet 11.12. — sto som «lørdag 2. januar kl. 14:30», som ikke stemmer med speilet: GW19 åpner med Leeds–Everton fredag 1.1. 20:00 UK). Én chip per runde, så de tre trenger tre ulike runder blant GW11–19.
@@ -31,7 +31,7 @@ Claude foreslår og begrunner bytter, kaptein og chips. Laget diskuteres med bru
 **Plan, 26.11.:**
 - **Wildcard:** spilt GW12. +6,99 mot beste plan over GW12–16 (robust +7,31); samme chip i GW13 ga +3,73.
 - **Bench Boost:** spilt GW16.
-- **Free Hit:** GW18 (besluttet 25.12., se GW17-seksjonen). Reserve: GW19.
+- **Free Hit:** aktivert i GW18 (28.12.).
 
 **Trukket 19.11.:** «Wildcard GW16» fra `02`. Skrevet før sesongen på fikstursvanskelighet, aldri regnet med modellen og aldri besluttet av brukeren.
 
