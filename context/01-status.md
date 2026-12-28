@@ -176,13 +176,15 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 
 Med GW1–16 (som CI): 294,19 / 293,89 / 291,96. Forskjellen mellom GW18 og GW19 er støy; Haaland-hvile i GW18 trekker mot GW18 (30 % ekstra hvile: 296,21 mot 295,46).
 
-**Tropp (60,30 mot 57,68 for dagens tropp, robust +1,66):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Mbeumo, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, Thomas, Mfuni, Ahoka. Kost £99,7m av £99,7m.
+**Tropp (59,62 mot 57,68 for dagens tropp):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Groß, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, Thomas, Mfuni, Ahoka. Kost £98,4m av £99,7m.
 
 - **Besluttet av brukeren 28.12.:** troppen over med Fernandes (C) og Haaland (V), med mindre det blir bekreftet at Haaland starter.
-- **Haaland, terskel (rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: Isak, Gabriel og Barnes inn for Haaland, Mfuni og Ahoka.
+- **Groß for Mbeumo (besluttet av brukeren 28.12. kl. 22:33):** modellen har Mbeumo 0,67 foran, men fortrinnet er borte ved omtrent 14 % lavere forventning. Mbeumo spilte 90 minutter i én av de fire siste og kom fra benken i GW11–13; Cunha er på vei tilbake. Groß: 90 minutter i alle GW9–17, xGI/90 0,65 i GW12–17. Banken på £1,3m tåler prisendringer.
+- **Reserve hvis Haaland meldes ute (åpent):** Isak eller N.Jackson (AVL). GW12–17: Isak 0 målpoeng på 4,06 xGI, Jackson 5 på 3,95. Modellen GW18: 4,89 mot 4,35.
+- **Haaland, terskel (regnet med Mbeumo-troppen; rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: Isak, Gabriel og Barnes inn for Haaland, Mfuni og Ahoka.
 - **Kapteinsledd med visekaptein:** sikker Haaland (1,00): Fernandes 6,64, Haaland 6,37. Dagens 0,93: 6,61 mot 6,36. Forskjellen er støy.
 - **João Pedro:** kne, 75 %. Ikke med uten klarsignal.
-- **Kveldssjekk 28.12. kl. 20:** Maresca sa at spillere må hviles, uten å nevne Haaland (sitat via FFS og BBC/Yahoo). Haaland ble ikke sett i opptak fra restitusjonsøkta søndag; ingen skade meldt. Status: uklart, altså Fernandes (C) og Haaland (V). Troppen er uendret, og prisene i speilet (28.12. 08:46 UTC) gir fortsatt £99,7m av £99,7m.
+- **Kveldssjekk 28.12. kl. 20:** Maresca sa at spillere må hviles, uten å nevne Haaland (sitat via FFS og BBC/Yahoo). Haaland ble ikke sett i opptak fra restitusjonsøkta søndag; ingen skade meldt. Status: uklart, altså Fernandes (C) og Haaland (V). 
 
 ## Åpne saker
 
