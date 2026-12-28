@@ -1,6 +1,7 @@
 # Verifiseringsprotokoll
 
-*Sist oppdatert: 25. desember 2026 — **ny feillogg: bytteplan for GW18 anbefalt sammen med Free Hit i samme runde.** Ingenting fjernet.*
+*Sist oppdatert: 28. desember 2026 — **ny feillogg: terskel for Haaland-hvile lest av to ulike lokalsøk.** Ingenting fjernet.*
+*Forrige: 25. desember 2026 — **ny feillogg: bytteplan for GW18 anbefalt sammen med Free Hit i samme runde.** Ingenting fjernet.*
 *Forrige: 17. desember 2026 — **sju feillogger ført inn: seks fra kampprogramsjekkene (PR #23 og #24) og én om en tilgangstest som ble en full kjøring.** Oppføringene fra november og desember er ikke listet her; de står datert under «Feillogg». Ingenting fjernet.*
 *Forrige: 17. oktober 2026, sjette versjon — **ny feillogg: summekontrollen i `scripts/forventning.py` stoppet kjøringen så snart første kamp i GW7 startet.** Kontrollen antok at sesongtotalene bare inneholder ferdige runder. Rettet samme time; punkt 2 i regelen om skriptet beskriver nå hvordan en pågående runde kontrolleres. Ny regel: en kontroll testes mot hver tilstand datakilden kan være i. Ingenting fjernet.*
 *Forrige: 17. oktober 2026, femte versjon — **ny feillogg: modellen ga faste startere P(start) = 1,00, og begrensningslista oppga en mekanisme som aldri var målt.** Start- og spillesannsynligheten er kalibrert mot to sesonger. Nye punkter 7 og 8 i regelen om `scripts/forventning.py`: hver sannsynlighet kalibreres i grupper før bruk, og byttepakker regnes med `scripts/bytter.py`. Valideringstabellen erstattet med tall utenfor utvalget også for minuttene. **Fjernet:** «Forskjeller under 2–3 poeng over fem runder er støy» (punkt 3) — påstanden hadde ingen utregning bak seg; de gamle valideringstallene 0,550 og 0,621 (fem runder) står i feilloggen.*
@@ -519,6 +520,14 @@ Premier League publiserer hver kampprogramendring som et nummerert rundskriv, «
 - **`premierleague.com/en/news/3774835` brukes ikke.** Adressen har to ganger (3.9. og 15.10.) servert 2025/26-innhold. Betingede endringer hentes fra fotnotene i rundskrivet og fra begge klubbers sider.
 
 ## Feillogg
+
+### 28.12.2026: terskel for Haaland-hvile lest av to ulike lokalsøk
+
+**Hva skjedde:** svaret sa at 10 % ekstra sjanse for hvile gjorde Free Hit-troppen uten Haaland like god. Riktig er omtrent 17 % (sjansen for at han spiller ned fra 0,93 til 0,78).
+
+**Rotårsak:** lokalsøket i `bytter.py` ble kjørt på nytt for hver sannsynlighet og stoppet i en svakere tropp (59,65) enn den foreslåtte (rundt 60,1 ved samme sannsynlighet). Terskelen målte søket, ikke Haaland.
+
+**Avledet regel:** en terskel regnes med faste tropper. Søket kjøres én gang, deretter varieres bare den ene størrelsen.
 
 ### 25.12.2026: bytteplan for GW18 anbefalt sammen med Free Hit i samme runde
 

@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 28. desember 2026, før GW18-fristen — GW17 foreløpig fasit; Free Hit i GW18 etterprøvd, tropp foreslått, ikke besluttet.*
+*Sist oppdatert: 28. desember 2026, før GW18-fristen — GW17 foreløpig fasit; Free Hit i GW18 og tropp besluttet; kaptein avhenger av Maresca.*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -164,7 +164,7 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 - Modellen ventet 56,15. Elleveren hadde 6,82 xGI og fikk 1 mål og 2 assist. Isak 1,77, Gibbs-White 0,96, Barnes 0,72, Groß 0,70, Barry 0,66: ingen av dem ga mål eller assist. Avslutningsvarians, ikke mekanisme.
 - Å spare byttet kostet ikke noe målbart: alternativet vi valgte bort, Mbeumo, ga 3 poeng.
 
-## GW18 — foreslått 28.12., ikke besluttet. Deadline tirsdag 29.12. kl. 19:00
+## GW18 — besluttet 28.12. Deadline tirsdag 29.12. kl. 19:00
 
 **Free Hit i GW18 står.** Regnet med `bytter.py`-modulene, GW1–17 i grunnlaget (GW17 satt som låst i en kopi) og Rudoni som 50 %. GW18–22:
 
@@ -176,9 +176,11 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 
 Med GW1–16 (som CI): 294,19 / 293,89 / 291,96. Forskjellen mellom GW18 og GW19 er støy; Haaland-hvile i GW18 trekker mot GW18 (30 % ekstra hvile: 296,21 mot 295,46).
 
-**Foreslått tropp (60,30 mot 57,68 for dagens tropp, robust +1,66):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Mbeumo, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, Thomas, Mfuni, Ahoka. Kost £99,7m av £99,7m.
+**Tropp (60,30 mot 57,68 for dagens tropp, robust +1,66):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Mbeumo, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, Thomas, Mfuni, Ahoka. Kost £99,7m av £99,7m.
 
-- **Haaland:** ved omtrent 10 % ekstra sjanse for hvile er troppen uten ham like god (59,65 mot 59,76; Isak, Gabriel og Barnes inn for Haaland, Mfuni og Ahoka). Maresca snakker 28.12.
+- **Besluttet av brukeren 28.12.:** troppen over med Fernandes (C) og Haaland (V), med mindre det blir bekreftet at Haaland starter. Chipen bekreftes først etter Maresca 28.12.
+- **Haaland, terskel (rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: Isak, Gabriel og Barnes inn for Haaland, Mfuni og Ahoka.
+- **Kapteinsledd med visekaptein:** sikker Haaland (1,00): Fernandes 6,64, Haaland 6,37. Dagens 0,93: 6,61 mot 6,36. Forskjellen er støy.
 - **João Pedro:** kne, 75 %. Ikke med uten klarsignal.
 
 ## Åpne saker
