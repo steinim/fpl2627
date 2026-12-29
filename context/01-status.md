@@ -1,6 +1,6 @@
 # Status — det som ikke ligger i `fpl-data`
 
-*Sist oppdatert: 28. desember 2026, før GW18-fristen — GW17 foreløpig fasit; Free Hit i GW18 og tropp besluttet; Fernandes (C) etter kveldssjekken 28.12.*
+*Sist oppdatert: 29. desember 2026, før GW18-fristen — GW17 låst; Free Hit aktiv i GW18; troppen satt i appen kl. 11:10 med Fernandes (C).*
 
 **Regel for fila:** maks én skjermside. Ingenting som kan leses fra speilet kopieres hit. Fila oppdateres i samme økt som en beslutning tas, via PR.
 
@@ -157,9 +157,9 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 - **Free Hit, `bytter.py` (speil 25.12. 02:44 UTC, ingen ❌), mot beste bytte i runden:** GW17 +3,28, GW18 +2,31, GW19 +1,24. GW18 velges likevel: Haaland-hvile mot Everton (72 timer etter Newcastle) og karantener etter GW17 er ikke priset i modellen, og chipen kan ikke angres. Dette er en vurdering, ikke et modellresultat. Vurderes på nytt før GW18-fristen.
 - **Valgt bort: Rudoni → Mbeumo nå.** +1,03 i GW17, og 0,84 mer enn å spare over GW17–21 med Free Hit i GW18 — støy. Banken ville gått fra £2,8m til £0,4m og gjort Fernandes vanskeligere å få inn. Minimumskravene i `03` er ikke gjennomført for Mbeumo.
 
-## GW17 — foreløpig fasit (speil 28.12. 08:46 UTC, runden ikke låst)
+## GW17 — fasit (låst, speil 29.12. 02:52 UTC)
 
-54 poeng (snitt 57). OR 809 713 → 1 052 811. Totalt 1043. Haaland (C) 12 × 2 = 24. Benkepoeng 4. Plass 99 815: 1119 poeng (−76; −63 etter GW16, mot plass 98 831).
+54 poeng (snitt 60). OR 809 713 → 1 074 059. Totalt 1043. Haaland (C) 12 × 2 = 24. Benkepoeng 4. Plass 99 921: 1120 poeng (−77; −63 etter GW16, mot plass 98 831).
 
 - Modellen ventet 56,15. Elleveren hadde 6,82 xGI og fikk 1 mål og 2 assist. Isak 1,77, Gibbs-White 0,96, Barnes 0,72, Groß 0,70, Barry 0,66: ingen av dem ga mål eller assist. Avslutningsvarians, ikke mekanisme.
 - Å spare byttet kostet ikke noe målbart: alternativet vi valgte bort, Mbeumo, ga 3 poeng.
@@ -176,15 +176,16 @@ Anti-drift etter GW15: maks 2 per klubb (BHA, BOU, COV, LEE). Keeper/forsvar £3
 
 Med GW1–16 (som CI): 294,19 / 293,89 / 291,96. Forskjellen mellom GW18 og GW19 er støy; Haaland-hvile i GW18 trekker mot GW18 (30 % ekstra hvile: 296,21 mot 295,46).
 
-**Tropp satt i appen 28.12. kl. 22:42 (skjermbilde; 59,77 mot 57,68 for dagens tropp):** Trafford; Silva, De Cuyper, Muharemović; B.Fernandes (C), Gibbs-White, Groß, Tavernier; Haaland (V), Calvert-Lewin, Barry. Benk: Tzolakis, McGinn, Thomas, Mfuni. Bank utregnet £0,2m.
+**Tropp satt i appen 29.12. kl. 11:10 (skjermbilde; 59,94 i modellen):** Trafford; Muharemović, De Cuyper, Silva; B.Fernandes (C), Gibbs-White, Barnes, Tavernier; Calvert-Lewin, Barry, Haaland (V). Benk: Tzolakis, Gomez, Thomas, Mfuni. Bank utregnet £0,1m.
 
 - **Besluttet av brukeren 28.12.:** troppen over med Fernandes (C) og Haaland (V), med mindre det blir bekreftet at Haaland starter.
 - **Free Hit er aktivert i appen (brukeren 28.12. kl. 22:35).** Den kan ikke angres. Bytter er fortsatt gratis fram til fristen.
 - **Groß for Mbeumo (besluttet av brukeren 28.12. kl. 22:33):** modellen har Mbeumo 0,67 foran, men fortrinnet er borte ved omtrent 14 % lavere forventning. Mbeumo spilte 90 minutter i én av de fire siste og kom fra benken i GW11–13; Cunha er på vei tilbake. Groß: 90 minutter i alle GW9–17, xGI/90 0,65 i GW12–17.
-- **McGinn for Ahoka (28.12.):** +0,15, første innbytter hvis Haaland hviles.
+- **Barnes for Groß (29.12.):** +0,19 i modellen. GW12–17: 49 poeng mot 29, xGI/90 0,75 mot 0,65. Forest hjemme mot Spurs borte.
+- **Gomez første innbytter (29.12.):** likt med McGinn i modellen (−0,02), xGI/90 0,49 mot 0,33 i GW12–17.
 - **Reserve hvis Haaland meldes ute (åpent):** Isak eller N.Jackson (AVL). GW12–17: Isak 0 målpoeng på 4,06 xGI, Jackson 5 på 3,95. Modellen GW18: 4,89 mot 4,35.
-- **Haaland, terskel (regnet med Mbeumo-troppen; rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: Isak, Gabriel og Barnes inn for Haaland, Mfuni og McGinn.
-- **Kapteinsledd med visekaptein:** sikker Haaland (1,00): Fernandes 6,64, Haaland 6,37. Dagens 0,93: 6,61 mot 6,36. Forskjellen er støy.
+- **Haaland, terskel (regnet med Mbeumo-troppen; rettet 28.12., se `03`):** troppen med ham er best ned til omtrent 78 % sjanse for at han spiller (0,93: 60,29, 0,75: 59,67, uten ham 59,76). Uten ham: nå Isak (eller Jackson) og Gabriel inn for Haaland og Mfuni.
+- **Kapteinsledd med visekaptein:** sikker Haaland (1,00): Fernandes 6,64, Haaland 6,37. Dagens 0,93: 6,61 mot 6,36. Forskjellen er støy. Full hvile taler ikke mot Haaland (C), for visekapteinen tar over; risikoen er et sent innhopp.
 - **João Pedro:** kne, 75 %. Ikke med uten klarsignal.
 - **Kveldssjekk 28.12. kl. 20:** Maresca sa at spillere må hviles, uten å nevne Haaland (sitat via FFS og BBC/Yahoo). Haaland ble ikke sett i opptak fra restitusjonsøkta søndag; ingen skade meldt. Status: uklart, altså Fernandes (C) og Haaland (V). 
 
