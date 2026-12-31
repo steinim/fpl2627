@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import collections
 import itertools
+import dataclasses
 import json
 import pathlib
 import re
@@ -407,6 +408,28 @@ class TestTilstand(unittest.TestCase):
         self.assertEqual(t.innkjop[8], 75)          # startpris
         self.assertTrue(any("stemmer med historikken" in x for x in t.ok))
 
+    def test_free_hit_tilbakestiller_troppen(self):
+        # Free Hit i GW4: S8 → S20 er midlertidig. Troppen, banken og innkjøpsprisene er fra GW3.
+        self.historikk["current"].append({"event": 4, "event_transfers": 0, "event_transfers_cost": 0, "bank": 0})
+        self.historikk["chips"] = [{"event": 4, "name": "freehit"}]
+        (self.mappe / "entry" / "history.json").write_text(json.dumps(self.historikk))
+        sti = self.mappe / "entry" / "transfers.json"
+        overganger = json.loads(sti.read_text())
+        overganger.append({"element_in": 20, "element_in_cost": 60, "element_out": 8, "element_out_cost": 76,
+                           "event": 4, "time": "2026-09-10T10:00:00Z"})
+        sti.write_text(json.dumps(overganger))
+        fh = {"picks": [{"element": 20 if e == 8 else e} for e in self.data.tropp if e != 9] + [{"element": 30}],
+              "entry_history": {"bank": 0}}
+        (self.mappe / "entry" / "picks" / "gw4.json").write_text(json.dumps(fh))
+        data = dataclasses.replace(self.data, tropp_runde=4)
+        t = by.bygg_tilstand(self.kilde, data, 5, [], None, None, None)
+        self.assertEqual(t.feil, [])
+        self.assertIn(8, t.tropp)
+        self.assertNotIn(20, t.tropp)
+        self.assertEqual(t.bank, 0)
+        self.assertEqual(t.innkjop[8], 75)
+        self.assertEqual(t.frikjop, 2)              # som før chipen, ingen +1 i chiprunden
+
     def test_bytter_oppgitt_for_haand(self):
         # S8 (kjøpt 75, nå 78: salgspris 76) → S20 (60): bank 0 + 76 − 60 = 16.
         t = by.bygg_tilstand(self.kilde, self.data, 5, [(8, 20)], 4, None, None)
@@ -458,8 +481,11 @@ class TestEkteData(unittest.TestCase):
 
     def test_bankkjeden_stemmer(self):
         bank = 0
+        freehit = {c["event"] for c in self.historikk["chips"] if c["name"] == "freehit"}
         for h in sorted(self.historikk["current"], key=lambda h: h["event"]):
-            bank += sum(t["element_out_cost"] - t["element_in_cost"] for t in self.overganger if t["event"] == h["event"])
+            if h["event"] not in freehit:       # Free Hit-overganger er midlertidige (05)
+                bank += sum(t["element_out_cost"] - t["element_in_cost"] for t in self.overganger
+                            if t["event"] == h["event"])
             self.assertEqual(bank, h["bank"], f"GW{h['event']}")
 
     def test_frikjop_gw8(self):
