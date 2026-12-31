@@ -254,9 +254,19 @@ def bygg_tilstand(kilde: fv.Kilde, data: fv.Data, runde_a: int, ekstra: list[tup
     r_ekstra = ekstra_runde if ekstra_runde is not None else data.tropp_runde + 1
     if ekstra and not data.tropp_runde < r_ekstra <= runde_a:
         raise ValueError(f"ekstra bytter i GW{r_ekstra} må ligge etter GW{data.tropp_runde} og senest i GW{runde_a}")
-    picks = kilde.json(f"entry/picks/gw{data.tropp_runde}.json")
     historikk = kilde.json("entry/history.json")
-    overganger = sorted(kilde.json("entry/transfers.json", paakrevd=False) or [], key=lambda t: t["time"])
+    # Free Hit: troppen tilbakestilles ved neste deadline (05). Chiprundens overganger og picks er
+    # midlertidige, og hører verken til bankkjeden, innkjøpsprisene eller troppen etterpå.
+    freehit = {c["event"] for c in historikk.get("chips", []) if c["name"] == "freehit"}
+    picks_runde = data.tropp_runde
+    while picks_runde in freehit:
+        picks_runde -= 1
+    picks = kilde.json(f"entry/picks/gw{picks_runde}.json")
+    alle = sorted(kilde.json("entry/transfers.json", paakrevd=False) or [], key=lambda t: t["time"])
+    overganger = [t for t in alle if t["event"] not in freehit]
+    if picks_runde != data.tropp_runde:
+        ok.append(f"Free Hit i GW{data.tropp_runde}: troppen er tilbakestilt til GW{picks_runde}, "
+                  f"{len(alle) - len(overganger)} midlertidige overganger holdt utenfor")
     el = data.elementer
     startpris = {e: x["now_cost"] - (x.get("cost_change_start") or 0) for e, x in el.items()}
 
